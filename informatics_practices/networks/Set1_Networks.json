@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Which device is used to regenerate the signals over long distance data transmission?",
+        "options": [
+            "Switch",
+            "Modem",
+            "Repeater",
+            "None of the above"
+        ],
+        "answer": 2,
+        "explanation": "A repeater regenerates and boosts signals to allow long distance transmission."
+    },
+    {
+        "question": "A networking hardware that connects devices on a network and is also called an Intelligent Hub is:",
+        "options": [
+            "Active Hub",
+            "Router",
+            "Switch",
+            "Gateway"
+        ],
+        "answer": 2,
+        "explanation": "A switch intelligently forwards data only to the destination device."
+    },
+    {
+        "question": "A network connecting personal devices like laptop, mobile and headphones is called:",
+        "options": [
+            "PAN",
+            "LAN",
+            "MAN",
+            "WAN"
+        ],
+        "answer": 0,
+        "explanation": "PAN (Personal Area Network) connects devices within a short range."
+    },
+    {
+        "question": "Which network type covers areas across countries or continents?",
+        "options": [
+            "LAN",
+            "MAN",
+            "PAN",
+            "WAN"
+        ],
+        "answer": 3,
+        "explanation": "WAN (Wide Area Network) spans large geographical areas."
+    },
+    {
+        "question": "A networking device that broadcasts data to all connected computers is:",
+        "options": [
+            "Switch",
+            "Hub",
+            "Router",
+            "Gateway"
+        ],
+        "answer": 1,
+        "explanation": "A hub sends data to all connected devices."
+    },
+    {
+        "question": "A device that connects an organisation’s network to the Internet is called:",
+        "options": [
+            "Hub",
+            "Modem",
+            "Gateway",
+            "Repeater"
+        ],
+        "answer": 2,
+        "explanation": "Gateway connects internal networks to external networks."
+    },
+    {
+        "question": "Which type of network covers a small area like a school campus?",
+        "options": [
+            "PAN",
+            "MAN",
+            "LAN",
+            "WAN"
+        ],
+        "answer": 2,
+        "explanation": "LAN covers a small geographical area."
+    },
+    {
+        "question": "Which network topology is a combination of two or more different topologies?",
+        "options": [
+            "Bus",
+            "Star",
+            "Ring",
+            "Tree"
+        ],
+        "answer": 3,
+        "explanation": "Tree topology is a hybrid topology formed by combining multiple topologies."
+    },
+    {
+        "question": "Internet is an example of which type of network?",
+        "options": [
+            "PAN",
+            "LAN",
+            "MAN",
+            "WAN"
+        ],
+        "answer": 3,
+        "explanation": "The Internet covers large geographical areas and is a WAN."
+    },
+    {
+        "question": "Which device is used to connect multiple networks and route data packets?",
+        "options": [
+            "Switch",
+            "Hub",
+            "Router",
+            "NIC"
+        ],
+        "answer": 2,
+        "explanation": "A router connects multiple networks and routes data packets between them."
+    },
+    {
+        "question": "Physical or logical arrangement of network refers to as",
+        "options": [
+            "routing",
+            "looping",
+            "topology",
+            "networking"
+        ],
+        "answer": 2,
+        "explanation": "Topology refers to the physical or logical arrangement of a network."
+    },
+    {
+        "question": "Which of the following topologies is also known as Linear Topology?",
+        "options": [
+            "Star Topology",
+            "Ring Topology",
+            "Bus Topology",
+            "None of these"
+        ],
+        "answer": 2,
+        "explanation": "Bus topology is also called linear topology."
+    },
+    {
+        "question": "Identify the networking device that regenerates and rebroadcasts signals in a network.",
+        "options": [
+            "Router",
+            "Modem",
+            "Hub",
+            "Repeater"
+        ],
+        "answer": 3,
+        "explanation": "Repeater regenerates signals to extend network distance."
+    },
+    {
+        "question": "Which topology has central node dependency?",
+        "options": [
+            "Bus",
+            "Star",
+            "Tree",
+            "Mesh"
+        ],
+        "answer": 1,
+        "explanation": "Star topology depends on a central node (hub or switch)."
+    },
+    {
+        "question": "What is the primary function of a network repeater?",
+        "options": [
+            "To filter data packets",
+            "To amplify and regenerate signals",
+            "To provide network security",
+            "To route data between different networks"
+        ],
+        "answer": 1,
+        "explanation": "Repeaters regenerate signals to extend network distance."
+    },
+    {
+        "question": "In a bus topology, what happens if the main cable (the bus) fails?",
+        "options": [
+            "Only the device at the end fails",
+            "The entire network goes down",
+            "Data transmission speed increases",
+            "Other devices continue to function normally"
+        ],
+        "answer": 1,
+        "explanation": "The backbone cable is critical; failure disrupts the whole network."
+    },
+    {
+        "question": "Which type of network is most likely to use Bluetooth technology?",
+        "options": [
+            "LAN",
+            "WAN",
+            "MAN",
+            "PAN"
+        ],
+        "answer": 3,
+        "explanation": "Bluetooth is commonly used in Personal Area Networks (PAN)."
+    },
+    {
+        "question": "What does a firewall do in a network?",
+        "options": [
+            "Increases the signal strength of data packets",
+            "Prevents unauthorized access and secures the network",
+            "Connects different network devices",
+            "Converts digital signals to analog and vice versa"
+        ],
+        "answer": 1,
+        "explanation": "A firewall protects a network by blocking unauthorized access."
+    },
+    {
+        "question": "In a bus topology, data travels in __________ direction(s).",
+        "options": [
+            "One",
+            "Multiple",
+            "Random",
+            "None of the above"
+        ],
+        "answer": 1,
+        "explanation": "Data travels in both directions along the bus."
+    },
+    {
+        "question": "Assertion: A gateway connects dissimilar networks. Reason: A gateway connects a local network to an external network.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is True but R is False",
+            "A is False but R is True"
+        ],
+        "answer": 0,
+        "explanation": "A gateway connects different types of networks, including local to external."
+    }
+]

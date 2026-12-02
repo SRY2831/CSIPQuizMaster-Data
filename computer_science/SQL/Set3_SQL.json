@@ -1,0 +1,222 @@
+[
+  {
+    "question": "Why are databases used in computer systems?",
+    "options": [
+      "To store large amounts of structured data efficiently",
+      "To replace programming languages",
+      "To remove the need for computers",
+      "To increase screen resolution"
+    ],
+    "answer": 0,
+    "explanation": "Databases help store, manage and retrieve structured data efficiently."
+  },
+  {
+    "question": "Which command creates a new database in MySQL?",
+    "options": [
+      "CREATE DATABASE",
+      "MAKE DATABASE",
+      "NEW DATABASE",
+      "ADD DATABASE"
+    ],
+    "answer": 0,
+    "explanation": "CREATE DATABASE command is used to create a new database."
+  },
+  {
+    "question": "Which SQL command selects a database for use?",
+    "options": [
+      "USE",
+      "OPEN",
+      "SELECT DATABASE",
+      "SET DATABASE"
+    ],
+    "answer": 0,
+    "explanation": "USE database_name selects a database to work with."
+  },
+  {
+    "question": "Which SQL statement displays all databases available in MySQL?",
+    "options": [
+      "SHOW DATABASES",
+      "LIST DATABASES",
+      "DISPLAY DATABASES",
+      "VIEW DATABASES"
+    ],
+    "answer": 0,
+    "explanation": "SHOW DATABASES lists all databases present in the server."
+  },
+  {
+    "question": "Which command removes a database permanently?",
+    "options": [
+      "DELETE DATABASE",
+      "REMOVE DATABASE",
+      "DROP DATABASE",
+      "CLEAR DATABASE"
+    ],
+    "answer": 2,
+    "explanation": "DROP DATABASE deletes a database permanently."
+  },
+  {
+    "question": "Which SQL statement shows all tables present in the current database?",
+    "options": [
+      "SHOW TABLES",
+      "LIST TABLES",
+      "DISPLAY TABLES",
+      "VIEW TABLES"
+    ],
+    "answer": 0,
+    "explanation": "SHOW TABLES displays all tables in the selected database."
+  },
+  {
+    "question": "Which command displays the structure of a table?",
+    "options": [
+      "SHOW STRUCTURE",
+      "DESCRIBE",
+      "DISPLAY TABLE",
+      "STRUCTURE"
+    ],
+    "answer": 1,
+    "explanation": "DESCRIBE table_name shows structure of the table."
+  },
+  {
+    "question": "Which SQL datatype stores whole numbers?",
+    "options": [
+      "FLOAT",
+      "DATE",
+      "INT",
+      "CHAR"
+    ],
+    "answer": 2,
+    "explanation": "INT datatype stores integer values."
+  },
+  {
+    "question": "Which constraint ensures that a column cannot store NULL values?",
+    "options": [
+      "UNIQUE",
+      "NOT NULL",
+      "PRIMARY KEY",
+      "DEFAULT"
+    ],
+    "answer": 1,
+    "explanation": "NOT NULL constraint ensures every record must have a value."
+  },
+  {
+    "question": "Which operator is used for addition in SQL queries?",
+    "options": [
+      "+",
+      "-",
+      "*",
+      "/"
+    ],
+    "answer": 0,
+    "explanation": "+ operator performs addition."
+  },
+  {
+    "question": "Which logical operator returns TRUE only if both conditions are TRUE?",
+    "options": [
+      "OR",
+      "AND",
+      "NOT",
+      "BETWEEN"
+    ],
+    "answer": 1,
+    "explanation": "AND returns TRUE only when both conditions are TRUE."
+  },
+  {
+    "question": "Which clause allows renaming a column in the output of a query?",
+    "options": [
+      "DISTINCT",
+      "ALIAS",
+      "AS",
+      "RENAME"
+    ],
+    "answer": 2,
+    "explanation": "AS keyword is used to assign an alias to a column."
+  },
+  {
+    "question": "Which SQL operator checks whether a value exists within a list?",
+    "options": [
+      "BETWEEN",
+      "IN",
+      "LIKE",
+      "EXISTS"
+    ],
+    "answer": 1,
+    "explanation": "IN operator checks membership within a set of values."
+  },
+  {
+    "question": "Which clause is used to select values within a range?",
+    "options": [
+      "LIKE",
+      "BETWEEN",
+      "ORDER BY",
+      "DISTINCT"
+    ],
+    "answer": 1,
+    "explanation": "BETWEEN selects values within a given range."
+  },
+  {
+    "question": "What does NULL represent in a database?",
+    "options": [
+      "Zero value",
+      "Blank string",
+      "Unknown or missing value",
+      "Negative value"
+    ],
+    "answer": 2,
+    "explanation": "NULL represents absence of data."
+  },
+  {
+    "question": "Which condition is used to find records with NULL values?",
+    "options": [
+      "NULL =",
+      "IS NULL",
+      "NULL ==",
+      "= NULL"
+    ],
+    "answer": 1,
+    "explanation": "IS NULL is used to check NULL values."
+  },
+  {
+    "question": "Which condition is used to find records that do not contain NULL values?",
+    "options": [
+      "NOT NULL",
+      "IS NOT NULL",
+      "!= NULL",
+      "NULL NOT"
+    ],
+    "answer": 1,
+    "explanation": "IS NOT NULL checks values that are not NULL."
+  },
+  {
+    "question": "Which SQL query correctly selects students with marks between 50 and 80?",
+    "options": [
+      "SELECT * FROM student WHERE marks BETWEEN 50 AND 80;",
+      "SELECT * FROM student WHERE marks IN 50 TO 80;",
+      "SELECT * FROM student WHERE marks RANGE 50 80;",
+      "SELECT * FROM student WHERE marks = 50 AND 80;"
+    ],
+    "answer": 0,
+    "explanation": "BETWEEN is used to specify a range of values."
+  },
+  {
+    "question": "Which clause assigns a temporary name to a table in a query?",
+    "options": [
+      "DISTINCT",
+      "ORDER BY",
+      "ALIAS",
+      "GROUP BY"
+    ],
+    "answer": 2,
+    "explanation": "Alias provides a temporary name for tables or columns."
+  },
+  {
+    "question": "Which SQL command deletes all records from a table but keeps the table structure?",
+    "options": [
+      "DELETE",
+      "DROP",
+      "REMOVE",
+      "ERASE"
+    ],
+    "answer": 0,
+    "explanation": "DELETE removes rows but keeps table structure."
+  }
+]

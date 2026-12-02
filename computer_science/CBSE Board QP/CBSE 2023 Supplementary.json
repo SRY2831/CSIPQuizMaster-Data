@@ -1,0 +1,200 @@
+[
+  {
+    "question": "State if the following statement is True or False:\nComments are not executed by interpreter.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Comments are ignored by the Python interpreter and are not executed."
+  },
+  {
+    "question": "Which of the following is not a sequential datatype in Python?",
+    "options": [
+      "Dictionary",
+      "String",
+      "List",
+      "Tuple"
+    ],
+    "answer": 0,
+    "explanation": "Dictionary is a mapping datatype, not a sequential datatype."
+  },
+  {
+    "question": "Given the dictionary:\nDay={1:\"Monday\",2:\"Tuesday\",3:\"Wednesday\"}\nWhich statement will return \"Tuesday\"?",
+    "options": [
+      "Day.pop()",
+      "Day.pop(2)",
+      "Day.pop(1)",
+      "Day.pop(\"Tuesday\")"
+    ],
+    "answer": 1,
+    "explanation": "pop(2) removes and returns the value associated with key 2, which is Tuesday."
+  },
+  {
+    "question": "Evaluate the expression:\n7<4 or 6>3 and not 10==10 or 17>4",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "Operator precedence evaluates the expression to True."
+  },
+  {
+    "question": "Select the correct output of the code:\nS=\"Amrit Mahotsav @ 75\"\nA=S.split(\" \",2)\nprint(A)",
+    "options": [
+      "('Amrit','Mahotsav','@','75')",
+      "['Amrit','Mahotsav','@ 75']",
+      "('Amrit','Mahotsav','@75')",
+      "['Amrit','Mahotsav','@','75']"
+    ],
+    "answer": 1,
+    "explanation": "split with limit 2 splits into three parts: Amrit, Mahotsav, and '@ 75'."
+  },
+  {
+    "question": "Which of the following modes in Python creates a new file if it does not exist and overwrites the content if the file exists?",
+    "options": [
+      "r+",
+      "r",
+      "w",
+      "a"
+    ],
+    "answer": 2,
+    "explanation": "Write mode (w) creates a new file or overwrites existing file content."
+  },
+  {
+    "question": "Fill in the blank:\n___________ is not a valid built-in function for list manipulation.",
+    "options": [
+      "count()",
+      "length()",
+      "append()",
+      "extend()"
+    ],
+    "answer": 1,
+    "explanation": "Python lists do not have length(); ."
+  },
+  {
+    "question": "Which of the following is an example of an identity operator in Python?",
+    "options": [
+      "is",
+      "on",
+      "in",
+      "not in"
+    ],
+    "answer": 0,
+    "explanation": "The identity operators in Python are 'is' and 'is not'."
+  },
+  {
+    "question": "Which statement will give an error after executing the following code?\nS=\"Happy\"\nprint(S*2)\nS+=\"Independence\"\nS.append(\"Day\")\nprint(S)",
+    "options": [
+      "Statement 2",
+      "Statement 3",
+      "Statement 4",
+      "Statement 3 and 4"
+    ],
+    "answer": 2,
+    "explanation": "Strings do not support append(); append() is used with lists."
+  },
+  {
+    "question": "Fill in the blank:\nIn a relational model, tables are called _________.",
+    "options": [
+      "Attributes",
+      "Degrees",
+      "Relations",
+      "Tuples"
+    ],
+    "answer": 2,
+    "explanation": "In relational databases, tables are called relations."
+  },
+  {
+    "question": "The correct syntax of tell() is:",
+    "options": [
+      "tell.file_object()",
+      "file_object.tell()",
+      "tell.file_object(1)",
+      "file_object.tell(1)"
+    ],
+    "answer": 1,
+    "explanation": "tell() is a method used as file_object.tell() to get file pointer position."
+  },
+  {
+    "question": "Fill in the blank:\n________ statement of SQL is used to insert new records in a table.",
+    "options": [
+      "ALTER",
+      "UPDATE",
+      "INSERT",
+      "CREATE"
+    ],
+    "answer": 2,
+    "explanation": "INSERT command adds new records into a table."
+  },
+  {
+    "question": "Fill in the blank:\nIn ______ switching, before communication starts, a dedicated path is identified between sender and receiver.",
+    "options": [
+      "Packet",
+      "Graph",
+      "Circuit",
+      "Plot"
+    ],
+    "answer": 2,
+    "explanation": "Circuit switching establishes a dedicated path before communication."
+  },
+  {
+    "question": "What will the following expression evaluate to?\nprint(6/3 + 4**3//8 - 4)",
+    "options": [
+      "6.5",
+      "4.0",
+      "6.0",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Evaluation gives 6.0 after applying operator precedence."
+  },
+  {
+    "question": "Which of the following functions is valid for both list and dictionary datatype?",
+    "options": [
+      "items()",
+      "len()",
+      "update()",
+      "values()"
+    ],
+    "answer": 1,
+    "explanation": "len() returns the number of elements in both lists and dictionaries."
+  },
+  {
+    "question": "fetchone() method fetches only one row in a ResultSet and returns a ________.",
+    "options": [
+      "Tuple",
+      "List",
+      "Dictionary",
+      "String"
+    ],
+    "answer": 0,
+    "explanation": "fetchone() returns a single row as a tuple."
+  },
+  {
+    "question": "Assertion (A): In Python, a stack can be implemented using a list.\nReason (R): A stack works on the principle of First In First Out (FIFO).",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 2,
+    "explanation": "Stacks follow LIFO, not FIFO."
+  },
+  {
+    "question": "Assertion (A): readlines() reads all lines from a text file and returns them as a list of strings.\nReason (R): readline() can read the entire file without using loops.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 2,
+    "explanation": "readlines() works as described, but readline() reads only one line at a time."
+  }
+]

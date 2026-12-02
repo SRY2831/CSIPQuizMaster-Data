@@ -1,0 +1,233 @@
+[
+  {
+    "question": "State True or False: A Python List must always contain all its elements of same data type.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "Python lists can store elements of different data types such as integers, strings, floats, etc., so the statement is false."
+  },
+  {
+    "question": "What will be the output of the following statement?\nprint(14%3**2*4)",
+    "options": [
+      "16",
+      "64",
+      "20",
+      "256"
+    ],
+    "answer": 2,
+    "explanation": "Exponent is evaluated first: 3**2=9. Then 14%9=5. Finally 5*4=20."
+  },
+  {
+    "question": "Identify the correct output of the following code snippet:\ngame=\"Olympic2024\"\nprint(game.index(\"C\"))",
+    "options": [
+      "0",
+      "6",
+      "-1",
+      "ValueError"
+    ],
+    "answer": 3,
+    "explanation": "The string contains lowercase 'c' but not uppercase 'C'. Since the exact substring is not found, index() raises ValueError."
+  },
+  {
+    "question": "Which of the following is the correct identifier?",
+    "options": [
+      "global",
+      "Break",
+      "def",
+      "with"
+    ],
+    "answer": 1,
+    "explanation": "Python keywords like global, def, and with cannot be used as identifiers. 'Break' is valid because Python break keyword is in lowercase (break)."
+  },
+  {
+    "question": "Identify the invalid Python statement out of the following options:",
+    "options": [
+      "print(\"A\",10,end=\"*\")",
+      "print(\"A\",sep=\"*\",10)",
+      "print(\"A\",10,sep=\"*\")",
+      "print(\"A\"*10)"
+    ],
+    "answer": 1,
+    "explanation": "Keyword arguments like sep must appear after positional arguments, so this syntax is invalid."
+  },
+  {
+    "question": "Consider the statements given below and choose the correct output:\nL=['TIC','TAC']\nprint(L[::-1])",
+    "options": [
+      "['CIT','CAT']",
+      "['TIC','TAC']",
+      "['CAT','CIT']",
+      "['TAC','TIC']"
+    ],
+    "answer": 3,
+    "explanation": "The slice [::-1] reverses the list order, producing ['TAC','TIC']."
+  },
+  {
+    "question": "Which operator evaluates to True if two variables point to the same memory location?",
+    "options": [
+      "is",
+      "is not",
+      "and",
+      "or"
+    ],
+    "answer": 0,
+    "explanation": "The 'is' operator checks identity (same memory location)."
+  },
+  {
+    "question": "Consider the statements below and choose the correct output:\nD={'S01':95,'S02':96}\nfor I in D:\n  print(I,end='#')",
+    "options": [
+      "S01#S02#",
+      "95#96#",
+      "S01,95#S02,96#",
+      "S01#95#S02#96#"
+    ],
+    "answer": 0,
+    "explanation": "Iterating over a dictionary returns its keys."
+  },
+  {
+    "question": "While creating a table, which constraint does not allow insertion of duplicate values?",
+    "options": [
+      "UNIQUE",
+      "DISTINCT",
+      "NOT NULL",
+      "HAVING"
+    ],
+    "answer": 0,
+    "explanation": "UNIQUE ensures that duplicate values are not allowed in a column."
+  },
+  {
+    "question": "Consider the code below and choose the correct output:\ndef Change(N):\n N=N+10\n print(N,end='$$')\nN=15\nChange(N)\nprint(N)",
+    "options": [
+      "25$$15",
+      "15$$25",
+      "25$$25",
+      "2525$$"
+    ],
+    "answer": 0,
+    "explanation": "The function prints 25. The original N outside the function remains 15."
+  },
+  {
+    "question": "Consider the code below and choose the correct output:\nN='5'\ntry:\n print('WORD'+N,end='#')\nexcept:\n print('ERROR',end='#')\nfinally:\n print('OVER')",
+    "options": [
+      "ERROR#",
+      "WORD5#OVER",
+      "WORD5#",
+      "ERROR#OVER"
+    ],
+    "answer": 1,
+    "explanation": "String concatenation succeeds so 'WORD5#' prints, and finally block prints OVER."
+  },
+  {
+    "question": "Which built-in function returns a dictionary?",
+    "options": [
+      "dict()",
+      "keys()",
+      "values()",
+      "items()"
+    ],
+    "answer": 0,
+    "explanation": "dict() creates and returns a dictionary object."
+  },
+  {
+    "question": "Which of the following is a DML command in SQL?",
+    "options": [
+      "UPDATE",
+      "CREATE",
+      "ALTER",
+      "DROP"
+    ],
+    "answer": 0,
+    "explanation": "UPDATE is a Data Manipulation Language command."
+  },
+  {
+    "question": "Which aggregate function in SQL displays the number of values ignoring NULL values?",
+    "options": [
+      "len()",
+      "count()",
+      "number()",
+      "num()"
+    ],
+    "answer": 1,
+    "explanation": "COUNT() counts the number of non-NULL values."
+  },
+  {
+    "question": "In MYSQL, which type of value may or may not be enclosed in quotation marks?",
+    "options": [
+      "DATE",
+      "VARCHAR",
+      "FLOAT",
+      "CHAR"
+    ],
+    "answer": 2,
+    "explanation": "Numeric values like FLOAT can be written with or without quotes."
+  },
+  {
+    "question": "State True or False: If table A has 6 rows and table B has 5 rows, their Cartesian product will have 30 rows.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Rows multiply in Cartesian product: 6 \u00d7 5 = 30."
+  },
+  {
+    "question": "Which networking device regenerates and retransmits weakened signals?",
+    "options": [
+      "Hub",
+      "Ethernet Card",
+      "Repeater",
+      "Modem"
+    ],
+    "answer": 2,
+    "explanation": "A repeater strengthens and retransmits signals in a network."
+  },
+  {
+    "question": "Which protocol is used for phone calls over the Internet?",
+    "options": [
+      "PPP",
+      "FTP",
+      "HTTP",
+      "VoIP"
+    ],
+    "answer": 3,
+    "explanation": "VoIP (Voice over Internet Protocol) enables voice communication over the internet."
+  },
+  {
+    "question": "Expand ARPANET.",
+    "options": [
+      "Advanced Research Projects Agency Network",
+      "Automatic Research Protocol Access Network",
+      "Advanced Routing Protocol Access Network",
+      "Applied Research Packet Access Network"
+    ],
+    "answer": 0,
+    "explanation": "ARPANET stands for Advanced Research Projects Agency Network."
+  },
+  {
+    "question": "Assertion (A): For a binary file opened using 'rb' mode, pickle.dump() will display an error.\nReason (R): pickle.dump() is used to read from a binary file.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 2,
+    "explanation": "pickle.dump() writes objects to a file, not reads."
+  },
+  {
+    "question": "Assertion (A): We can retrieve records from more than one table in MYSQL.\nReason (R): Foreign key is used to establish a relationship between two tables.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are true, but retrieving from multiple tables can be done using JOIN irrespective of foreign keys."
+  }
+]

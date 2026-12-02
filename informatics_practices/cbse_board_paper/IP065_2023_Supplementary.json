@@ -1,0 +1,200 @@
+[
+    {
+        "question": "A _______ is a network device that can receive the data, analyse it and transmit it to other networks.",
+        "options": [
+            "Modem",
+            "Switch",
+            "Repeater",
+            "Router"
+        ],
+        "answer": 3,
+        "explanation": "A Router receives data, analyses it and forwards it to other networks."
+    },
+    {
+        "question": "We need to exhibit proper manners and etiquettes while being online. Pick up one such net etiquette from the following :",
+        "options": [
+            "Do not share the expertise",
+            "Respect privacy and diversity",
+            "Feed the troll",
+            "Copyright violation"
+        ],
+        "answer": 1,
+        "explanation": "Respecting privacy and diversity is an important net etiquette."
+    },
+    {
+        "question": "A patent protects an invention for years, after which it can be freely used.",
+        "options": [
+            "40",
+            "30",
+            "20",
+            "10"
+        ],
+        "answer": 2,
+        "explanation": "A patent protects an invention for 20 years."
+    },
+    {
+        "question": "Write the output of the following SQL query : \nSELECT LCASE(SUBSTR(\"Project Management\",9,6));",
+        "options": [
+            "Manag",
+            "Manage",
+            "MANAGE",
+            "manage"
+        ],
+        "answer": 3,
+        "explanation": "SUBSTR extracts 'Manage' and LCASE converts it to lowercase 'manage'."
+    },
+    {
+        "question": "Write the output of the following SQL command : \nselect pow(2,2*2);",
+        "options": [
+            "16",
+            "2",
+            "4",
+            "8"
+        ],
+        "answer": 0,
+        "explanation": "2*2 = 4 and pow(2,4) = 16."
+    },
+    {
+        "question": "E-waste contains________ that causes respiratory disorders and brain damage.",
+        "options": [
+            "Cadmium",
+            "Beryllium",
+            "Lead",
+            "All the above"
+        ],
+        "answer": 3,
+        "explanation": "All the given substances (Cadmium, Beryllium, Lead) are harmful and may cause respiratory disorders and brain damage."
+    },
+    {
+        "question": "In SQL, _________returns the month name from the specified date.",
+        "options": [
+            "MONTH()",
+            "DATE()",
+            "MONTHNAME()",
+            "NOW()"
+        ],
+        "answer": 2,
+        "explanation": "MONTHNAME() returns the name of the month from a given date."
+    },
+    {
+        "question": "Which of the following SQL function returns the number of values in the specified column ignoring the NULL values ?",
+        "options": [
+            "COUNT(*)",
+            "COUNT(columnname)",
+            "LENGTH(*)",
+            "LENGTH(columnname)"
+        ],
+        "answer": 1,
+        "explanation": "COUNT(columnname) counts non-NULL values in the specified column."
+    },
+    {
+        "question": "______helps to fetch a group of rows based on common values in a column.",
+        "options": [
+            "ORDER BY",
+            "FILTER",
+            "GROUP BY",
+            "SELECT BY"
+        ],
+        "answer": 2,
+        "explanation": "GROUP BY is used to group rows that have the same values in specified columns."
+    },
+    {
+        "question": "What will be the output of the Python program mentioned below ? \nimport pandas as pd\ndf=pd.DataFrame(['Apple','Banana','Orange','Grapes','Guava'])\nprint(df[2:4:2])",
+        "options": [
+            "    0\n2 Banana",
+            "   0\n2 Orange",
+            "    0\n2 Banana\n4 Grapes",
+            "Empty DataFrame\nColumns:[0]\nIndex:[ ]"
+        ],
+        "answer": 1,
+        "explanation": "Slicing df[2:4:2] selects index 2 only, which is 'Orange'."
+    },
+    {
+        "question": "Which of the following is a one-dimensional array containing a sequence of values in Python ?",
+        "options": [
+            "Relation",
+            "DataFrame",
+            "Series",
+            "Square"
+        ],
+        "answer": 2,
+        "explanation": "Series is a one-dimensional labeled array in Pandas."
+    },
+    {
+        "question": "In Python Pandas, head(n) method returns the first n members of the series. What is the default value of n ?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": 3,
+        "explanation": "By default, head() returns the first 5 rows."
+    },
+    {
+        "question": "________ is a service that allows to put a website or a web page on the Internet.",
+        "options": [
+            "Web Server",
+            "Web Browser",
+            "Web Hosting",
+            "Domain Name System"
+        ],
+        "answer": 2,
+        "explanation": "Web Hosting allows websites to be accessible on the Internet."
+    },
+    {
+        "question": "Find the output of the following SQL queries :\nSelect INSTR(\"Data Science\",\"ie\");",
+        "options": [
+            "8",
+            "5",
+            "True",
+            "False"
+        ],
+        "answer": 0,
+        "explanation": "INSTR returns the starting position of substring 'ie' in 'Data Science', which is 8."
+    },
+    {
+        "question": "Rupam created an assistive device for the blind. This device is very helpful for the blind and people with low vision. Now, she wants that no one should copy her innovation. What should she do ?",
+        "options": [
+            "Get the trademark for her invention",
+            "Get the license for her invention",
+            "Get the patent for her invention",
+            "Get the copyright for her invention"
+        ],
+        "answer": 2,
+        "explanation": "A patent protects an invention from being copied."
+    },
+    {
+        "question": "Presenting someone else\u2019s idea or work as one\u2019s own idea or work is called:",
+        "options": [
+            "Phishing",
+            "Stacking",
+            "Plagiarism",
+            "Bullying"
+        ],
+        "answer": 2,
+        "explanation": "Plagiarism means presenting someone else's work as your own."
+    },
+    {
+        "question": "Assertion (A): Modem stands for \u2018Modulator Demodulator\u2019\nReason (R): The modem at the sender\u2019s end acts as a demodulator that converts the digital data into analogue signals and at the receiver\u2019s end acts as a modulator that converts analogue signals into digital data.",
+        "options": [
+            "Both Assertion (A) and Reason(R) are true and Reason (R) is the correct explanation of Assertion (A).",
+            "Both Assertion (A) and Reason(R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+            "Assertion (A) is true but Reason (R) is false.",
+            "Assertion (A) is false but Reason (R) is true."
+        ],
+        "answer": 2,
+        "explanation": "Modem stands for Modulator Demodulator, but the functions mentioned in the reason are incorrect."
+    },
+    {
+        "question": "Assertion (A): In order to be able to use Python\u2019s data visualization library, we need to import the pyplot module from matplot library. Reason (R): The pyplot module houses a variety of functions required to create and customize charts or graphs.",
+        "options": [
+            "Both Assertion (A) and Reason(R) are true and Reason (R) is the correct explanation of Assertion (A).",
+            "Both Assertion (A) and Reason(R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+            "Assertion (A) is true but Reason (R) is false.",
+            "Assertion (A) is false but Reason (R) is true."
+        ],
+        "answer": 0,
+        "explanation": "Both statements are true and pyplot contains functions to create and customize graphs."
+    }
+]

@@ -1,0 +1,222 @@
+[
+   {
+"question": "The main purpose of plotting data in Python is to:",
+"options": [
+"Store data permanently",
+"Visualize data for easier understanding",
+"Increase program speed",
+"Convert data into text"
+],
+"answer": 1,
+"explanation": "Plots help represent data visually so that patterns and trends are easier to understand."
+}, 
+   {
+        "question": "The savefig() function is used to:",
+        "options": [
+            "Save a DataFrame",
+            "Save a Series",
+            "Save a panel",
+            "Save a graph"
+        ],
+        "answer": 3,
+        "explanation": "savefig() saves the plotted graph to a file."
+    },
+    {
+        "question": "Which library is primarily used for plotting graphs in Python?",
+        "options": [
+            "NumPy",
+            "Matplotlib",
+            "Pandas",
+            "Seaborn"
+        ],
+        "answer": 1,
+        "explanation": "Matplotlib is the core plotting library in Python."
+    },
+    {
+        "question": "By default, the plot() function of Matplotlib draws which type of plot?",
+        "options": [
+            "Histogram",
+            "Column",
+            "Bar",
+            "Line"
+        ],
+        "answer": 3,
+        "explanation": "Matplotlib's plot() draws a line plot by default."
+    },
+    {
+        "question": "Which function is used to label the X-axis in a Matplotlib graph?",
+        "options": [
+            "plt.title()",
+            "plt.ylabel()",
+            "plt.xlabel()",
+            "plt.line()"
+        ],
+        "answer": 2,
+        "explanation": "plt.xlabel() sets the label for the X-axis in a Matplotlib graph."
+    },
+    {
+        "question": "To display multiple line graphs in a single chart, you should:",
+        "options": [
+            "Use multiple plt.plot() statements before plt.show()",
+            "Use multiple plt.show() statements",
+            "Use plt.multiplot() function",
+            "Use plt.lines()"
+        ],
+        "answer": 0,
+        "explanation": "Multiple plt.plot() calls before plt.show() plot multiple lines on the same graph."
+    },
+    {
+        "question": "A dashed red line appears in a Matplotlib plot when linestyle='--' and color='r' are used.",
+        "options": [
+            "True",
+            "False",
+            "Depends on data",
+            "None of these"
+        ],
+        "answer": 0,
+        "explanation": "'--' creates a dashed line and 'r' specifies red color."
+    },
+    {
+        "question": "Which Python function is used to set the x-axis label in Matplotlib?",
+        "options": [
+            "xlabel()",
+            "set_xlabel()",
+            "plt.xlabel()",
+            "x_label()"
+        ],
+        "answer": 2,
+        "explanation": "plt.xlabel() sets the label for the x-axis."
+    },
+    {
+        "question": "Which Matplotlib function is used to draw a bar chart?",
+        "options": [
+            "bar()",
+            "hist()",
+            "plot()",
+            "line()"
+        ],
+        "answer": 0,
+        "explanation": "bar() is used to draw bar charts."
+    },
+    {
+        "question": "Which Matplotlib function is used to draw a histogram?",
+        "options": [
+            "bar()",
+            "plot()",
+            "hist()",
+            "scatter()"
+        ],
+        "answer": 2,
+        "explanation": "hist() draws a histogram."
+    },
+    {
+        "question": "Which Matplotlib function is used to show legend on a plot?",
+        "options": [
+            "show()",
+            "display()",
+            "legend()",
+            "label()"
+        ],
+        "answer": 2,
+        "explanation": "legend() displays the legend on a plot."
+    },
+    {
+        "question": "Which argument is used to change the width of bars in a bar chart?",
+        "options": [
+            "height",
+            "size",
+            "width",
+            "barwidth"
+        ],
+        "answer": 2,
+        "explanation": "width parameter controls the width of bars."
+    },
+    {
+        "question": "Which of the following is not a valid function in pyplot?",
+        "options": [
+            "line()",
+            "plot()",
+            "hist()",
+            "bar()"
+        ],
+        "answer": 0,
+        "explanation": "line() is not a valid pyplot function."
+    },
+    {
+        "question": "What is the default orientation of a bar plot created using plt.bar()?",
+        "options": [
+            "Horizontal",
+            "Vertical",
+            "Diagonal",
+            "Stacked"
+        ],
+        "answer": 1,
+        "explanation": "plt.bar() creates vertical bars by default."
+    },
+    {
+        "question": "To save a Matplotlib figure, which command is used?",
+        "options": [
+            "plt.save('figure.png')",
+            "plt.savefig('figure.png')",
+            "plt.export('figure.png')",
+            "plt.store('figure.png')"
+        ],
+        "answer": 1,
+        "explanation": "savefig() saves the current figure to a file."
+    },
+    {
+        "question": "Which of the following is not a valid chart type?",
+        "options": [
+            "lineplot",
+            "bargraph",
+            "histogram",
+            "statistical"
+        ],
+        "answer": 3,
+        "explanation": "Statistical is not a valid predefined chart type in matplotlib."
+    },
+    {
+        "question": "The command used to give a heading to a graph using matplotlib is:",
+        "options": [
+            "plt.show()",
+            "plt.plot()",
+            "plt.xlabel()",
+            "plt.title()"
+        ],
+        "answer": 3,
+        "explanation": "plt.title() is used to set the title of a graph."
+    },
+    {
+        "question": "Which statement is used to draw charts in Python?",
+        "options": [
+            "import pyplot.matplotlib as pl",
+            "import matplotlib.pyplot as plt",
+            "Import matplotlib.pyplot as plt",
+            "import pyplot from matplotlib as plt"
+        ],
+        "answer": 1,
+        "explanation": "Correct syntax is import matplotlib.pyplot as plt."
+    },
+    {
+        "question": "Which is the correct import statement to import pyplot?",
+        "options": [
+            "import pyplot.matplotlib as plt",
+            "import pyplot from matplotlib",
+            "import matplotlib.pyplot as plt",
+            "None of the above"
+        ],
+        "answer": 2,
+        "explanation": "The correct syntax is import matplotlib.pyplot as plt."
+    },
+    {
+        "question": "Which Matplotlib plot best represents changes in data over time?",
+        "options": [
+            "Bar plot",
+            "Histogram",
+            "Line plot",
+            "Histogram & Bar plot"
+        ],
+        "answer": 2,
+        "explanation": "Line plots are ideal for showing trends over time."
+    }
+]

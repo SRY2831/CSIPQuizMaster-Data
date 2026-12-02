@@ -1,0 +1,222 @@
+[
+  {
+    "question": "State if the following statement is True or False:\nUsing the statistics module, the output of the below statements will be 20:\nimport statistics\nstatistics.median([10,20,10,30,10,20,30])",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Sorted list becomes [10,10,10,20,20,30,30]. Median of 7 values is the middle element, which is 20."
+  },
+  {
+    "question": "What possible output is expected?\nimport random\nL=[10,30,50,70]\nLower=random.randint(2,2)\nUpper=random.randint(2,3)\nfor K in range(Lower,Upper+1):\n print(L[K],end='@')",
+    "options": [
+      "50@70@",
+      "90@",
+      "10@30@50@",
+      "10@30@50@70@"
+    ],
+    "answer": 0,
+    "explanation": "Lower is always 2; Upper can be 2 or 3. Possible output includes 50@70@."
+  },
+  {
+    "question": "Possible outputs of the code using \nimport random\nmyNumber = random.randint(0, 3)\nCOLOR = [\"YELLOW\", \"WHITE\", \"BLACK\", \"RED\"]\n\nfor I in range(1, myNumber):\n    print(COLOR[I], end=\"*\")\n    print()",
+    "options": [
+      "WHITE*\nBLACK*",
+      "RED*\nWHITE*\nBLACK*",
+      "WHITE* WHITE*\nBLACK* BLACK*",
+      "YELLOW*\nWHITE*\nBLACK*"
+    ],
+    "answer": 0,
+    "explanation": "Loop runs from index 1 to myNumber-1; possible outputs start from WHITE."
+  },
+  {
+    "question": "Assertion (A): To use a function from a module, we must import the module.\nReason (R): import statement can be written anywhere before using the module.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are true, but the reason does not explain the assertion."
+  },
+  {
+    "question": "What possible output from the given options is expected when the following Python code is executed?\nimport random\nSignal=['RED','YELLOW','GREEN']\nfor K in range(2,0,-1):\n R=random.randrange(K)\n print(Signal[R],end='#')",
+    "options": [
+      "YELLOW # RED #",
+      "RED # GREEN #",
+      "GREEN # RED #",
+      "YELLOW # GREEN #"
+    ],
+    "answer": 0,
+    "explanation": "random.randrange(K) returns values within range 0 to K-1, producing the sequence YELLOW then RED."
+  },
+  {
+    "question": "Predict the output of the following Python statements:\nimport statistics as s\ns.mode([10,20,10,30,10,20,30])",
+    "options": [
+      "30",
+      "20",
+      "10",
+      "18.57"
+    ],
+    "answer": 2,
+    "explanation": "Mode is the value that occurs most frequently, which is 10."
+  },
+  {
+    "question": "Which of the following output will never be obtained when the given code is executed?\nimport random\nShuffle = random.randrange(10)+1\nDraw = 10*random.randrange(5)\nprint(\"Shuffle\", Shuffle, end=\"#\")\nprint(\"Draw\", Draw)",
+    "options": [
+      "Shuffle 1 # Draw 0",
+      "Shuffle 10 # Draw 10",
+      "Shuffle 10 # Draw 0",
+      "Shuffle 11 # Draw 50"
+    ],
+    "answer": 3,
+    "explanation": "Shuffle ranges from 1 to 10 and Draw ranges from 0 to 40, so 11 and 50 cannot occur."
+  },
+  {
+    "question": "What will be the output?\nimport math\nprint(math.sqrt(81))",
+    "options": [
+      "9.0",
+      "9",
+      "Error",
+      "81"
+    ],
+    "answer": 0,
+    "explanation": "math.sqrt() returns the square root of the number as a float."
+  },
+  {
+    "question": "What will be the output?\nfrom math import ceil\nprint(ceil(4.2))",
+    "options": [
+      "4",
+      "5",
+      "4.2",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "ceil() returns the smallest integer greater than or equal to the given number."
+  },
+  {
+    "question": "What will be the output?\nimport math\nprint(math.floor(5.9))",
+    "options": [
+      "6",
+      "5",
+      "5.9",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "floor() returns the largest integer less than or equal to the given value."
+  },
+  {
+    "question": "What will be the output?\nfrom statistics import mean\nprint(mean([2,4,6]))",
+    "options": [
+      "4",
+      "3",
+      "12",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Mean is the average of numbers: (2+4+6)/3 = 4."
+  },
+  {
+    "question": "Which statement correctly imports the entire math module?",
+    "options": [
+      "import math",
+      "include math",
+      "using math",
+      "math import"
+    ],
+    "answer": 0,
+    "explanation": "import math loads the entire math module."
+  },
+  {
+    "question": "Which statement imports only the sqrt() function from math module?",
+    "options": [
+      "import math.sqrt",
+      "from math import sqrt",
+      "math import sqrt",
+      "include sqrt from math"
+    ],
+    "answer": 1,
+    "explanation": "from math import sqrt imports only the sqrt function."
+  },
+  {
+    "question": "Which math function returns the absolute value of a number?",
+    "options": [
+      "fabs()",
+      "absval()",
+      "absolute()",
+      "magnitude()"
+    ],
+    "answer": 0,
+    "explanation": "math.fabs() returns the absolute value of a number."
+  },
+  {
+    "question": "Which module is used in Python to generate random numbers?",
+    "options": [
+      "statistics",
+      "math",
+      "random",
+      "numbers"
+    ],
+    "answer": 2,
+    "explanation": "random module is used for generating random numbers."
+  },
+  {
+    "question": "Which function returns a random integer between two given numbers?",
+    "options": [
+      "random()",
+      "randint()",
+      "randrange()",
+      "choice()"
+    ],
+    "answer": 1,
+    "explanation": "randint(a,b) returns a random integer between a and b inclusive."
+  },
+  {
+    "question": "Which statistics function returns the middle value of a dataset?",
+    "options": [
+      "mean()",
+      "mode()",
+      "median()",
+      "average()"
+    ],
+    "answer": 2,
+    "explanation": "median() returns the middle value in a sorted dataset."
+  },
+  {
+    "question": "Which statistics function returns the most frequently occurring value?",
+    "options": [
+      "mean()",
+      "median()",
+      "mode()",
+      "freq()"
+    ],
+    "answer": 2,
+    "explanation": "mode() returns the value that occurs most frequently."
+  },
+  {
+    "question": "Which constant from the math module represents the value of π?",
+    "options": [
+      "math.pi",
+      "math.e",
+      "math.sqrt",
+      "math.pow"
+    ],
+    "answer": 0,
+    "explanation": "math.pi represents the constant π (3.14159...)."
+  },
+  {
+    "question": "Assertion (A): Python modules help organize code into reusable components.\nReason (R): Modules contain functions and variables that can be imported and used in other programs.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Modules allow reuse of functions and variables, making programs organized and modular."
+  }
+]

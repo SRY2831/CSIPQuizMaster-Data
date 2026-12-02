@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Which option correctly defines Intellectual Property Rights (IPR)?",
+        "options": [
+            "Rights to use the Internet safely",
+            "Legal rights given to creators for their inventions and artistic works",
+            "Rules for protecting confidential data",
+            "Regulations for cybercrime prevention"
+        ],
+        "answer": 1,
+        "explanation": "IPR protects creations of the human mind such as inventions and artistic works."
+    },
+    {
+        "question": "An email asking you to verify bank details through a fake link is an example of:",
+        "options": [
+            "Hacking",
+            "Phishing",
+            "Cyberstalking",
+            "Data Mining"
+        ],
+        "answer": 1,
+        "explanation": "Phishing involves tricking users into revealing sensitive information."
+    },
+    {
+        "question": "e-waste refers to:",
+        "options": [
+            "Software that has become obsolete",
+            "Deleted data from storage",
+            "Computer viruses",
+            "Electronic devices that are no longer in use"
+        ],
+        "answer": 3,
+        "explanation": "E-waste includes discarded electronic equipment."
+    },
+    {
+        "question": "Which of the following is an example of cyber crime?",
+        "options": [
+            "Stealing a car",
+            "Phishing for personal information",
+            "Shoplifting",
+            "Vandalism"
+        ],
+        "answer": 1,
+        "explanation": "Phishing is a cyber crime involving fraudulent attempts to obtain sensitive data."
+    },
+    {
+        "question": "Stealing someone else’s intellectual work and presenting it as your own is called:",
+        "options": [
+            "Hacking",
+            "Plagiarism",
+            "Forgery",
+            "Cyber stalking"
+        ],
+        "answer": 1,
+        "explanation": "Plagiarism is the act of using someone else's work without proper credit."
+    },
+    {
+        "question": "Primary law in India related to cyber crime and e-commerce is:",
+        "options": [
+            "IT Act 1995",
+            "IT Act 1998",
+            "IT Act 2000",
+            "IT Act 2008"
+        ],
+        "answer": 2,
+        "explanation": "The Information Technology Act, 2000 governs cyber laws in India."
+    },
+    {
+        "question": "Which of the following is not a cyber crime?",
+        "options": [
+            "phishing",
+            "cyberstalking",
+            "identity theft",
+            "online chatting"
+        ],
+        "answer": 3,
+        "explanation": "Online chatting is not considered a cyber crime."
+    },
+    {
+        "question": "What does e-waste stand for?",
+        "options": [
+            "Environmental waste",
+            "Electronic waste",
+            "Electrical waste",
+            "Equipment waste"
+        ],
+        "answer": 1,
+        "explanation": "E-waste refers to discarded electronic devices."
+    },
+    {
+        "question": "E-waste contains heavy metals such as ______ and ______ which are highly toxic when ingested.",
+        "options": [
+            "Hydrogen and Mercury",
+            "Lead and Argon",
+            "Lead and Mercury",
+            "Hydrogen and Argon"
+        ],
+        "answer": 2,
+        "explanation": "Lead and mercury are toxic heavy metals found in e-waste."
+    },
+    {
+        "question": "Which among the following is identified as plagiarism?",
+        "options": [
+            "Paraphrasing with citation",
+            "Creating original content",
+            "Citing sources correctly",
+            "Quoting someone’s work without proper citation"
+        ],
+        "answer": 3,
+        "explanation": "Using someone’s work without citation is plagiarism."
+    },
+    {
+        "question": "Which of the following is NOT a form of plagiarism?",
+        "options": [
+            "Copying text word-for-word without citation",
+            "Paraphrasing someone else's ideas without attribution",
+            "Citing sources correctly in a bibliography",
+            "Submitting someone else's work as your own"
+        ],
+        "answer": 2,
+        "explanation": "Proper citation is ethical and not plagiarism."
+    },
+    {
+        "question": "What is phishing?",
+        "options": [
+            "A method of fishing in deep waters",
+            "A cyber attack where attackers impersonate legitimate organizations to steal sensitive information",
+            "A type of software used to enhance internet security",
+            "A technique for improving email marketing"
+        ],
+        "answer": 1,
+        "explanation": "Phishing involves fraudulent attempts to obtain sensitive data."
+    },
+    {
+        "question": "Posting a picture along with a description on a social media account leaves which type of digital footprint?",
+        "options": [
+            "Passive Digital Footprint",
+            "Graphical Digital Footprint",
+            "Active Digital Footprint",
+            "Social Digital Footprint"
+        ],
+        "answer": 2,
+        "explanation": "Active digital footprint is created when users knowingly share data online."
+    },
+    {
+        "question": "What type of intellectual property can be used to show that clothes are made by a company?",
+        "options": [
+            "Patents",
+            "Copyright",
+            "Trademark",
+            "Design"
+        ],
+        "answer": 2,
+        "explanation": "Trademark identifies products with a specific brand or company."
+    },
+    {
+        "question": "Which of the following is a recommended method for disposing of e-waste?",
+        "options": [
+            "Throwing it in the regular trash",
+            "Recycling through certified e-waste recyclers",
+            "Burning it in open spaces",
+            "Burying it in landfills"
+        ],
+        "answer": 1,
+        "explanation": "Certified e-waste recyclers ensure safe and eco-friendly disposal."
+    },
+    {
+        "question": "E-waste increasing day by day is a blessing for environment.",
+        "options": [
+            "True",
+            "False",
+          "",
+          ""
+        ],
+        "answer": 1,
+        "explanation": "Increase in e-waste harms the environment due to toxic substances; hence it is not a blessing."
+    },
+    {
+        "question": "If your geo-location is turned on while surfing the Internet, it creates:",
+        "options": [
+            "Active digital footprint",
+            "Passive digital footprint",
+            "Active e-footprint",
+            "Passive e-footprint"
+        ],
+        "answer": 1,
+        "explanation": "Geo-location tracking happens automatically, creating a passive digital footprint."
+    },
+    {
+        "question": "Dumping old computers into a local dumping yard creates which type of waste?",
+        "options": [
+            "Business waste",
+            "Commercial waste",
+            "E-waste",
+            "Green waste"
+        ],
+        "answer": 2,
+        "explanation": "Discarded electronic devices are categorized as e-waste."
+    },
+    {
+        "question": "Which of the following is not done by cyber criminals?",
+        "options": [
+            "Unauthorized account access",
+            "Mass attack using Trojans as botnets",
+            "Email spoofing and spamming",
+            "Report vulnerability in any system"
+        ],
+        "answer": 3,
+        "explanation": "Reporting vulnerabilities is an ethical activity, not cybercrime."
+    },
+    {
+        "question": "Which of the following is a responsible way to manage e-waste?",
+        "options": [
+            "Disposing electronic devices in landfills",
+            "Incinerating old electronic devices",
+            "Recycling or refurbishing electronic devices",
+            "Storing unused electronic devices permanently"
+        ],
+        "answer": 2,
+        "explanation": "Recycling or refurbishing helps reduce environmental damage."
+    }
+]

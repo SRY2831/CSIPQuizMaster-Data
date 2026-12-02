@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "Macroeconomics studies:",
+    "options": [
+      "Individual consumers",
+      "Individual firms",
+      "Aggregate economic variables",
+      "Individual markets"
+    ],
+    "answer": 2,
+    "explanation": "Macroeconomics deals with aggregates like national income, employment, and price level, not individual units."
+  },
+  {
+    "question": "Which of the following is a macroeconomic variable?",
+    "options": [
+      "Price of a pen",
+      "Wage of a worker",
+      "National income",
+      "Output of a firm"
+    ],
+    "answer": 2,
+    "explanation": "National income represents total income of the economy, making it a macro variable."
+  },
+  {
+    "question": "The term “aggregate” means:",
+    "options": [
+      "Individual units",
+      "Average of values",
+      "Total of individual units",
+      "Single market"
+    ],
+    "answer": 2,
+    "explanation": "Aggregate refers to the sum total of all individual units in the economy."
+  },
+  {
+    "question": "Father of modern macroeconomics is:",
+    "options": [
+      "Adam Smith",
+      "Alfred Marshall",
+      "J.M. Keynes",
+      "David Ricardo"
+    ],
+    "answer": 2,
+    "explanation": "Keynes laid the foundation of modern macroeconomics through his analysis of employment and demand."
+  },
+  {
+    "question": "Which problem is mainly studied in macroeconomics?",
+    "options": [
+      "Consumer equilibrium",
+      "Cost of production",
+      "Unemployment",
+      "Price determination"
+    ],
+    "answer": 2,
+    "explanation": "Unemployment is an economy-wide issue, hence a macroeconomic problem."
+  },
+  {
+    "question": "National income refers to:",
+    "options": [
+      "Income of firms",
+      "Income of households",
+      "Total income of an economy",
+      "Government income"
+    ],
+    "answer": 2,
+    "explanation": "National income includes income earned by all factors of production in an economy."
+  },
+  {
+    "question": "GDP measures:",
+    "options": [
+      "Welfare",
+      "Population",
+      "Total production",
+      "Income inequality"
+    ],
+    "answer": 2,
+    "explanation": "GDP measures the market value of final goods and services produced within a country."
+  },
+  {
+    "question": "Which is a stock variable?",
+    "options": [
+      "Income",
+      "Investment",
+      "Wealth",
+      "Expenditure"
+    ],
+    "answer": 2,
+    "explanation": "Wealth is measured at a point of time, so it is a stock variable."
+  },
+  {
+    "question": "Inflation refers to:",
+    "options": [
+      "Rise in income",
+      "Fall in prices",
+      "General rise in price level",
+      "Increase in output"
+    ],
+    "answer": 2,
+    "explanation": "Inflation is a sustained increase in the general price level of goods and services."
+  },
+  {
+    "question": "Aggregate demand means:",
+    "options": [
+      "Demand for one good",
+      "Demand by one consumer",
+      "Total demand in the economy",
+      "Foreign demand"
+    ],
+    "answer": 2,
+    "explanation": "Aggregate demand represents total demand for final goods and services in an economy."
+  },
+  {
+    "question": "Macroeconomics helps mainly in:",
+    "options": [
+      "Profit maximization",
+      "Consumer choice",
+      "Policy formulation",
+      "Cost analysis"
+    ],
+    "answer": 2,
+    "explanation": "Macroeconomics guides government policies to control inflation, unemployment, and growth."
+  },
+  {
+    "question": "Which is NOT a macroeconomic issue?",
+    "options": [
+      "Inflation",
+      "Poverty",
+      "Unemployment",
+      "Pricing of soap"
+    ],
+    "answer": 3,
+    "explanation": "Pricing of a single commodity is a microeconomic issue."
+  },
+  {
+    "question": "Classical economists believed in:",
+    "options": [
+      "Government intervention",
+      "Central planning",
+      "Laissez-faire",
+      "Welfare state"
+    ],
+    "answer": 2,
+    "explanation": "Classical economists believed markets are self-regulating with minimal government intervention."
+  },
+  {
+    "question": "Say’s Law states that:",
+    "options": [
+      "Demand creates supply",
+      "Supply creates its own demand",
+      "Prices are rigid",
+      "Savings cause unemployment"
+    ],
+    "answer": 1,
+    "explanation": "Say’s Law assumes that production generates income sufficient to purchase output."
+  },
+  {
+    "question": "The Great Depression occurred in:",
+    "options": [
+      "1914",
+      "1929",
+      "1947",
+      "1955"
+    ],
+    "answer": 1,
+    "explanation": "The Great Depression began in 1929 and led to mass unemployment."
+  },
+  {
+    "question": "Keynes opposed:",
+    "options": [
+      "Government intervention",
+      "Aggregate demand",
+      "Say’s Law",
+      "Public spending"
+    ],
+    "answer": 2,
+    "explanation": "Keynes rejected Say’s Law, arguing that demand deficiency can cause unemployment."
+  },
+  {
+    "question": "According to Keynes, unemployment exists due to:",
+    "options": [
+      "High population",
+      "Wage rigidity",
+      "Lack of effective demand",
+      "Excess supply"
+    ],
+    "answer": 2,
+    "explanation": "Keynes believed insufficient aggregate demand leads to unemployment."
+  },
+  {
+    "question": "Economic agents are:",
+    "options": [
+      "Markets",
+      "Institutions",
+      "Decision-making units",
+      "Consumers only"
+    ],
+    "answer": 2,
+    "explanation": "Economic agents make economic decisions regarding production, consumption, and distribution."
+  },
+  {
+    "question": "Households supply:",
+    "options": [
+      "Goods",
+      "Services",
+      "Factors of production",
+      "Capital goods"
+    ],
+    "answer": 2,
+    "explanation": "Households own factors like land, labour, and capital."
+  },
+  {
+    "question": "Firms produce:",
+    "options": [
+      "Factors",
+      "Raw materials",
+      "Goods and services",
+      "Capital only"
+    ],
+    "answer": 2,
+    "explanation": "Firms use factors of production to produce goods and services."
+  },
+  {
+    "question": "If households increase savings, the circular flow will:",
+    "options": [
+      "Increase",
+      "Stop",
+      "Reduce temporarily",
+      "Become faster"
+    ],
+    "answer": 2,
+    "explanation": "Savings are leakages; increased savings reduce expenditure and income flow."
+  },
+  {
+    "question": "An economy without government and foreign sector is called:",
+    "options": [
+      "Open economy",
+      "Mixed economy",
+      "Closed economy",
+      "Four-sector economy"
+    ],
+    "answer": 2,
+    "explanation": "Closed economy includes only households and firms."
+  },
+  {
+    "question": "Which disturbs the circular flow?",
+    "options": [
+      "Consumption",
+      "Wages",
+      "Savings",
+      "Rent"
+    ],
+    "answer": 2,
+    "explanation": "Savings withdraw money from the income flow."
+  },
+  {
+    "question": "Government expenditure is called:",
+    "options": [
+      "Leakage",
+      "Injection",
+      "Saving",
+      "Transfer"
+    ],
+    "answer": 1,
+    "explanation": "Government spending adds money into the circular flow."
+  },
+  {
+    "question": "Exports are injections because they:",
+    "options": [
+      "Increase imports",
+      "Bring foreign income",
+      "Increase savings",
+      "Reduce demand"
+    ],
+    "answer": 1,
+    "explanation": "Exports bring income from the rest of the world into the domestic economy."
+  },
+  {
+    "question": "Which is NOT a leakage?",
+    "options": [
+      "Savings",
+      "Taxes",
+      "Imports",
+      "Investment"
+    ],
+    "answer": 3,
+    "explanation": "Investment adds to income, hence it is an injection."
+  },
+  {
+    "question": "Increase in government spending will:",
+    "options": [
+      "Reduce income",
+      "Increase income",
+      "Stop circular flow",
+      "Reduce demand"
+    ],
+    "answer": 1,
+    "explanation": "Government spending increases aggregate demand and income."
+  },
+  {
+    "question": "Imports lead to:",
+    "options": [
+      "Injection",
+      "Leakage",
+      "Transfer",
+      "Investment"
+    ],
+    "answer": 1,
+    "explanation": "Imports cause outflow of income from the domestic economy."
+  },
+  {
+    "question": "Which sector collects taxes?",
+    "options": [
+      "Firms",
+      "Households",
+      "Government",
+      "Foreign sector"
+    ],
+    "answer": 2,
+    "explanation": "Government collects taxes to finance public expenditure."
+  },
+  {
+    "question": "Keynes focused mainly on:",
+    "options": [
+      "Long run growth",
+      "Short run fluctuations",
+      "Supply side",
+      "Trade theory"
+    ],
+    "answer": 1,
+    "explanation": "Keynes analyzed short-run economic instability and unemployment."
+  },
+  {
+    "question": "If investment is greater than savings, national income will:",
+    "options": [
+      "Decrease",
+      "Remain constant",
+      "Increase",
+      "Become zero"
+    ],
+    "answer": 2,
+    "explanation": "When investment exceeds savings, injections are greater than leakages, leading to an expansion of income."
+  },
+  {
+    "question": "Which assumption is necessary for smooth circular flow?",
+    "options": [
+      "Presence of savings",
+      "Presence of taxes",
+      "No hoarding of money",
+      "Government intervention"
+    ],
+    "answer": 2,
+    "explanation": "Hoarding withdraws money from circulation and disrupts the flow of income."
+  },
+  {
+    "question": "In real flow, households provide:",
+    "options": [
+      "Money",
+      "Goods",
+      "Factors of production",
+      "Taxes"
+    ],
+    "answer": 2,
+    "explanation": "Real flow refers to flow of goods and services; households provide factor services."
+  },
+  {
+    "question": "In money flow, firms pay households in the form of:",
+    "options": [
+      "Taxes",
+      "Subsidies",
+      "Factor payments",
+      "Transfers"
+    ],
+    "answer": 2,
+    "explanation": "Firms pay wages, rent, interest, and profit to households for factor services."
+  },
+  {
+    "question": "Which sector stabilizes the economy during recession?",
+    "options": [
+      "Household sector",
+      "Firm sector",
+      "Government sector",
+      "Foreign sector"
+    ],
+    "answer": 2,
+    "explanation": "Government uses fiscal policy (spending, taxation) to stabilise income and employment."
+  },
+  {
+    "question": "Which action increases aggregate demand directly?",
+    "options": [
+      "Increase in savings",
+      "Increase in taxes",
+      "Increase in government expenditure",
+      "Increase in imports"
+    ],
+    "answer": 2,
+    "explanation": "Government spending is an injection and directly raises aggregate demand."
+  },
+  {
+    "question": "Which statement best describes macroeconomics?",
+    "options": [
+      "Study of individual firms",
+      "Study of price of one good",
+      "Study of economy-wide aggregates",
+      "Study of consumer behavior"
+    ],
+    "answer": 2,
+    "explanation": "Macroeconomics focuses on aggregates like total output, income, and employment."
+  },
+  {
+    "question": "If imports rise without a rise in exports, national income will:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Remain unchanged",
+      "Double"
+    ],
+    "answer": 1,
+    "explanation": "Imports are leakages; higher imports reduce domestic income."
+  },
+  {
+    "question": "Which of the following is an injection in a three-sector economy?",
+    "options": [
+      "Savings",
+      "Taxes",
+      "Government expenditure",
+      "Imports"
+    ],
+    "answer": 2,
+    "explanation": "Government spending adds income to the economy."
+  },
+  {
+    "question": "Which policy is recommended by Keynes during depression?",
+    "options": [
+      "Cut government spending",
+      "Increase taxes",
+      "Increase government spending",
+      "Reduce money supply"
+    ],
+    "answer": 2,
+    "explanation": "Keynes supported expansionary fiscal policy to boost demand."
+  },
+  {
+    "question": "Assertion (A): Macroeconomics studies national income. Reason (R): National income represents aggregate income of an economy.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "National income is an aggregate, hence a key subject of macroeconomics."
+  },
+  {
+    "question": "A: Keynes rejected Say’s Law. R: He believed demand deficiency can cause unemployment.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "Keynes argued supply does not automatically create demand."
+  },
+  {
+    "question": "A: Savings are considered leakages. R: Savings reduce consumption expenditure.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "Savings withdraw income from the spending stream."
+  },
+  {
+    "question": "A: Government expenditure is an injection. R: It increases aggregate demand.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "Government spending adds money into the circular flow."
+  },
+  {
+    "question": "A: Imports disturb the circular flow. R: Imports cause outflow of income.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "Money spent on imports leaves the domestic economy."
+  },
+  {
+    "question": "A: Classical economists believed in full employment. R: They assumed wages and prices are flexible.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "Flexibility ensures self-correction and full employment."
+  },
+  {
+    "question": "A: Taxes are leakages. R: Taxes reduce disposable income.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "Taxes reduce household spending capacity."
+  },
+  {
+    "question": "A: Exports are injections. R: Exports generate income from foreign countries.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "Export earnings increase domestic income."
+  },
+  {
+    "question": "A: Circular flow assumes no government. R: Government creates injections and leakages.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 1,
+    "explanation": "Circular flow can exist with or without government; R is true but not explanation of A."
+  },
+  {
+    "question": "A: Effective demand determines output. R: Firms produce according to expected demand.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": "Output adjusts to demand in Keynesian theory."
+  },
+  {
+    "question": "A: Inflation is a macroeconomic problem. R: It affects the general price level.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "A: Household sector owns factors of production. R: Firms hire factors for production.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "A: Government intervenes to stabilize the economy. R: It uses fiscal policy.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "A: Imports are injections. R: They cause income outflow.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 3,
+    "explanation": "Imports are leakages, not injections."
+  },
+  {
+    "question": "A: Saving equals investment at equilibrium. R: Leakages equal injections.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "A: Circular flow is a continuous process. R: Income generates expenditure which again generates income.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "A: Macroeconomics ignores individual behaviour. R: It focuses on aggregate behaviour.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "question": "A: Foreign sector is included in four-sector economy. R: It represents trade with rest of the world.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "A: Keynes supported deficit financing. R: He wanted to increase effective demand.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "A: Firms aim at profit maximization. R: Profit is a factor payment.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true, R is false",
+      "A is false, R is true"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "question": "Which statement is correct?",
+    "options": [
+      "Macroeconomics studies individuals",
+      "Microeconomics studies aggregates",
+      "Macroeconomics studies national income",
+      "Both study the same variables"
+    ],
+    "answer": 2,
+    "explanation": "National income is a macroeconomic aggregate."
+  },
+  {
+    "question": "Identify the incorrect statement:",
+    "options": [
+      "Savings are leakage",
+      "Investment is injection",
+      "Imports are injection",
+      "Taxes are leakage"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "In a two-sector economy:",
+    "options": [
+      "Government exists",
+      "Foreign sector exists",
+      "Only households and firms exist",
+      "Banks exist"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "Which income is earned by labour?",
+    "options": [
+      "Rent",
+      "Interest",
+      "Profit",
+      "Wages"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "question": "Which of the following increases circular flow?",
+    "options": [
+      "Savings",
+      "Imports",
+      "Government spending",
+      "Taxes"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "Which statement about Keynes is true?",
+    "options": [
+      "Supported Say’s Law",
+      "Favored free markets",
+      "Advocated government intervention",
+      "Ignored unemployment"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "Circular flow explains:",
+    "options": [
+      "Price determination",
+      "Income distribution",
+      "Flow of income and goods",
+      "Consumer equilibrium"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "In three-sector economy, which exists?",
+    "options": [
+      "Imports",
+      "Exports",
+      "Government",
+      "Foreign trade"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "Which is NOT an economic agent?",
+    "options": [
+      "Household",
+      "Firm",
+      "Government",
+      "Market"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "question": "Effective demand means:",
+    "options": [
+      "Individual demand",
+      "Total supply",
+      "Demand backed by purchasing power",
+      "Future demand"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "Taxes are treated as a leakage in the circular flow because they:",
+    "options": [
+      "Increase government income",
+      "Reduce production",
+      "Reduce disposable income of households",
+      "Increase consumption"
+    ],
+    "answer": 2,
+    "explanation": "Taxes reduce the income available with households for consumption, thereby withdrawing money from the flow."
+  },
+  {
+    "question": "Which of the following is an injection into the circular flow of income?",
+    "options": [
+      "Savings",
+      "Taxes",
+      "Imports",
+      "Exports"
+    ],
+    "answer": 3,
+    "explanation": "Exports bring income from foreign countries into the domestic economy."
+  },
+  {
+    "question": "Savings disturb the circular flow of income because they:",
+    "options": [
+      "Increase production",
+      "Reduce government revenue",
+      "Withdraw income from consumption",
+      "Increase investment"
+    ],
+    "answer": 2,
+    "explanation": "Savings reduce consumption expenditure, causing a break in income flow."
+  },
+  {
+    "question": "Which of the following restores the circular flow of income?",
+    "options": [
+      "Increase in savings",
+      "Increase in imports",
+      "Increase in government expenditure",
+      "Increase in taxes"
+    ],
+    "answer": 2,
+    "explanation": "Government expenditure is an injection that adds money to the economy."
+  },
+  {
+    "question": "Imports cause a leakage in the circular flow because they:",
+    "options": [
+      "Increase foreign income",
+      "Reduce domestic production",
+      "Cause outflow of income",
+      "Increase domestic consumption"
+    ],
+    "answer": 2,
+    "explanation": "Payments for imports flow out of the domestic economy."
+  },
+  {
+    "question": "Classical economists believed that the economy is self-adjusting because:",
+    "options": [
+      "Government controls prices",
+      "Demand always exceeds supply",
+      "Wages and prices are flexible",
+      "Savings always equal investment"
+    ],
+    "answer": 2,
+    "explanation": "Flexible wages and prices ensure full employment automatically."
+  },
+  {
+    "question": "Keynes focused mainly on the short run because:",
+    "options": [
+      "Long run does not exist",
+      "Markets adjust quickly",
+      "Unemployment is a short-run problem",
+      "Long-run growth was unimportant"
+    ],
+    "answer": 2,
+    "explanation": "Keynes addressed short-run fluctuations and unemployment."
+  },
+  {
+    "question": "A four-sector economy includes:",
+    "options": [
+      "Households, firms, banks, government",
+      "Households, firms, government, foreign sector",
+      "Firms, banks, government, foreign sector",
+      "Households, firms, NGOs, foreign sector"
+    ],
+    "answer": 1,
+    "explanation": "Four-sector model includes households, firms, government, and foreign sector."
+  },
+  {
+    "question": "Firms hire factors of production from:",
+    "options": [
+      "Government",
+      "Foreign sector",
+      "Households",
+      "Banks"
+    ],
+    "answer": 2,
+    "explanation": "Households own and supply factors like labour, land, and capital."
+  },
+  {
+    "question": "Households spend their income mainly on:",
+    "options": [
+      "Raw materials",
+      "Intermediate goods",
+      "Final goods and services",
+      "Capital goods"
+    ],
+    "answer": 2,
+    "explanation": "Consumption expenditure is on final goods and services."
+  },
+  {
+    "question": "Which of the following is an example of an injection?",
+    "options": [
+      "Saving",
+      "Investment",
+      "Tax",
+      "Import"
+    ],
+    "answer": 1,
+    "explanation": "Investment adds to income and production, increasing circular flow."
+  },
+  {
+    "question": "Circular flow of income is described as continuous because:",
+    "options": [
+      "Income never changes",
+      "Production never stops",
+      "Income generates expenditure and expenditure generates income",
+      "Government controls income"
+    ],
+    "answer": 2,
+    "explanation": "Income and expenditure move in a continuous cycle."
+  },
+  {
+    "question": "Inflation reduces purchasing power because it:",
+    "options": [
+      "Increases income",
+      "Increases employment",
+      "Raises general price level",
+      "Reduces production"
+    ],
+    "answer": 2,
+    "explanation": "Rising prices reduce the real value of money."
+  },
+  {
+    "question": "Macroeconomics is concerned with:",
+    "options": [
+      "Individual choices",
+      "Individual firms",
+      "Economic aggregates",
+      "Price of a commodity"
+    ],
+    "answer": 2,
+    "explanation": "Macroeconomics studies totals like national income and employment."
+  },
+  {
+    "question": "Which of the following is a function of government in macroeconomics?",
+    "options": [
+      "Price fixation of individual goods",
+      "Consumer choice",
+      "Economic stabilization",
+      "Profit maximization"
+    ],
+    "answer": 2,
+    "explanation": "Government intervenes to stabilize the economy."
+  },
+  {
+    "question": "Rent is the income earned by:",
+    "options": [
+      "Labor",
+      "Capital",
+      "Land",
+      "Entrepreneur"
+    ],
+    "answer": 2,
+    "explanation": "Rent is the reward for land."
+  },
+  {
+    "question": "Interest is the income earned by:",
+    "options": [
+      "Labour",
+      "Capital",
+      "Land",
+      "Entrepreneur"
+    ],
+    "answer": 1,
+    "explanation": "Interest is the return on capital."
+  },
+  {
+    "question": "Profit is the income of the:",
+    "options": [
+      "Labour",
+      "Capitalist",
+      "Entrepreneur",
+      "Landowner"
+    ],
+    "answer": 2,
+    "explanation": "Profit is earned by entrepreneurs for risk-taking."
+  },
+  {
+    "question": "Leakages in circular flow lead to:",
+    "options": [
+      "Increase in income",
+      "Stability in income",
+      "Decrease in income",
+      "No effect on income"
+    ],
+    "answer": 2,
+    "explanation": "Leakages withdraw money, reducing income flow."
+  },
+  {
+    "question": "Injections in circular flow lead to:",
+    "options": [
+      "Decrease in income",
+      "No change in income",
+      "Increase in income",
+      "Collapse of economy"
+    ],
+    "answer": 2,
+    "explanation": "Injections add money to the economy."
+  },
+  {
+    "question": "A closed economy is one which has:",
+    "options": [
+      "No government",
+      "No saving",
+      "No foreign trade",
+      "No taxation"
+    ],
+    "answer": 2,
+    "explanation": "Closed economy does not interact with the foreign sector."
+  },
+  {
+    "question": "An open economy includes:",
+    "options": [
+      "Only households and firms",
+      "Only government",
+      "Foreign trade",
+      "Central bank only"
+    ],
+    "answer": 2,
+    "explanation": "Open economy trades with the rest of the world."
+  },
+  {
+    "question": "Factor market connects:",
+    "options": [
+      "Firms and firms",
+      "Households and firms",
+      "Government and firms",
+      "Foreign sector and households"
+    ],
+    "answer": 1,
+    "explanation": "Factors flow from households to firms."
+  },
+  {
+    "question": "Goods market deals in:",
+    "options": [
+      "Factors of production",
+      "Raw materials",
+      "Intermediate goods",
+      "Final goods and services"
+    ],
+    "answer": 3,
+    "explanation": "Only final goods are included to avoid double counting."
+  },
+  {
+    "question": "Government collects revenue mainly through:",
+    "options": [
+      "Wages",
+      "Profits",
+      "Taxes",
+      "Savings"
+    ],
+    "answer": 2,
+    "explanation": "Taxes are the main source of government revenue."
+  },
+  {
+    "question": "Transfer payments do not create output because:",
+    "options": [
+      "They increase demand",
+      "They are rewards for factors",
+      "No good or service is produced in return",
+      "They increase income"
+    ],
+    "answer": 2,
+    "explanation": "Transfer payments are unilateral and not linked to production."
+  },
+  {
+    "question": "Circular flow links:",
+    "options": [
+      "Production and consumption",
+      "Income and expenditure",
+      "Goods and money",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "Circular flow shows the interdependence of production, income, and expenditure."
+  },
+  {
+    "question": "According to Keynes, employment depends on:",
+    "options": [
+      "Supply of labour",
+      "Capital formation",
+      "Effective demand",
+      "Population"
+    ],
+    "answer": 2,
+    "explanation": "Higher effective demand leads to higher output and employment."
+  },
+  {
+    "question": "The primary objective of macroeconomics is to achieve:",
+    "options": [
+      "Profit maximization",
+      "Consumer satisfaction",
+      "Economic stability",
+      "Price fixation"
+    ],
+    "answer": 2,
+    "explanation": "Macroeconomics aims to ensure growth, stability, and full employment."
+  },
+  {
+    "question": "Keynesian theory supports:",
+    "options": [
+      "Complete free market",
+      "No government role",
+      "Government intervention",
+      "Barter economy"
+    ],
+    "answer": 2,
+    "explanation": "Keynes advocated active government intervention to manage demand."
+  }
+]

@@ -2,9 +2,577 @@
   {
     "subject": "Computer",
     "topic": "Python Basics",
-    "setName": "Set 5",
-    "fileId": "Set5_Python_Basic.json",
+    "setName": "Set1",
+    "fileId": "computer_science/Python_Basic/Set1_Python_Basic.json",
     "version": 1,
-    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/questions/Set5_Python_Basic.json"
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Python_Basic/Set1_Python_Basic.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Python Basics",
+    "setName": "Set2",
+    "fileId": "computer_science/Python_Basic/Set2_Python_Basic.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Python_Basic/Set2_Python_Basic.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Python Basics",
+    "setName": "Set3",
+    "fileId": "computer_science/Python_Basic/Set3_Python_Basic.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Python_Basic/Set3_Python_Basic.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Python Basics",
+    "setName": "Set4",
+    "fileId": "computer_science/Python_Basic/Set4_Python_Basic.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Python_Basic/Set4_Python_Basic.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "String",
+    "setName": "Set1",
+    "fileId": "computer_science/String/Set1_String.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/String/Set1_String.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "String",
+    "setName": "Set2",
+    "fileId": "computer_science/String/Set2_String.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/String/Set2_String.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "String",
+    "setName": "Set3",
+    "fileId": "computer_science/String/Set3_String.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/String/Set3_String.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "List and Tuple",
+    "setName": "Set1",
+    "fileId": "computer_science/List_and_Tuple/Set1_List_and_Tuple.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/List_and_Tuple/Set1_List_and_Tuple.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "List and Tuple",
+    "setName": "Set2",
+    "fileId": "computer_science/List_and_Tuple/Set2_List_and_Tuple.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/List_and_Tuple/Set2_List_and_Tuple.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "List and Tuple",
+    "setName": "Set3",
+    "fileId": "computer_science/List_and_Tuple/Set3_List_and_Tuple.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/List_and_Tuple/Set3_List_and_Tuple.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Dictionary",
+    "setName": "Set1",
+    "fileId": "computer_science/Dictionary/Set1_Dictionary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Dictionary/Set1_Dictionary.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Dictionary",
+    "setName": "Set2",
+    "fileId": "computer_science/Dictionary/Set2_Dictionary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Dictionary/Set2_Dictionary.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Modules",
+    "setName": "Set1",
+    "fileId": "computer_science/Modules/Set1_Modules.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Modules/Set1_Modules.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Modules",
+    "setName": "Set2",
+    "fileId": "computer_science/Modules/Set2_Modules.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Modules/Set2_Modules.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Function and Stack",
+    "setName": "Set1",
+    "fileId": "computer_science/Functions_and_Stack/Set1_Functions_and_Stack.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Functions_and_Stack/Set1_Functions_and_Stack.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Function and Stack",
+    "setName": "Set2",
+    "fileId": "computer_science/Functions_and_Stack/Set2_Functions_and_Stack.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Functions_and_Stack/Set2_Functions_and_Stack.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "File Handling",
+    "setName": "Set1",
+    "fileId": "computer_science/File_Handling/Set1_File_Handling.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/File_Handling/Set1_File_Handling.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "File Handling",
+    "setName": "Set2",
+    "fileId": "computer_science/File_Handling/Set2_File_Handling.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/File_Handling/Set2_File_Handling.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "SQL",
+    "setName": "Set1",
+    "fileId": "computer_science/SQL/Set1_SQL.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/SQL/Set1_SQL.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "SQL",
+    "setName": "Set2",
+    "fileId": "computer_science/SQL/Set2_SQL.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/SQL/Set2_SQL.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "SQL",
+    "setName": "Set3",
+    "fileId": "computer_science/SQL/Set3_SQL.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/SQL/Set3_SQL.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "SQL",
+    "setName": "Set4",
+    "fileId": "computer_science/SQL/Set4_SQL.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/SQL/Set4_SQL.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Connectivity and Exception Handling",
+    "setName": "Set1",
+    "fileId": "computer_science/Connectivity_and_Exception_Handling/Set1_Connectivity_and_Exception_Handling.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Connectivity_and_Exception_Handling/Set1_Connectivity_and_Exception_Handling.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Connectivity and Exception Handling",
+    "setName": "Set2",
+    "fileId": "computer_science/Connectivity_and_Exception_Handling/Set2_Connectivity_and_Exception_Handling.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Connectivity_and_Exception_Handling/Set2_Connectivity_and_Exception_Handling.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Computer Network",
+    "setName": "Set1",
+    "fileId": "computer_science/Computer_Network/Set1_Computer_Network.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Computer_Network/Set1_Computer_Network.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Computer Network",
+    "setName": "Set2",
+    "fileId": "computer_science/Computer_Network/Set2_Computer_Network.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Computer_Network/Set2_Computer_Network.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "Computer Network",
+    "setName": "Set3",
+    "fileId": "computer_science/Computer_Network/Set3_Computer_Network.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Computer_Network/Set3_Computer_Network.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Board QP",
+    "setName": "CS_2025_Main",
+    "fileId": "computer_science/CBSE Board QP/CBSE 2025 Board.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Board%20QP/CBSE%202025%20Board.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Board QP",
+    "setName": "CS_2024_Main",
+    "fileId": "computer_science/CBSE Board QP/CBSE 2024 Board.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Board%20QP/CBSE%202024%20Board.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Board QP",
+    "setName": "CS_2023_Main",
+    "fileId": "computer_science/CBSE Board QP/CBSE 2023 Board.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Board%20QP/CBSE%202023%20Board.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Board QP",
+    "setName": "CS_2025_Supplementary",
+    "fileId": "computer_science/CBSE Board QP/CBSE 2025 Supplementary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Board%20QP/CBSE%202025%20Supplementary.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Board QP",
+    "setName": "CS_2024_Supplementary",
+    "fileId": "computer_science/CBSE Board QP/CBSE 2024 Supplementary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Board%20QP/CBSE%202024%20Supplementary.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Board QP",
+    "setName": "CS_2023_Supplementary",
+    "fileId": "computer_science/CBSE Board QP/CBSE 2023 Supplementary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Board%20QP/CBSE%202023%20Supplementary.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Sample Paper",
+    "setName": "CBSE SQP 2025-2026",
+    "fileId": "computer_science/CBSE Sample Paper/CBSE_SQP_2025-2026.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Sample%20Paper/CBSE_SQP_2025-2026.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Sample Paper",
+    "setName": "CBSE SQP 2024-2025",
+    "fileId": "computer_science/CBSE Sample Paper/CBSE_SQP_2024-2025.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Sample%20Paper/CBSE_SQP_2024-2025.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Sample Paper",
+    "setName": "CBSE SQP 2023-2024",
+    "fileId": "computer_science/CBSE Sample Paper/CBSE_SQP_2023-2024.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Sample%20Paper/CBSE_SQP_2023-2024.json"
+  },
+  {
+    "subject": "Computer",
+    "topic": "CBSE Sample Paper",
+    "setName": "CBSE SQP 2022-2023",
+    "fileId": "computer_science/CBSE Sample Paper/CBSE_SQP_2022-2023.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/CBSE%20Sample%20Paper/CBSE_SQP_2022-2023.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Series",
+    "setName": "Set1",
+    "fileId": "informatics_practices/series/Set1_Series.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/series/Set1_Series.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Series",
+    "setName": "Set2",
+    "fileId": "informatics_practices/series/Set2_Series.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/series/Set2_Series.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Series",
+    "setName": "Set3",
+    "fileId": "informatics_practices/series/Set3_Series.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/series/Set3_Series.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "DataFrame",
+    "setName": "Set1",
+    "fileId": "informatics_practices/dataframe/Set1_DataFrame.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/dataframe/Set1_DataFrame.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "DataFrame",
+    "setName": "Set2",
+    "fileId": "informatics_practices/dataframe/Set2_DataFrame.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/dataframe/Set2_DataFrame.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "DataFrame",
+    "setName": "Set3",
+    "fileId": "informatics_practices/dataframe/Set3_DataFrame.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/dataframe/Set3_DataFrame.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "SQL",
+    "setName": "Set1",
+    "fileId": "informatics_practices/sql/Set1_SQL.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/sql/Set1_SQL.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "SQL",
+    "setName": "Set2",
+    "fileId": "informatics_practices/sql/Set2_SQL.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/sql/Set2_SQL.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "SQL",
+    "setName": "Set3",
+    "fileId": "informatics_practices/sql/Set3_SQL.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/sql/Set3_SQL.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "SQL",
+    "setName": "Set4",
+    "fileId": "informatics_practices/sql/Set4_SQL.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/sql/Set4_SQL.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Computer Networks",
+    "setName": "Set1",
+    "fileId": "informatics_practices/networks/Set1_Networks.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/networks/Set1_Networks.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Computer Networks",
+    "setName": "Set2",
+    "fileId": "informatics_practices/networks/Set2_Networks.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/networks/Set2_Networks.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Computer Networks",
+    "setName": "Set3",
+    "fileId": "informatics_practices/networks/Set3_Networks.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/networks/Set3_Networks.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Computer Networks",
+    "setName": "Set4",
+    "fileId": "informatics_practices/networks/Set4_Networks.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/networks/Set4_Networks.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Societal Impact",
+    "setName": "Set1",
+    "fileId": "informatics_practices/soceital/Set1_Societal_Impact.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/soceital/Set1_Societal_Impact.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Societal Impact",
+    "setName": "Set2",
+    "fileId": "informatics_practices/soceital/Set2_Societal_Impact.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/soceital/Set2_Societal_Impact.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Societal Impact",
+    "setName": "Set3",
+    "fileId": "informatics_practices/soceital/Set3_Societal_Impact.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/soceital/Set3_Societal_Impact.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Societal Impact",
+    "setName": "Set4",
+    "fileId": "informatics_practices/soceital/Set4_Societal_Impact.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/soceital/Set4_Societal_Impact.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Matplotlib",
+    "setName": "Set1",
+    "fileId": "informatics_practices/matplotlib/Set1_Matplotlib.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/matplotlib/Set1_Matplotlib.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Matplotlib",
+    "setName": "Set2",
+    "fileId": "informatics_practices/matplotlib/Set2_Matplotlib.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/matplotlib/Set2_Matplotlib.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "Matplotlib",
+    "setName": "Set3",
+    "fileId": "informatics_practices/matplotlib/Set3_Matplotlib.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/matplotlib/Set3_Matplotlib.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "CBSE_Board_Paper",
+    "setName": "2025_Main",
+    "fileId": "informatics_practices/cbse_board_paper/IP065_2025_Main.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/cbse_board_paper/IP065_2025_Main.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "CBSE_Board_Paper",
+    "setName": "2024_Main",
+    "fileId": "informatics_practices/cbse_board_paper/IP065_2024_Main.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/cbse_board_paper/IP065_2024_Main.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "CBSE_Board_Paper",
+    "setName": "2023_Main",
+    "fileId": "informatics_practices/cbse_board_paper/IP065_2023_Main.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/cbse_board_paper/IP065_2023_Main.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "CBSE_Board_Paper",
+    "setName": "2022_Main",
+    "fileId": "informatics_practices/cbse_board_paper/IP065_2022_Main.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/cbse_board_paper/IP065_2022_Main.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "CBSE_Board_Paper",
+    "setName": "2025_Supplementary",
+    "fileId": "informatics_practices/cbse_board_paper/IP065_2025_Supplementary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/cbse_board_paper/IP065_2025_Supplementary.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "CBSE_Board_Paper",
+    "setName": "2024_Supplementary",
+    "fileId": "informatics_practices/cbse_board_paper/IP065_2024_Supplementary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/cbse_board_paper/IP065_2024_Supplementary.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "CBSE_Board_Paper",
+    "setName": "2023_Supplementary",
+    "fileId": "informatics_practices/cbse_board_paper/IP065_2023_Supplementary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/cbse_board_paper/IP065_2023_Supplementary.json"
+  },
+  {
+    "subject": "IP",
+    "topic": "CBSE_Board_Paper",
+    "setName": "2022_Supplementary",
+    "fileId": "informatics_practices/cbse_board_paper/IP065_2022_Supplementary.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/informatics_practices/cbse_board_paper/IP065_2022_Supplementary.json"
+  },
+  {
+    "subject": "Economics",
+    "topic": "Macro Economics",
+    "setName": "Set1",
+    "fileId": "economics/Macro/Macroeconomics_1.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/economics/Macro/Macroeconomics_1.json"
+  },
+  {
+    "subject": "Economics",
+    "topic": "Nation Income Accounting",
+    "setName": "Set1",
+    "fileId": "economics/National_Income/National_Income_Accounting_1.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/economics/National_Income/National_Income_Accounting_1.json"
+  },
+  {
+    "subject": "Economics",
+    "topic": "Money and Banking",
+    "setName": "Set1",
+    "fileId": "economics/Money/Money_and_Banking_1.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/economics/Money/Money_and_Banking_1.json"
+  },
+  {
+    "subject": "Economics",
+    "topic": "Determination of Income & Employment",
+    "setName": "Set1",
+    "fileId": "economics/Determination of Income & Employment/Chapter_4_Determination_of_Income_Employment.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/economics/Determination%20of%20Income%20%26%20Employment/Chapter_4_Determination_of_Income_Employment.json"
+  },
+  {
+    "subject": "Economics",
+    "topic": "Government Budget and the Economy",
+    "setName": "Set1",
+    "fileId": "economics/budget/Chapter_5_Government_Budget_and_the_Economy.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/economics/budget/Chapter_5_Government_Budget_and_the_Economy.json"
+  },
+  {
+    "subject": "Economics",
+    "topic": "Open Economy Macroeconomics",
+    "setName": "Set1",
+    "fileId": "economics/openEconomy/Chapter_6_Open_Economy_Macroeconomics.json",
+    "version": 1,
+    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/economics/openEconomy/Chapter_6_Open_Economy_Macroeconomics.json"
   }
 ]

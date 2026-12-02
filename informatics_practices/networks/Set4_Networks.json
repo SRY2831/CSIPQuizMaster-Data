@@ -1,0 +1,226 @@
+[
+{
+"question": "Which type of network connects computers across different countries and continents?",
+"options": [
+"LAN",
+"PAN",
+"WAN",
+"MAN"
+],
+"answer": 2,
+"explanation": "WAN covers very large geographical areas such as countries or continents."
+},
+{
+"question": "Which device broadcasts incoming data to all connected computers in a network?",
+"options": [
+"Switch",
+"Hub",
+"Router",
+"Gateway"
+],
+"answer": 1,
+"explanation": "A hub sends incoming data packets to all connected devices."
+},
+{
+"question": "Which topology arranges computers in a hierarchical structure?",
+"options": [
+"Bus",
+"Tree",
+"Star",
+"Ring"
+],
+"answer": 1,
+"explanation": "Tree topology organizes nodes in a hierarchy similar to a tree structure."
+},
+{
+"question": "Which of the following is NOT a commonly used web browser?",
+"options": [
+"Mozilla Firefox",
+"Microsoft Edge",
+"Google Chrome",
+"Python"
+],
+"answer": 3,
+"explanation": "Python is a programming language, not a web browser."
+},
+{
+"question": "Which network device is used to connect two networks that use different communication protocols?",
+"options": [
+"Switch",
+"Hub",
+"Gateway",
+"Repeater"
+],
+"answer": 2,
+"explanation": "Gateway connects networks using different protocols."
+},
+{
+"question": "Which Internet application allows users to send text messages instantly over the Internet?",
+"options": [
+"VoIP",
+"Chat",
+"Email",
+"FTP"
+],
+"answer": 1,
+"explanation": "Chat services enable instant messaging between users."
+},
+{
+"question": "Which of the following represents the address of a website on the Internet?",
+"options": [
+"URL",
+"NIC",
+"LAN",
+"HTML"
+],
+"answer": 0,
+"explanation": "URL identifies the location of a web resource."
+},
+{
+"question": "Which of the following is responsible for storing and delivering web pages to users?",
+"options": [
+"Web browser",
+"Web server",
+"Router",
+"Switch"
+],
+"answer": 1,
+"explanation": "Web servers store and deliver website content to browsers."
+},
+
+{
+"question": "Fill in the blank: A ______ is a collection of related web pages available on the Internet.",
+"options": [
+"Web server",
+"Website",
+"Web browser",
+"URL"
+],
+"answer": 1,
+"explanation": "A website contains multiple related web pages."
+},
+{
+"question": "Fill in the blank: A ______ regenerates weak signals in a network to extend transmission distance.",
+"options": [
+"Router",
+"Repeater",
+"Gateway",
+"Hub"
+],
+"answer": 1,
+"explanation": "Repeaters strengthen weak signals."
+},
+{
+"question": "Fill in the blank: The ______ stores small files on a user's computer to remember browsing preferences.",
+"options": [
+"Cookies",
+"Add-ons",
+"Plug-ins",
+"Servers"
+],
+"answer": 0,
+"explanation": "Cookies store user browsing information."
+},
+
+{
+"question": "A static web page displays the same content for every visitor.",
+"options": [
+"True",
+"False",
+"Depends on browser",
+"None of these"
+],
+"answer": 0,
+"explanation": "Static web pages show fixed content."
+},
+{
+"question": "A router is mainly used to connect different networks together.",
+"options": [
+"True",
+"False",
+"Depends on topology",
+"None of these"
+],
+"answer": 0,
+"explanation": "Routers direct packets between networks."
+},
+{
+"question": "In mesh topology every device is connected to every other device.",
+"options": [
+"True",
+"False",
+"Depends on network size",
+"None of these"
+],
+"answer": 0,
+"explanation": "Mesh topology provides direct connections between nodes."
+},
+
+{
+"question": "Assertion: LANs are usually used in offices and schools.\nReason: LAN covers a small geographical area.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "LANs cover small areas such as offices and schools."
+},
+{
+"question": "Assertion: A switch improves network efficiency.\nReason: It sends data only to the intended destination device.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "Switches forward frames only to the correct device."
+},
+{
+"question": "Assertion: Cookies help websites remember user information.\nReason: Cookies are programs that run in the browser.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 2,
+"explanation": "Cookies store small data but they are not programs."
+},
+
+{
+"question": "A college campus connects all computers in different buildings within the campus network.\nWhich type of network is this?",
+"options": [
+"PAN",
+"LAN",
+"WAN",
+"MAN"
+],
+"answer": 1,
+"explanation": "LAN connects computers within a limited area such as a campus."
+},
+{
+"question": "A user installs a small software component in the browser to play multimedia content on web pages.\nWhat is this component called?",
+"options": [
+"Cookie",
+"Plug-in",
+"Router",
+"Server"
+],
+"answer": 1,
+"explanation": "Plug-ins extend browser functionality."
+},
+{
+"question": "A company wants its website to be accessible to users across the world through the Internet.\nWhat must the company do?",
+"options": [
+"Install antivirus",
+"Host the website on a web server",
+"Disconnect the internet",
+"Use a repeater"
+],
+"answer": 1,
+"explanation": "Websites must be hosted on web servers to be accessible online."
+}
+]

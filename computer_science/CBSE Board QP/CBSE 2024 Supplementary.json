@@ -1,0 +1,200 @@
+[
+  {
+    "question": "State if following statement is True or False : \nIn Python, tuple is a mutable data type.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "Tuple is an immutable data type in Python."
+  },
+  {
+    "question": "The primary key is selected from the set of ___________.",
+    "options": [
+      "composite keys",
+      "alternate keys",
+      "candidate keys",
+      "foreign keys"
+    ],
+    "answer": 2,
+    "explanation": "A primary key is chosen from the set of candidate keys."
+  },
+  {
+    "question": "What will be the output of the following statement?\nprint(6+5/4**2//5+8)",
+    "options": [
+      "-14.0",
+      "14.0",
+      "14",
+      "-14"
+    ],
+    "answer": 1,
+    "explanation": "Operator precedence gives 14.0 as the final result."
+  },
+  {
+    "question": "Select the correct output of the code:\nS = \"text#next\"\nprint(S.strip(\"t\"))",
+    "options": [
+      "ext#nex",
+      "ex#nex",
+      "text#nex",
+      "ext#next"
+    ],
+    "answer": 0,
+    "explanation": "strip('t') removes 't' from both start and end of the string."
+  },
+  {
+    "question": "In SQL, which command will be used to add a new record in a table?",
+    "options": [
+      "UPDATE",
+      "ADD",
+      "INSERT",
+      "ALTER TABLE"
+    ],
+    "answer": 2,
+    "explanation": "INSERT command is used to add new records to a table."
+  },
+  {
+    "question": "'L' in HTML stands for:",
+    "options": [
+      "Large",
+      "Language",
+      "Long",
+      "Laser"
+    ],
+    "answer": 1,
+    "explanation": "HTML stands for HyperText Markup Language."
+  },
+  {
+    "question": "Identify the valid Python identifier from the following:",
+    "options": [
+      "2user",
+      "user@2",
+      "user_2",
+      "user 2"
+    ],
+    "answer": 2,
+    "explanation": "Identifiers cannot start with digits or contain spaces or special characters except underscore."
+  },
+  {
+    "question": "Consider the statements given below and choose the correct output:\nGame=\"World Cup 2023\"\nprint(Game[-6::-1])",
+    "options": [
+      "CdrW",
+      "ce o",
+      "puC dlroW",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "Negative slicing reverses characters from index -6 backwards."
+  },
+  {
+    "question": "Predict the output of the following Python statements:\nimport statistics as s\ns.mode([10,20,10,30,10,20,30])",
+    "options": [
+      "30",
+      "20",
+      "10",
+      "18.57"
+    ],
+    "answer": 2,
+    "explanation": "Mode is the value that occurs most frequently, which is 10."
+  },
+  {
+    "question": "Which of the following output will never be obtained when the given code is executed?\nimport random\nShuffle = random.randrange(10)+1\nDraw = 10*random.randrange(5)\nprint(\"Shuffle\", Shuffle, end=\"#\")\nprint(\"Draw\", Draw)",
+    "options": [
+      "Shuffle 1 # Draw 0",
+      "Shuffle 10 # Draw 10",
+      "Shuffle 10 # Draw 0",
+      "Shuffle 11 # Draw 50"
+    ],
+    "answer": 3,
+    "explanation": "Shuffle ranges from 1 to 10 and Draw ranges from 0 to 40, so 11 and 50 cannot occur."
+  },
+  {
+    "question": "Ethernet card is also known as:",
+    "options": [
+      "LIC",
+      "MIC",
+      "NIC",
+      "OIC"
+    ],
+    "answer": 2,
+    "explanation": "Ethernet card is also called Network Interface Card (NIC)."
+  },
+  {
+    "question": "What will be the output of the given code?\na=10\ndef convert(b=20):\n a=30\n c=a+b\n print(a,c)\nconvert(30)\nprint(a)",
+    "options": [
+      "30 60 followed by 10",
+      "30 40 followed by 10",
+      "10 60 followed by 30",
+      "30 50 followed by 30"
+    ],
+    "answer": 0,
+    "explanation": "Local variable a=30 inside the function; global a remains 10."
+  },
+  {
+    "question": "For the following Python statement:\nN = (25)\nWhat shall be the type of N?",
+    "options": [
+      "Integer",
+      "String",
+      "Tuple",
+      "List"
+    ],
+    "answer": 0,
+    "explanation": "(25) is treated as integer; a tuple requires a comma like (25,)."
+  },
+  {
+    "question": "Mr. Ravi is creating a field that contains alphanumeric values and fixed lengths. Which MySQL data type should he choose?",
+    "options": [
+      "VARCHAR",
+      "CHAR",
+      "LONG",
+      "NUMBER"
+    ],
+    "answer": 1,
+    "explanation": "CHAR stores fixed-length character data."
+  },
+  {
+    "question": "Fill in the blank: The full form of WWW is __________.",
+    "options": [
+      "World Wide Web",
+      "World Web Wide",
+      "Web World Wide",
+      "Wide World Web"
+    ],
+    "answer": 0,
+    "explanation": "WWW stands for World Wide Web."
+  },
+  {
+    "question": "__________ files are stored in a computer in a sequence of bytes.",
+    "options": [
+      "Text",
+      "Binary",
+      "CSV",
+      "Notepad"
+    ],
+    "answer": 1,
+    "explanation": "Binary files store data as sequences of bytes."
+  },
+  {
+    "question": "Assertion (A): Global variables are accessible in the whole program.\nReason (R): Local variables are accessible only within a function or block in which it is declared.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are correct but the reason does not explain the assertion."
+  },
+  {
+    "question": "Assertion (A): If numeric data are to be written to a text file, the data must be converted into a string.\nReason (R): write() method takes a string as an argument and writes it to the text file.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "write() accepts strings, so numeric data must be converted to string."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "question": "In a particular examination, there are 50 candidates with roll numbers from 997601 to 997650. The data of these candidates is stored in a table in a database. What is the domain of the column which stores the roll numbers of the candidates ?",
+    "options": [
+      "997601 to 997650",
+      "Less than 997601",
+      "Greater than 997650",
+      "Any integer value"
+    ],
+    "answer": 0,
+    "explanation": "Domain refers to the valid range of values, which is 997601 to 997650."
+  },
+  {
+    "question": "Select the correct set of DDL commands.",
+    "options": [
+      "CREATE, ALTER, UPDATE",
+      "UPDETE, ALTER, SELECT",
+      "CREATE, ALTER, DROP",
+      "TRUNCATE, SELECT, INSERT"
+    ],
+    "answer": 2,
+    "explanation": "Examples of DDL commands include CREATE, ALTER, DROP."
+  },
+  {
+    "question": "Which of the following is not a valid relational operator used with WHERE clause in SQL ?",
+    "options": [
+      ">",
+      "<=",
+      "=>",
+      "<>"
+    ],
+    "answer": 2,
+    "explanation": "=> is not a valid relational operator in SQL."
+  },
+  {
+    "question": "What is the default format of date in MySQL ?",
+    "options": [
+      "DD-MM-YYYY",
+      "MM-DD-YYYY",
+      "YYYY-MM-DD",
+      "YYYY-DD-MM"
+    ],
+    "answer": 2,
+    "explanation": "MySQL stores date values in YYYY-MM-DD format."
+  },
+  {
+    "question": "Ginni has created a table, SCORES in MySQL to store runs scored by players in a cricket match in the Column Name \"Score\". Which of the following statements will give lowest Score value?",
+    "options": [
+      "SELECT MAX(Score) FROM Scores;",
+      "SELECT MIN(Score) FROM Scores;",
+      "SELECT SUM(Score) FROM Scores;",
+      "SELECT AVG(Score) FROM Scores;"
+    ],
+    "answer": 1,
+    "explanation": "Minimum score in the table is 10."
+  },
+  {
+    "question": "Assertion (A) : Foreign key column of a table cannot have NULL entries.\nReason (R) : Primary key column of a table cannot have NULL entries.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+      "Assertion (A) is true but, Reason (R) is false.",
+      "Assertion (A) is false but, Reason (R) is true."
+    ],
+    "answer": 3,
+    "explanation": "Foreign key may contain NULL but primary key cannot."
+  },
+  {
+    "question": "Fill in the blank:\n________ is the number of tuples in a relation.",
+    "options": [
+      "Attribute",
+      "Degree",
+      "Domain",
+      "Cardinality"
+    ],
+    "answer": 3,
+    "explanation": "Cardinality refers to the number of rows (tuples) in a table."
+  },
+  {
+    "question": "Fill in the blank:\n________ clause is used with SELECT statement to display data in sorted order.",
+    "options": [
+      "WHERE",
+      "ORDER BY",
+      "HAVING",
+      "DISTINCT"
+    ],
+    "answer": 1,
+    "explanation": "ORDER BY sorts query results based on a column."
+  },
+  {
+    "question": "Fill in the blank:\nIn a relational model, tables are called _________.",
+    "options": [
+      "Attributes",
+      "Degrees",
+      "Relations",
+      "Tuples"
+    ],
+    "answer": 2,
+    "explanation": "In relational databases, tables are called relations."
+  },
+  {
+    "question": "Fill in the blank:\n________ statement of SQL is used to insert new records in a table.",
+    "options": [
+      "ALTER",
+      "UPDATE",
+      "INSERT",
+      "CREATE"
+    ],
+    "answer": 2,
+    "explanation": "INSERT command adds new records into a table."
+  },
+  {
+    "question": "The SELECT statement when combined with ___ clause returns records without repetition.",
+    "options": [
+      "DISTINCT",
+      "DESCRIBE",
+      "UNIQUE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "DISTINCT removes duplicate records from the result set."
+  },
+  {
+    "question": "In SQL, the aggregate function which will display the cardinality of the table is:__",
+    "options": [
+      "sum()",
+      "count(*)",
+      "avg()",
+      "sum(*)"
+    ],
+    "answer": 1,
+    "explanation": "COUNT(*) returns the total number of rows in a table."
+  },
+  {
+    "question": "Which of the following is not a DDL command in SQL?",
+    "options": [
+      "DROP",
+      "CREATE",
+      "UPDATE",
+      "ALTER"
+    ],
+    "answer": 2,
+    "explanation": "UPDATE is a DML command, not a DDL command."
+  },
+  {
+    "question": "The primary key is selected from the set of ___________.",
+    "options": [
+      "composite keys",
+      "alternate keys",
+      "candidate keys",
+      "foreign keys"
+    ],
+    "answer": 2,
+    "explanation": "A primary key is chosen from the set of candidate keys."
+  },
+  {
+    "question": "In SQL, which command will be used to add a new record in a table?",
+    "options": [
+      "UPDATE",
+      "ADD",
+      "INSERT",
+      "ALTER TABLE"
+    ],
+    "answer": 2,
+    "explanation": "INSERT command is used to add new records to a table."
+  },
+  {
+    "question": "Mr. Ravi is creating a field that contains alphanumeric values and fixed lengths. Which MySQL data type should he choose?",
+    "options": [
+      "VARCHAR",
+      "CHAR",
+      "LONG",
+      "NUMBER"
+    ],
+    "answer": 1,
+    "explanation": "CHAR stores fixed-length character data."
+  },
+  {
+    "question": "While creating a table, which constraint does not allow insertion of duplicate values?",
+    "options": [
+      "UNIQUE",
+      "DISTINCT",
+      "NOT NULL",
+      "HAVING"
+    ],
+    "answer": 0,
+    "explanation": "UNIQUE ensures that duplicate values are not allowed in a column."
+  },
+  {
+    "question": "Which of the following is a DML command in SQL?",
+    "options": [
+      "UPDATE",
+      "CREATE",
+      "ALTER",
+      "DROP"
+    ],
+    "answer": 0,
+    "explanation": "UPDATE is a Data Manipulation Language command."
+  },
+  {
+    "question": "Which aggregate function in SQL displays the number of values ignoring NULL values?",
+    "options": [
+      "len()",
+      "count()",
+      "number()",
+      "num()"
+    ],
+    "answer": 1,
+    "explanation": "COUNT() counts the number of non-NULL values."
+  },
+  {
+    "question": "In MYSQL, which type of value may or may not be enclosed in quotation marks?",
+    "options": [
+      "DATE",
+      "VARCHAR",
+      "FLOAT",
+      "CHAR"
+    ],
+    "answer": 2,
+    "explanation": "Numeric values like FLOAT can be written with or without quotes."
+  }
+]

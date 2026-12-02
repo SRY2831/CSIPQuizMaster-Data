@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Which harmful substance is commonly found in e-waste?",
+        "options": [
+            "Lead",
+            "Cadmium",
+            "Mercury",
+            "All of the above"
+        ],
+        "answer": 3,
+        "explanation": "E-waste often contains harmful heavy metals."
+    },
+    {
+        "question": "Which of the following health problems may result from excessive screen time?",
+        "options": [
+            "Eye strain",
+            "Headaches",
+            "Sleep disorders",
+            "All of the above"
+        ],
+        "answer": 3,
+        "explanation": "Excessive screen use can cause several health problems."
+    },
+    {
+        "question": "Which practice helps reduce eye strain from digital devices?",
+        "options": [
+            "Taking regular breaks",
+            "Using screens continuously",
+            "Avoiding blinking",
+            "Increasing brightness"
+        ],
+        "answer": 0,
+        "explanation": "Taking breaks helps reduce digital eye strain."
+    },
+    {
+        "question": "Maintaining proper sitting posture while using computers helps prevent:",
+        "options": [
+            "Network failure",
+            "Back pain",
+            "Software bugs",
+            "Virus attacks"
+        ],
+        "answer": 1,
+        "explanation": "Poor posture can lead to back pain and musculoskeletal issues."
+    },
+    {
+        "question": "Which intellectual property right protects artistic and literary works?",
+        "options": [
+            "Patent",
+            "Trademark",
+            "Copyright",
+            "License"
+        ],
+        "answer": 2,
+        "explanation": "Copyright protects creative works such as books, music, and software."
+    },
+    {
+        "question": "Which type of cybercrime involves sending threatening messages online?",
+        "options": [
+            "Cyber bullying",
+            "Phishing",
+            "Hacking",
+            "Plagiarism"
+        ],
+        "answer": 0,
+        "explanation": "Cyber bullying includes sending threatening or abusive messages online."
+    },
+    {
+        "question": "Which of the following is NOT a cybercrime?",
+        "options": [
+            "Online banking",
+            "Phishing",
+            "Hacking",
+            "Identity theft"
+        ],
+        "answer": 0,
+        "explanation": "Online banking is a legitimate activity."
+    },
+    {
+        "question": "Which law governs digital signatures in India?",
+        "options": [
+            "IT Act 2000",
+            "Cyber Law 1999",
+            "Digital Act 2005",
+            "Internet Act 2010"
+        ],
+        "answer": 0,
+        "explanation": "Digital signatures are legally recognized under the IT Act 2000."
+    },
+    {
+        "question": "Which of the following helps prevent phishing attacks?",
+        "options": [
+            "Clicking unknown links",
+            "Sharing OTP with strangers",
+            "Verifying website authenticity",
+            "Using weak passwords"
+        ],
+        "answer": 2,
+        "explanation": "Verifying the authenticity of websites helps prevent phishing."
+    },
+    {
+        "question": "Which of the following is an example of intellectual property?",
+        "options": [
+            "Computer hardware",
+            "Creative works and inventions",
+            "Internet cables",
+            "Network routers"
+        ],
+        "answer": 1,
+        "explanation": "Intellectual property includes creative works and inventions."
+    },
+    {
+        "question": "Assertion: Plagiarism is considered unethical in academic work.\nReason: It involves presenting someone else's work as your own.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "Plagiarism is unethical because it involves presenting someone else's work as your own."
+    },
+    {
+        "question": "Assertion: Cyber laws help regulate activities on the internet.\nReason: They define punishments for cybercrimes.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "Cyber laws regulate internet activities and specify punishments for cybercrimes."
+    },
+    {
+        "question": "Assertion: Free and Open Source Software allows modification of its source code.\nReason: The source code is available publicly.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "Open source software provides access to the source code."
+    },
+    {
+        "question": "Assertion: Excessive use of computers can affect physical health.\nReason: Long hours of screen exposure may cause eye strain and fatigue.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "Excessive screen time can cause eye strain and fatigue."
+    },
+    {
+        "question": "Assertion: Recycling helps reduce e-waste hazards.\nReason: Recycling prevents toxic substances from entering the environment.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "Proper recycling prevents toxic substances from harming the environment."
+    },
+    {
+        "question": "Which of the following is an advantage of open source software?",
+        "options": [
+            "Limited access to code",
+            "Community collaboration",
+            "High licensing fees",
+            "Restricted distribution"
+        ],
+        "answer": 1,
+        "explanation": "Open source software encourages collaboration among developers."
+    },
+    {
+        "question": "Which online behavior is considered responsible digital citizenship?",
+        "options": [
+            "Spreading rumors online",
+            "Respecting others' privacy",
+            "Sharing confidential data",
+            "Posting harmful comments"
+        ],
+        "answer": 1,
+        "explanation": "Responsible digital citizens respect privacy and behave ethically online."
+    },
+    {
+        "question": "Which of the following actions helps protect personal information online?",
+        "options": [
+            "Using two-factor authentication",
+            "Sharing passwords",
+            "Posting personal details publicly",
+            "Clicking unknown links"
+        ],
+        "answer": 0,
+        "explanation": "Two-factor authentication improves security."
+    },
+    {
+        "question": "Which type of cybercrime involves unauthorized copying of software?",
+        "options": [
+            "Software piracy",
+            "Cyber bullying",
+            "Hacking",
+            "Phishing"
+        ],
+        "answer": 0,
+        "explanation": "Software piracy involves illegal copying of software."
+    },
+    {
+        "question": "Which of the following is the safest practice while browsing online?",
+        "options": [
+            "Downloading unknown attachments",
+            "Clicking pop-up ads",
+            "Using secure websites (https)",
+            "Sharing personal information"
+        ],
+        "answer": 2,
+        "explanation": "HTTPS indicates a secure encrypted connection."
+    }
+]

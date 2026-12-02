@@ -1,0 +1,223 @@
+[
+    {
+        "question": "A network where all computers are connected to a single central switch represents which topology?",
+        "options": [
+            "Bus",
+            "Star",
+            "Tree",
+            "Mesh"
+        ],
+        "answer": 1,
+        "explanation": "Star topology uses a central device; failure of the switch stops the network."
+    },
+    {
+        "question": "NIC stands for:",
+        "options": [
+            "Network Information Centre",
+            "Network Integration Card",
+            "Network Interface Card",
+            "Network Initiate Card"
+        ],
+        "answer": 2,
+        "explanation": "NIC stands for Network Interface Card, used to connect a computer to a network."
+    },
+    {
+        "question": "Which topology generally uses less wire length compared to others?",
+        "options": [
+            "Star topology",
+            "Ring topology",
+            "Bus topology",
+            "All use same wire length"
+        ],
+        "answer": 2,
+        "explanation": "Bus topology uses a single backbone cable, thus requiring less wire."
+    },
+    {
+        "question": "Which network spreads over a small geographical area up to 1 km?",
+        "options": [
+            "LAN",
+            "MAN",
+            "WAN",
+            "None of these"
+        ],
+        "answer": 0,
+        "explanation": "LAN (Local Area Network) covers a small geographical area."
+    },
+    {
+        "question": "Which protocol allows voice calls over the Internet?",
+        "options": [
+            "HTTP",
+            "VoIP",
+            "VideoChat",
+            "SMTP"
+        ],
+        "answer": 1,
+        "explanation": "VoIP (Voice over Internet Protocol) enables voice calls over the Internet."
+    },
+    {
+        "question": "If different branches of a hospital in different state capitals are connected, which network is formed?",
+        "options": [
+            "LAN",
+            "MAN",
+            "WAN",
+            "None of the above"
+        ],
+        "answer": 2,
+        "explanation": "WAN connects networks over large geographical areas."
+    },
+    {
+        "question": "The primary function of a modem in a computer network is to:",
+        "options": [
+            "Amplify the network signal",
+            "Connect multiple computers within a local network",
+            "Convert digital signals to analog signals and vice versa",
+            "Route data packets between networks"
+        ],
+        "answer": 2,
+        "explanation": "A modem performs modulation and demodulation of signals."
+    },
+    {
+        "question": "What does a modem do at the sender’s end?",
+        "options": [
+            "It converts analog signals into digital data",
+            "It converts digital data into analog signals",
+            "It converts digital data into optical signals",
+            "It converts optical signals into digital data"
+        ],
+        "answer": 1,
+        "explanation": "At the sender’s end, a modem converts digital data into analog signals for transmission."
+    },
+    {
+        "question": "Which Internet service is used for instant messaging?",
+        "options": [
+            "Chat",
+            "Email",
+            "WWW",
+            "Python"
+        ],
+        "answer": 0,
+        "explanation": "Chat services are used for instant messaging."
+    },
+{
+"question": "Which type of network connects devices within a very short range such as Bluetooth devices around a person?",
+"options": [
+"LAN",
+"PAN",
+"WAN",
+"MAN"
+],
+"answer": 1,
+"explanation": "PAN (Personal Area Network) connects devices within a few meters."
+},
+{
+"question": "Which network device connects multiple computers within a local network and forwards data to the correct destination?",
+"options": [
+"Hub",
+"Switch",
+"Repeater",
+"Modem"
+],
+"answer": 1,
+"explanation": "A switch forwards data only to the intended device."
+},
+{
+"question": "Which topology connects all devices to a central device such as a hub or switch?",
+"options": [
+"Bus",
+"Star",
+"Mesh",
+"Tree"
+],
+"answer": 1,
+"explanation": "In star topology all nodes connect to a central device."
+},
+{
+"question": "Which component of a URL identifies the protocol used to access a resource?",
+"options": [
+"Domain name",
+"Protocol",
+"Path",
+"Host"
+],
+"answer": 1,
+"explanation": "The protocol part of a URL specifies how data is transferred."
+},
+{
+"question": "Which Internet service allows sending electronic messages across networks?",
+"options": [
+"Chat",
+"VoIP",
+"Email",
+"FTP"
+],
+"answer": 2,
+"explanation": "Email enables electronic messaging over the Internet."
+},
+{
+"question": "Which device strengthens weak network signals so that they can travel longer distances?",
+"options": [
+"Router",
+"Repeater",
+"Switch",
+"Gateway"
+],
+"answer": 1,
+"explanation": "A repeater regenerates signals to extend network distance."
+},
+{
+"question": "Assertion: A web page is a single document available on the Internet.\nReason: A website is a collection of related web pages.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 1,
+"explanation": "Both statements are correct but R does not explain A."
+},
+{
+"question": "Assertion: Cookies are stored by websites on the user's computer.\nReason: Cookies help websites remember user preferences.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "Cookies store user preferences and session information."
+},
+{
+"question": "Rahul opens Google Chrome to search for information about networking concepts. Which type of software is he using?",
+"options": [
+"Search Engine",
+"Web Browser",
+"Web Server",
+"Web Page"
+],
+"answer": 1,
+"explanation": "Chrome is a web browser used to access websites."
+},
+{
+"question": "A company stores its website files on a special computer so that users around the world can access it anytime. What is this computer called?",
+"options": [
+"Router",
+"Web Server",
+"Gateway",
+"Switch"
+],
+"answer": 1,
+"explanation": "A web server hosts websites and delivers web pages to users."
+},
+{
+"question": "Which topology provides multiple paths between devices and offers high reliability?",
+"options": [
+"Bus",
+"Star",
+"Mesh",
+"Tree"
+],
+"answer": 2,
+"explanation": "Mesh topology provides multiple paths between nodes."
+}
+]
+]

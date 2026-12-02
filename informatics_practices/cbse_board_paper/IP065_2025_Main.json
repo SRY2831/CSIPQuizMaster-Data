@@ -1,0 +1,222 @@
+[
+    {
+        "question": "In Python, we cannot create an empty DataFrame.",
+        "options": [
+          "True",
+          "False",
+          "",
+          ""
+        ],
+        "answer": 1,
+        "explanation": "In Pandas, an empty DataFrame can be created using pd.DataFrame(). Hence the statement is False."
+    },
+    {
+        "question": "What will be the output of the SQL command: SELECT MONTHNAME('2024-08-02');",
+        "options": [
+            "08",
+            "02",
+            "February",
+            "August"
+        ],
+        "answer": 3,
+        "explanation": "MONTHNAME() returns the name of the month from the given date. '2024-08-02' corresponds to August."
+    },
+    {
+        "question": "Temporary data files stored by websites to track online activities are known as:",
+        "options": [
+            "Plug-ins",
+            "Add-ons",
+            "Cookies",
+            "Bookmarks"
+        ],
+        "answer": 2,
+        "explanation": "Cookies are small text files stored by websites to track user activity and personalize browsing experience."
+    },
+    {
+        "question": "Which of the following is not an aggregate function in SQL?",
+        "options": [
+            "COUNT(*)",
+            "MIN()",
+            "LEFT()",
+            "AVG()"
+        ],
+        "answer": 2,
+        "explanation": "LEFT() is a string function, whereas COUNT(), MIN(), and AVG() are aggregate functions."
+    },
+    {
+        "question": "Which type of intellectual property protection safeguards software from being copied without permission?",
+        "options": [
+            "Copyright",
+            "Plagiarism",
+            "Trademark",
+            "Lease"
+        ],
+        "answer": 0,
+        "explanation": "Software is protected under Copyright law, which protects original works from unauthorized use."
+    },
+    {
+        "question": "What is the default index type for a Pandas Series?",
+        "options": [
+            "String",
+            "List",
+            "Numeric",
+            "Boolean"
+        ],
+        "answer": 2,
+        "explanation": "If not specified, Pandas assigns a default numeric index starting from 0."
+    },
+    {
+        "question": "Which matplotlib function is used to save a plot?",
+        "options": [
+            "save()",
+            "saveplot()",
+            "export()",
+            "savefig()"
+        ],
+        "answer": 3,
+        "explanation": "The savefig() function in matplotlib is used to save the current figure."
+    },
+    {
+        "question": "The MOD() function in SQL returns the quotient of division between two numbers.",
+        "options": [
+          "True",
+          "False",
+          "",
+          ""
+        ],
+        "answer": 1,
+        "explanation": "MOD() returns the remainder of a division operation, not the quotient."
+    },
+    {
+        "question": "Which data structure stores one-dimensional labelled data in Pandas?",
+        "options": [
+            "Integer",
+            "Dictionary",
+            "Series",
+            "DataFrame"
+        ],
+        "answer": 2,
+        "explanation": "A Series is a one-dimensional labelled array in Pandas."
+    },
+    {
+        "question": "An email pretending to be from a bank asking for account details is an example of:",
+        "options": [
+            "Cyber stalking",
+            "Phishing",
+            "Fishing",
+            "Cyber bullying"
+        ],
+        "answer": 1,
+        "explanation": "Phishing is a cybercrime where attackers impersonate legitimate entities to steal sensitive information."
+    },
+    {
+        "question": "Which SQL function calculates a raised to the power b (a^b)?",
+        "options": [
+            "MOD()",
+            "POWER()",
+            "RAISE()",
+            "ROUND()"
+        ],
+        "answer": 1,
+        "explanation": "POWER(a, b) returns the value of a raised to the power b."
+    },
+    {
+        "question": "Which protocol is used during video calls over the Internet?",
+        "options": [
+            "Video Over Internet Protocol",
+            "Voice Over Internet Protocol",
+            "Internet Protocol",
+            "Video Audio Over Internet Protocol"
+        ],
+        "answer": 1,
+        "explanation": "Voice Over Internet Protocol (VoIP) enables audio/video communication over the Internet."
+    },
+    {
+        "question": "Which statement selects an element with index 'points' from a Pandas Series named ser?",
+        "options": [
+            "ser.element(points)",
+            "ser.select(points)",
+            "ser[points]",
+            "ser.show(points)"
+        ],
+        "answer": 2,
+        "explanation": "Series elements can be accessed using square bracket notation with the index label."
+    },
+    {
+        "question": "Excessive screen time and poor posture can lead to:",
+        "options": [
+            "Faster Internet Speeds",
+            "Eye strain and other health issues",
+            "Better vision and bone density",
+            "Improved physical health"
+        ],
+        "answer": 1,
+        "explanation": "Long screen time and poor posture may cause eye strain, headaches, and musculoskeletal issues."
+    },
+    {
+        "question": "Which Python library defines ndarray?",
+        "options": [
+            "pandas",
+            "numpy",
+            "matplotlib",
+            "scipy"
+        ],
+        "answer": 1,
+        "explanation": "The ndarray (n-dimensional array) is defined in the NumPy library."
+    },
+    {
+        "question": "Which statement renames a column in DataFrame df?",
+        "options": [
+            "df = df.rename({old_name : new_name}, axis='columns')",
+            "df = df.rename(old_name, new_name), axis='columns'",
+            "df = df.change_name(old_name, new_name, axis='bar')",
+            "df = df.update({old_name : new_name}, axis='bar')"
+        ],
+        "answer": 0,
+        "explanation": "The rename() function with axis='columns' is used to rename column labels."
+    },
+    {
+        "question": "DataFrame. ________ [] is used for label indexing.",
+        "options": [
+            "label",
+            "index",
+            "labindex",
+            "loc"
+        ],
+        "answer": 3,
+        "explanation": "The loc[] accessor is used for label-based indexing in Pandas."
+    },
+    {
+        "question": "Every web page has a unique address known as:",
+        "options": [
+            "Domain Name",
+            "Protocol",
+            "Uniform Resource Locator",
+            "Network Topology"
+        ],
+        "answer": 2,
+        "explanation": "A Uniform Resource Locator (URL) uniquely identifies a web page."
+    },
+    {
+        "question": "Assertion: drop() can delete rows and columns. \nReason: axis specifies whether to delete rows (0) or columns (1).",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true and R is false",
+            "A is false and R is true"
+        ],
+        "answer": 0,
+        "explanation": "drop() removes rows or columns, and the axis parameter specifies which one."
+    },
+    {
+        "question": "Assertion: ROUND() rounds numbers to specified decimal places. \nReason: ROUND() is a string function.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true and R is false",
+            "A is false and R is true"
+        ],
+        "answer": 2,
+        "explanation": "ROUND() is a numeric function, not a string function. Therefore Assertion is true and Reason is false."
+    }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "question": "State True or False:\nThe Python interpreter handles logical errors during code execution.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "Logical errors are not detected by the interpreter; they must be identified by the programmer."
+  },
+  {
+    "question": "Identify the output:\ntext=\"PYTHONPROGRAM\"\ntext=text.replace('PY','#')\nprint(text)",
+    "options": [
+      "#THONPROGRAM",
+      "##THON#ROGRAM",
+      "#THON#ROGRAM",
+      "#YTHON#ROGRAM"
+    ],
+    "answer": 0,
+    "explanation": "replace('PY','#') replaces 'PY' at the start with '#'."
+  },
+  {
+    "question": "Which of the following expressions evaluates to False?",
+    "options": [
+      "not(True) and False",
+      "True or False",
+      "not(False and True)",
+      "True and not(False)"
+    ],
+    "answer": 0,
+    "explanation": "not(True) = False, False and False = False."
+  },
+  {
+    "question": "What is the output?\ncountry='International'\nprint(country.split('n'))",
+    "options": [
+      "('I','ter','atio','al')",
+      "['I','ter','atio','al']",
+      "['I','n','ter','n','atio','n','al']",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "split('n') splits the string at each 'n'."
+  },
+  {
+    "question": "What will be the output?\nmessage=\"World Peace\"\nprint(message[-2::-2])",
+    "options": [
+      "cPo",
+      "caeW",
+      "cPloW",
+      "ce lo"
+    ],
+    "answer": 3,
+    "explanation": "Starting from index -2 and moving backward with step -2 gives characters 'c', 'e', ' '(space),'l','o'."
+  },
+  {
+    "question": "What will be the output?\ntuple1=(1,2,3)\ntuple2=tuple1\ntuple1+=(4,)\nprint(tuple1==tuple2)",
+    "options": [
+      "True",
+      "False",
+      "tuple1",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "tuple1 becomes (1,2,3,4) while tuple2 remains (1,2,3)."
+  },
+  {
+    "question": "If my_dict is a dictionary as defined below, then which statement will raise an exception?\nmy_dict={'apple':10,'banana':20,'orange':30}",
+    "options": [
+      "my_dict.get('orange')",
+      "print(my_dict['apple','banana'])",
+      "my_dict['apple']=20",
+      "print(str(my_dict))"
+    ],
+    "answer": 1,
+    "explanation": "Dictionary keys must be single keys; ('apple','banana') causes KeyError."
+  },
+  {
+    "question": "What does list.remove(x) do?",
+    "options": [
+      "Removes element at index x",
+      "Removes first occurrence of value x",
+      "Removes all occurrences of x",
+      "Removes last occurrence of x"
+    ],
+    "answer": 1,
+    "explanation": "remove(x) deletes the first matching element."
+  },
+  {
+    "question": "If a table has one primary key and two alternate keys, how many candidate keys exist?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Candidate keys include the primary key and alternate keys."
+  },
+  {
+    "question": "Complete the statement to move the file pointer to the beginning:\nfile=open('example.txt','r')\ndata=file.read(100)\n__________ #move the file pointer to begining\nfile.close()",
+    "options": [
+      "file.seek(0)",
+      "file.reset()",
+      "file.pointer(0)",
+      "file.move(0)"
+    ],
+    "answer": 0,
+    "explanation": "seek(0) moves the pointer to the beginning of the file."
+  },
+  {
+    "question": "State True or False:\nThe finally block executes only if no exception occurs.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "finally block always executes regardless of exception."
+  },
+  {
+    "question": "What will be the output?\nc=10\ndef add():\n global c\n c=c+2\n print(c,end='#')\nadd()\nc=15\nprint(c,end='%')",
+    "options": [
+      "12%15#",
+      "15#12%",
+      "12#15%",
+      "12%15#"
+    ],
+    "answer": 2,
+    "explanation": "First prints 12#, then c becomes 15 and prints 15%."
+  },
+  {
+    "question": "Which SQL command changes the degree of a relation?",
+    "options": [
+      "INSERT",
+      "DELETE",
+      "ALTER",
+      "UPDATE"
+    ],
+    "answer": 2,
+    "explanation": "ALTER TABLE modifies the number of columns."
+  },
+  {
+    "question": "What will be the result of:\nSELECT * FROM products WHERE product_name LIKE 'App%';",
+    "options": [
+      "Products starting with 'App'",
+      "Products ending with 'App'",
+      "Only product names starting with 'App'",
+      "Product names ending with 'App'"
+    ],
+    "answer": 0,
+    "explanation": "LIKE 'App%' matches strings beginning with 'App'."
+  },
+  {
+    "question": "Which datatype pads spaces to fill fixed length?",
+    "options": [
+      "DATE",
+      "VARCHAR",
+      "FLOAT",
+      "CHAR"
+    ],
+    "answer": 3,
+    "explanation": "CHAR stores fixed length strings padded with spaces."
+  },
+  {
+    "question": "Which aggregate function finds cardinality of a table?",
+    "options": [
+      "sum()",
+      "count(*)",
+      "avg()",
+      "max()"
+    ],
+    "answer": 1,
+    "explanation": "count(*) returns number of rows."
+  },
+  {
+    "question": "Which protocol transfers files over the Internet?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "PPP",
+      "HTTPS"
+    ],
+    "answer": 1,
+    "explanation": "FTP stands for File Transfer Protocol."
+  },
+  {
+    "question": "Which device connects networks using different protocols?",
+    "options": [
+      "Modem",
+      "Gateway",
+      "Switch",
+      "Repeater"
+    ],
+    "answer": 1,
+    "explanation": "Gateway connects networks with different protocols."
+  },
+  {
+    "question": "Which switching technique breaks data into packets allowing shared network resources?",
+    "options": [
+      "Circuit Switching",
+      "Packet Switching",
+      "Message Switching",
+      "Frame Relay"
+    ],
+    "answer": 1,
+    "explanation": "Packet switching divides data into packets."
+  },
+  {
+    "question": "Assertion: Positional arguments must follow the order defined in function signature.\nReason: Python automatically assigns default values to positional arguments.",
+    "options": [
+      "Both true and R explains A",
+      "Both true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 2,
+    "explanation": "Positional arguments must follow order, but the reason is incorrect."
+  },
+  {
+    "question": "Assertion: SELECT can have both WHERE and HAVING.\nReason: WHERE and HAVING can be used interchangeably.",
+    "options": [
+      "Both true and R explains A",
+      "Both true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 2,
+    "explanation": "WHERE filters rows before grouping while HAVING filters grouped results."
+  }
+]

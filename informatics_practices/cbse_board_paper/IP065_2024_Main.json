@@ -1,0 +1,200 @@
+[
+    {
+        "question": "In topology, the devices are arranged in the form of multiple branches in hierarchical manner.",
+        "options": [
+            "Star",
+            "Tree",
+            "Mesh",
+            "Bus"
+        ],
+        "answer": 1,
+        "explanation": "Tree topology arranges devices in a hierarchical structure with multiple branches."
+    },
+    {
+        "question": "Ridhima purchased a license for a copy of a software and made additional copies without the permission of the copyright owner. This act of hers is known as____ .",
+        "options": [
+            "Trademark Infringement",
+            "Identity Theft",
+            "Copyright Infringement",
+            "Patent"
+        ],
+        "answer": 2,
+        "explanation": "Making additional copies of licensed software without permission is copyright infringement."
+    },
+    {
+        "question": "What can an individual do to enhance the privacy of data stored digitally ?",
+        "options": [
+            "Share sensitive information on social media platforms.",
+            "Use your date of birth as your password.",
+            "Regularly update software installed on your device.",
+            "Download and install software from unknown sources."
+        ],
+        "answer": 2,
+        "explanation": "Regularly updating software improves security and protects digital data from vulnerabilities."
+    },
+    {
+        "question": "What will be the output of the following query ? \nSELECT POWER(2,MOD(17,3));",
+        "options": [
+            "8",
+            "1",
+            "0",
+            "4"
+        ],
+        "answer": 3,
+        "explanation": "MOD(17,3) = 2 and POWER(2,2) = 4."
+    },
+    {
+        "question": "Which of the following is not an aggregate function in MYSQL ?",
+        "options": [
+            "AVG()",
+            "MAX()",
+            "LCASE()",
+            "MIN()"
+        ],
+        "answer": 2,
+        "explanation": "LCASE() is a string function, not an aggregate function."
+    },
+    {
+        "question": "__________ is the gaining of unauthorized access to data in a computer system.",
+        "options": [
+            "Phishing",
+            "Plagiarism",
+            "Hacking",
+            "Copyright violation"
+        ],
+        "answer": 2,
+        "explanation": "Hacking refers to gaining unauthorized access to data in a computer system."
+    },
+    {
+        "question": "Which of the following is NOT true with respect to CSV files ?",
+        "options": [
+            "Values are separated by commas.",
+            "to_csv() can be used to save a dataframe to a CSV file.",
+            "CSV files can store multiple sheets of data like an Excel workbook.",
+            "CSV file is a type of text file."
+        ],
+        "answer": 2,
+        "explanation": "CSV (Comma Separated Values) is a plain-text format that only supports a single table/sheet."
+    },
+    {
+        "question": "Which MySQL command helps to add a primary key constraint to any table that has already been created ?",
+        "options": [
+            "UPDATE",
+            "INSERT INTO",
+            "ALTER TABLE",
+            "ORDER BY"
+        ],
+        "answer": 2,
+        "explanation": "ALTER TABLE is used to modify the structure of an existing table including adding constraints."
+    },
+    {
+        "question": "What will be the output of the following query ? \nSELECT SUBSTR(\"G20 2023 INDIA\", 5, 4);",
+        "options": [
+            "G20 2",
+            "2023",
+            "INDI",
+            "023"
+        ],
+        "answer": 1,
+        "explanation": "Starting from position 5, four characters are extracted, resulting in 2023."
+    },
+    {
+        "question": "What will be the output of the following Python code ? \n\nimport pandas as pd\ndd= { 'One':1, 'Two':2, 'Three':3, 'Seven':7}\nrr=pd.Series(dd)\nrr['Four']=4\nprint(rr)",
+        "options": [
+            "One 1\nTwo 2\nThree 3\nSeven 7\ndtype: int64",
+            "One 1\nTwo 2\nThree 3\nFour 4\nSeven 7\ndtype: int64",
+            "Four 4\nOne 1\nTwo 2\nThree 3\nSeven 7\ndtype: int64",
+            "One 1\nTwo 2\nThree 3\nSeven 7\nFour 4\ndtype: int64"
+        ],
+        "answer": 3,
+        "explanation": "When a new key 'Four' is added to the Series, it is appended at the end."
+    },
+    {
+        "question": "Which of the following clause cannot work with SELECT statement in MYSQL ?",
+        "options": [
+            "FROM",
+            "INSERT INTO",
+            "WHERE",
+            "GROUP BY"
+        ],
+        "answer": 1,
+        "explanation": "INSERT INTO is a separate SQL command and cannot be used with SELECT clause."
+    },
+    {
+        "question": "Which of the following command will not show first five rows from the Pandas series named Sl ?",
+        "options": [
+            "Sl[0:5]",
+            "Sl.head()",
+            "Sl.head(5)",
+            "Sl.head[0:5]"
+        ],
+        "answer": 3,
+        "explanation": "Sl.head[0:5] is syntactically incorrect because head() must be called as a function."
+    },
+    {
+        "question": "Rama was unable to understand how the recruiters were able to know about her digital activity when she has not shared anything with them. The recruiters might have checked __________ of Rama.",
+        "options": [
+            "Carbon Footprint",
+            "Water Footprint",
+            "Online print",
+            "Digital Footprint"
+        ],
+        "answer": 3,
+        "explanation": "Digital footprint refers to the record of a person's online activity."
+    },
+    {
+        "question": "Which MySQL string function is used to extract a substring from a given string based on a specified starting position and length ?",
+        "options": [
+            "SUBSTRING_INDEX()",
+            "LENGTH()",
+            "MID()",
+            "TRIM()"
+        ],
+        "answer": 2,
+        "explanation": "MID() extracts a substring from a string using starting position and length."
+    },
+    {
+        "question": "The software that is free for anyone, and its source code is available for access, modification, correction, and improvement is called .",
+        "options": [
+            "Proprietary software",
+            "Commercial software",
+            "Free and Open source software",
+            "Copyrighted software"
+        ],
+        "answer": 2,
+        "explanation": "Free and Open Source Software allows users to access, modify and distribute source code."
+    },
+    {
+        "question": "__________ help in data protection through copyrights, patents and trademarks.",
+        "options": [
+            "Data Privacy Right",
+            "Right to Innovation",
+            "Intellectual Property Rights (IPR)",
+            "Right to Data Protection"
+        ],
+        "answer": 2,
+        "explanation": "Intellectual Property Rights (IPR) protect creations through copyrights, patents and trademarks."
+    },
+    {
+        "question": "Assertion (A) : Cyber Bullying can have serious, emotional and psychological effects on victims.\nReason (R) : Online Bullying is not a crime while offline bullying is a crime.",
+        "options": [
+            "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+            "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+            "(A) is true and (R) is false.",
+            "(A) is false but (R) is true."
+        ],
+        "answer": 2,
+        "explanation": "Cyber bullying has serious emotional effects, and online bullying is also a crime, so the reason statement is false."
+    },
+    {
+        "question": "Assertion (A) : A Series is a one dimensional array and a DataFrame is a two-dimensional array containing sequence of values of any data type. (int, float, list, string, etc.)\nReason (R) : Both Series and DataFrames have by default numeric indexes starting from zero.",
+        "options": [
+            "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+            "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+            "(A) is true and (R) is false.",
+            "(A) is false but (R) is true."
+        ],
+        "answer": 1,
+        "explanation": "Both statements are true, but default indexing does not explain the dimensional difference between Series and DataFrame."
+    }
+]

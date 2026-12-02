@@ -1,0 +1,233 @@
+[
+  {
+    "question": "State if following statement is True or False : \nIf T is a tuple and L is a list, then T+L is a valid statement in Python.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "A tuple and list cannot be concatenated using + operator in Python."
+  },
+  {
+    "question": "Identify the output of the following code segment : s = \"an apple. a toy.\"\n s=s.find('a',2) \nprint(s)",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "'a'"
+    ],
+    "answer": 2,
+    "explanation": "find('a',2) searches for 'a' starting from index 2 and returns index 3."
+  },
+  {
+    "question": "What is the value of the following expression ? \n3 + 3.00, 3**3.0",
+    "options": [
+      "[6.0, 27.0]",
+      "(6.0, 9.0)",
+      "(6, 27)",
+      "(6.0, 27.0)"
+    ],
+    "answer": 3,
+    "explanation": "3 + 3.00 = 6.0 and 3**3.0 = 27.0, resulting in the tuple (6.0, 27.0)."
+  },
+  {
+    "question": "What is the output of the following expression ? \nSports=\"Paralympic Games\" \nprint (Sports.split(\"m\"))",
+    "options": [
+      "['Paraly','m','pic Ga','m','es']",
+      "('Paraly','m','pic Games')",
+      "('Paraly','pic Ga','es')",
+      "['Paraly','pic Ga','es']"
+    ],
+    "answer": 3,
+    "explanation": "split('m') divides the string wherever 'm' occurs."
+  },
+  {
+    "question": "What will be the output of the following code segment ? p=list(\"Session 2024\u201325\") \nprint(p[10:20:])",
+    "options": [
+      "['2', '4', '-', '2', '5']",
+      "['S', 'e', 's', 's', 'i']",
+      "['0', '2', '4', '-', '2']",
+      "['4', '-', '2', '5']"
+    ],
+    "answer": 0,
+    "explanation": "p becomes a list of characters from 'Session 2024\u201325'. Slicing from index 10 returns ['2','4','-','2','5']."
+  },
+  {
+    "question": "Which of the following is a mapped data type ?",
+    "options": [
+      "List",
+      "Sets",
+      "Dictionary",
+      "Boolean"
+    ],
+    "answer": 2,
+    "explanation": "Dictionary is a mapped data type that stores key-value pairs."
+  },
+  {
+    "question": "If the dictionary D1 is defined as : D1={1:'a',2:'b'} then which of the following statements is incorrect and hence will result in an error ?",
+    "options": [
+      "D1.get(1)",
+      "D1.get(3)",
+      "D1.del(1)",
+      "D1.clear()"
+    ],
+    "answer": 2,
+    "explanation": "There is no method called del() for dictionary objects."
+  },
+  {
+    "question": "Which of the following list methods accepts exactly 2 parameters ?",
+    "options": [
+      "append()",
+      "extend()",
+      "insert()",
+      "pop()"
+    ],
+    "answer": 2,
+    "explanation": "insert() requires two parameters: index and element."
+  },
+  {
+    "question": "In a particular examination, there are 50 candidates with roll numbers from 997601 to 997650. The data of these candidates is stored in a table in a database. What is the domain of the column which stores the roll numbers of the candidates ?",
+    "options": [
+      "997601 to 997650",
+      "Less than 997601",
+      "Greater than 997650",
+      "Any integer value"
+    ],
+    "answer": 0,
+    "explanation": "Domain refers to the valid range of values, which is 997601 to 997650."
+  },
+  {
+    "question": "A text file song.txt contains the following contents in it : \nLife goes on as it never ends. \nWhat will be the output of the following code snippet ? \n\nf1=open(\"song.txt\",\"r\") \ns1=f1.read(5) \ns2=f1.readline(4) \ns3=f1.read(3) \nprint(s1,s3,sep=\"#\")",
+    "options": [
+      "goes# on",
+      "Life #goes# on",
+      "Life # on",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "The first 5 characters read are 'Life ', and subsequent reads result in ' on'."
+  },
+  {
+    "question": "State whether the following statement is True or False. \nIn Python, the print() evaluates the expression before displaying it on the screen.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "print() evaluates the expression before displaying the result."
+  },
+  {
+    "question": "What will be the output of the following code segment ? \n\na=5 \ndef func_1(b=10):\n  global a\n  a=b-10\n  b+=a\n  print(a,b)\nfunc_1(a)",
+    "options": [
+      "0 5",
+      "5 0",
+      "0 -5",
+      "-5 0"
+    ],
+    "answer": 3,
+    "explanation": "a becomes -5 and b becomes 0."
+  },
+  {
+    "question": "Select the correct set of DDL commands.",
+    "options": [
+      "CREATE, ALTER, UPDATE",
+      "UPDETE, ALTER, SELECT",
+      "CREATE, ALTER, DROP",
+      "TRUNCATE, SELECT, INSERT"
+    ],
+    "answer": 2,
+    "explanation": "Examples of DDL commands include CREATE, ALTER, DROP."
+  },
+  {
+    "question": "Which of the following is not a valid relational operator used with WHERE clause in SQL ?",
+    "options": [
+      ">",
+      "<=",
+      "=>",
+      "<>"
+    ],
+    "answer": 2,
+    "explanation": "=> is not a valid relational operator in SQL."
+  },
+  {
+    "question": "What is the default format of date in MySQL ?",
+    "options": [
+      "DD-MM-YYYY",
+      "MM-DD-YYYY",
+      "YYYY-MM-DD",
+      "YYYY-DD-MM"
+    ],
+    "answer": 2,
+    "explanation": "MySQL stores date values in YYYY-MM-DD format."
+  },
+  {
+    "question": "Which of the following devices is essential to set up a wired LAN ?",
+    "options": [
+      "Modem",
+      "NIC",
+      "Repeater",
+      "Firewall"
+    ],
+    "answer": 1,
+    "explanation": "NIC (Network Interface Card) is required to connect a computer to a wired LAN."
+  },
+  {
+    "question": "Which network device serves as the entry and exit point of a network, as all the data coming in or going out of a network must first pass through it?",
+    "options": [
+      "Modem",
+      "Gateway",
+      "Switch",
+      "Repeater"
+    ],
+    "answer": 1,
+    "explanation": "A gateway acts as the entry and exit point of a network."
+  },
+  {
+    "question": "Ginni has created a table, SCORES in MySQL to store runs scored by players in a cricket match in the Column Name \"Score\". Which of the following statements will give lowest Score value?",
+    "options": [
+      "SELECT MAX(Score) FROM Scores;",
+      "SELECT MIN(Score) FROM Scores;",
+      "SELECT SUM(Score) FROM Scores;",
+      "SELECT AVG(Score) FROM Scores;"
+    ],
+    "answer": 1,
+    "explanation": "Minimum score in the table is 10."
+  },
+  {
+    "question": "Which of the following IP addresses is valid?",
+    "options": [
+      "122.94.96.212",
+      "212.254.258.210",
+      "210.10.12.156.209",
+      "122.294.56.68"
+    ],
+    "answer": 0,
+    "explanation": "Each octet must be between 0 and 255."
+  },
+  {
+    "question": "Assertion (A): Every object in Python is assigned a unique identity (ID).\nReason (R): ID remains the same for the lifetime of that object.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+      "Assertion (A) is true but, Reason (R) is false.",
+      "Assertion (A) is false but, Reason (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Both statements are true and reason explains the assertion."
+  },
+  {
+    "question": "Assertion (A) : Foreign key column of a table cannot have NULL entries.\nReason (R) : Primary key column of a table cannot have NULL entries.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+      "Assertion (A) is true but, Reason (R) is false.",
+      "Assertion (A) is false but, Reason (R) is true."
+    ],
+    "answer": 3,
+    "explanation": "Foreign key may contain NULL but primary key cannot."
+  }
+]

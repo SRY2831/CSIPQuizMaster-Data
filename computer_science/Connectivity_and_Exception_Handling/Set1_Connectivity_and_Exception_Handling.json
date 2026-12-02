@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What will be the output of the following Python code?\ntry:\n x=10/0\nexcept Exception:\n print(\"Some other error!\")\nexcept ZeroDivisionError:\n print(\"Division by zero error!\")",
+    "options": [
+      "Division by zero error!",
+      "Some other error!",
+      "ZeroDivisionError",
+      "Nothing is printed"
+    ],
+    "answer": 1,
+    "explanation": "Exception is caught before ZeroDivisionError because ZeroDivisionError is a subclass of Exception."
+  },
+  {
+    "question": "Which argument may not necessarily be given in mysql.connect()?",
+    "options": [
+      "host",
+      "database",
+      "user",
+      "password"
+    ],
+    "answer": 1,
+    "explanation": "Connection can be established without specifying database initially."
+  },
+  {
+    "question": "State True or False:\nAn exception may occur even if the program is syntactically correct.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Runtime errors may occur even if syntax is correct."
+  },
+  {
+    "question": "State True or False:\nThe Python interpreter handles logical errors during code execution.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "Logical errors are not detected by the interpreter; they must be identified by the programmer."
+  },
+  {
+    "question": "State True or False:\nThe finally block executes only if no exception occurs.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "finally block always executes regardless of exception."
+  },
+  {
+    "question": "fetchall() method fetches all rows in a result set and returns a:",
+    "options": [
+      "Tuple of lists",
+      "List of tuples",
+      "List of strings",
+      "Tuple of strings"
+    ],
+    "answer": 1,
+    "explanation": "fetchall() returns all rows as a list of tuples."
+  },
+  {
+    "question": "fetchone() method fetches only one row in a ResultSet and returns a ________.",
+    "options": [
+      "Tuple",
+      "List",
+      "Dictionary",
+      "String"
+    ],
+    "answer": 0,
+    "explanation": "fetchone() returns a single row as a tuple."
+  },
+  {
+    "question": "State whether the following statement is True or False:\nWhile handling exceptions in Python, name of the exception has to be compulsorily added with except clause.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "except can be written without specifying the exception name."
+  },
+  {
+    "question": "Consider the code below and choose the correct output:\nN='5'\ntry:\n print('WORD'+N,end='#')\nexcept:\n print('ERROR',end='#')\nfinally:\n print('OVER')",
+    "options": [
+      "ERROR#",
+      "WORD5#OVER",
+      "WORD5#",
+      "ERROR#OVER"
+    ],
+    "answer": 1,
+    "explanation": "String concatenation succeeds so 'WORD5#' prints, and finally block prints OVER."
+  },
+  {
+    "question": "Which Python method is used to save the changes made to the database permanently?",
+    "options": [
+      "execute()",
+      "commit()",
+      "fetchall()",
+      "cursor()"
+    ],
+    "answer": 1,
+    "explanation": "commit() saves all changes made during the current transaction permanently to the database."
+  },
+  {
+    "question": "Which function is used to create a cursor object in Python MySQL connectivity?",
+    "options": [
+      "cursor()",
+      "connect()",
+      "execute()",
+      "rowcount()"
+    ],
+    "answer": 0,
+    "explanation": "cursor() method creates a cursor object which is used to execute SQL queries."
+  },
+  {
+    "question": "Which cursor attribute returns the number of rows affected by the last executed SQL statement?",
+    "options": [
+      "rowcount",
+      "fetchall",
+      "execute",
+      "commit"
+    ],
+    "answer": 0,
+    "explanation": "rowcount attribute returns the number of rows affected by an SQL query."
+  },
+  {
+    "question": "Which placeholder is used in Python MySQL queries to safely pass values to SQL statements?",
+    "options": [
+      "%d",
+      "%f",
+      "%s",
+      "%c"
+    ],
+    "answer": 2,
+    "explanation": "%s placeholder is used in parameterized queries to safely insert values."
+  },
+  {
+    "question": "State True or False:\nThe else block in exception handling executes only when no exception occurs in the try block.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "The else block executes only if the try block completes without any exception."
+  },
+  {
+    "question": "State True or False:\nThe execute() method is used to run SQL commands from Python.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "execute() method runs SQL queries such as SELECT, INSERT, UPDATE, and DELETE."
+  },
+  {
+    "question": "Assertion (A): Using parameterized queries in Python improves database security.\nReason (R): Parameterized queries help prevent SQL injection attacks.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Parameterized queries prevent SQL injection by separating query structure from data values."
+  },
+  {
+    "question": "Assertion (A): The finally block in Python exception handling is always executed.\nReason (R): The finally block is used for cleanup actions like closing database connections.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "finally block always executes and is commonly used for cleanup tasks such as closing database connections."
+  },
+  {
+    "question": "Which method is commonly used to establish a connection between Python and a MySQL database?",
+    "options": [
+      "open()",
+      "mysql.connect()",
+      "connect()",
+      "dbconnect()"
+    ],
+    "answer": 1,
+    "explanation": "mysql.connect() is used to establish connection between Python and MySQL database."
+  },
+  {
+    "question": "Which clause in Python exception handling is used to catch and handle an error that occurs in the try block?",
+    "options": [
+      "finally",
+      "except",
+      "else",
+      "commit"
+    ],
+    "answer": 1,
+    "explanation": "The except clause catches and handles exceptions that occur in the try block."
+  },
+  {
+    "question": "Which method is used to execute an SQL query from a cursor object in Python?",
+    "options": [
+      "cursor()",
+      "execute()",
+      "connect()",
+      "commit()"
+    ],
+    "answer": 1,
+    "explanation": "execute() method is used with a cursor object to run SQL queries in the database."
+  }
+]

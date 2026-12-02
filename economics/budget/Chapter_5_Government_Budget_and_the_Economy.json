@@ -1,0 +1,602 @@
+[
+{
+"question":"A government budget is:",
+"options":["Statement of private sector income","Annual financial statement of estimated receipts and expenditure","Central Bank policy document","Five-year plan document"],
+"answer":1,
+"explanation":"Government Budget is the annual financial statement showing estimated receipts and expenditure."
+},
+{
+"question":"The financial year in India runs from:",
+"options":["Jan–Dec","April–March","July–June","Oct–Sept"],
+"answer":1,
+"explanation":"India's financial year is April to March."
+},
+{
+"question":"Revenue receipts do NOT include:",
+"options":["Tax revenue","Non-tax revenue","Borrowings","Fees and fines"],
+"answer":2,
+"explanation":"Borrowings create liability and are capital receipts."
+},
+{
+"question":"Which is a direct tax?",
+"options":["GST","Customs duty","Income tax","Excise duty"],
+"answer":2,
+"explanation":"Income tax is a direct tax paid directly by individuals."
+},
+{
+"question":"Which is NOT non-tax revenue?",
+"options":["Interest receipts","Dividends","Sale of shares","Fees"],
+"answer":2,
+"explanation":"Sale of shares is capital receipt."
+},
+{
+"question":"Capital receipts include:",
+"options":["Tax revenue","Borrowings","Interest","Dividends"],
+"answer":1,
+"explanation":"Borrowings create liability and are capital receipts."
+},
+{
+"question":"Revenue expenditure includes:",
+"options":["Building roads","Purchase of land","Salaries","Investment in PSUs"],
+"answer":2,
+"explanation":"Salaries are revenue expenditure."
+},
+{
+"question":"Capital expenditure leads to:",
+"options":["No asset creation","Creation of assets","Transfer payments","Subsidies only"],
+"answer":1,
+"explanation":"Capital expenditure creates assets."
+},
+{
+"question":"Fiscal deficit equals:",
+"options":["Total expenditure – total receipts","Total expenditure – total revenue receipts","Revenue deficit – borrowings","Capital receipts – capital expenditure"],
+"answer":1,
+"explanation":"Fiscal deficit = Total expenditure – (Revenue receipts + Non-debt capital receipts)."
+},
+{
+"question":"Primary deficit equals:",
+"options":["Fiscal deficit – interest payments","Revenue deficit – interest","Fiscal deficit + interest","Revenue deficit + capital deficit"],
+"answer":0,
+"explanation":"Primary deficit = Fiscal deficit – Interest payments."
+},
+{
+"question":"If fiscal deficit is zero, it means:",
+"options":["No borrowing","No deficit","No revenue deficit","No capital expenditure"],
+"answer":0,
+"explanation":"Zero fiscal deficit means no borrowing."
+},
+{
+"question":"Revenue deficit implies:",
+"options":["Government borrowing for asset creation","Borrowing for consumption","Surplus economy","Balanced budget"],
+"answer":1,
+"explanation":"Revenue deficit means borrowing for consumption expenditure."
+},
+{
+"question":"Which is a transfer payment?",
+"options":["Salary","Pension","Road construction","Defence equipment"],
+"answer":1,
+"explanation":"Pension is paid without receiving goods or services."
+},
+{
+"question":"Disinvestment refers to:",
+"options":["Borrowing","Tax collection","Selling government shares","Increasing expenditure"],
+"answer":2,
+"explanation":"Disinvestment means selling government shares in PSUs."
+},
+{
+"question":"Fiscal policy is controlled by:",
+"options":["RBI","Parliament","Finance Ministry","SEBI"],
+"answer":2,
+"explanation":"Fiscal policy is implemented by the Finance Ministry."
+},
+{
+"question":"Budget surplus means:",
+"options":["Expenditure > receipts","Receipts > expenditure","Balanced budget","No borrowing"],
+"answer":1,
+"explanation":"Budget surplus occurs when receipts exceed expenditure."
+},
+{
+"question":"Which deficit shows borrowing requirement?",
+"options":["Revenue deficit","Primary deficit","Fiscal deficit","Budget surplus"],
+"answer":2,
+"explanation":"Fiscal deficit indicates total borrowing requirement."
+},
+{
+"question":"Interest payments are:",
+"options":["Capital expenditure","Revenue expenditure","Capital receipt","Tax revenue"],
+"answer":1,
+"explanation":"Interest payments are classified as revenue expenditure."
+},
+{
+"question":"A balanced budget means:",
+"options":["Revenue receipts = revenue expenditure","Total receipts = total expenditure","No capital expenditure","No fiscal deficit"],
+"answer":1,
+"explanation":"Balanced budget occurs when total receipts equal total expenditure."
+},
+{
+"question":"Revenue receipts = 500, Revenue expenditure = 650. Revenue deficit = ?",
+"options":["100","150","200","50"],
+"answer":1,
+"explanation":"Revenue deficit = 650 – 500 = 150."
+},
+{
+"question":"Fiscal deficit = 800, Interest payments = 200. Primary deficit = ?",
+"options":["600","1000","200","800"],
+"answer":0,
+"explanation":"Primary deficit = 800 – 200 = 600."
+},
+{
+"question":"Total expenditure = 1500, Revenue receipts = 900, Non-debt capital receipts = 200. Fiscal deficit = ?",
+"options":["300","400","500","600"],
+"answer":1,
+"explanation":"FD = 1500 – (900 + 200) = 400."
+},
+{
+"question":"Revenue deficit = 200, Fiscal deficit = 500. Capital deficit = ?",
+"options":["200","300","500","700"],
+"answer":1,
+"explanation":"Capital deficit = 500 – 200 = 300."
+},
+{
+"question":"If fiscal deficit is financed by borrowing from RBI, it causes:",
+"options":["Deflation","Inflation","No impact","Surplus"],
+"answer":1,
+"explanation":"Borrowing from RBI increases money supply."
+},
+{
+"question":"Revenue expenditure = 1000, Capital expenditure = 500. Total expenditure = ?",
+"options":["1200","1500","2000","500"],
+"answer":1,
+"explanation":"Total expenditure = 1000 + 500 = 1500."
+},
+{
+"question":"If revenue deficit is zero, then:",
+"options":["Revenue receipts = revenue expenditure","Fiscal deficit = 0","Capital expenditure = 0","Borrowings = 0"],
+"answer":0,
+"explanation":"Revenue deficit is zero when revenue receipts equal revenue expenditure."
+},
+{
+"question":"Primary deficit becomes zero when:",
+"options":["Fiscal deficit = interest payments","Revenue deficit = 0","Borrowings = 0","Capital receipts = 0"],
+"answer":0,
+"explanation":"Primary deficit = Fiscal deficit – Interest payments."
+},
+{
+"question":"Tax revenue = 700, Non-tax revenue = 200. Revenue receipts = ?",
+"options":["500","900","700","200"],
+"answer":1,
+"explanation":"Revenue receipts = Tax revenue + Non-tax revenue = 900."
+},
+{
+"question":"If fiscal deficit increases, public debt:",
+"options":["Falls","Rises","No change","Zero"],
+"answer":1,
+"explanation":"Higher fiscal deficit leads to higher borrowing and public debt."
+},
+{
+"question":"Borrowings are:",
+"options":["Revenue receipt","Capital receipt","Revenue expenditure","Capital expenditure"],
+"answer":1,
+"explanation":"Borrowings create liability and are capital receipts."
+},
+{
+"question":"Interest payment is excluded in calculation of:",
+"options":["Revenue deficit","Fiscal deficit","Primary deficit","Budget surplus"],
+"answer":2,
+"explanation":"Primary deficit excludes interest payments."
+},
+{
+"question":"If total receipts (excluding borrowings) = total expenditure:",
+"options":["Balanced budget","Zero fiscal deficit","Revenue surplus","Primary deficit"],
+"answer":1,
+"explanation":"Fiscal deficit becomes zero when receipts excluding borrowings equal expenditure."
+},
+{
+"question":"Which deficit directly increases debt burden?",
+"options":["Revenue deficit","Fiscal deficit","Primary deficit","Capital deficit"],
+"answer":1,
+"explanation":"Fiscal deficit indicates borrowing requirement."
+},
+{
+"question":"Subsidies given by the government are treated as:",
+"options":["Capital expenditure","Revenue expenditure","Capital receipt","Asset creation"],
+"answer":1,
+"explanation":"Subsidies are transfer payments."
+},
+{
+"question":"Recovery of loans given by the government is:",
+"options":["Revenue receipt","Capital receipt","Revenue expenditure","Tax revenue"],
+"answer":1,
+"explanation":"Loan recovery reduces government assets."
+},
+{
+"question":"Dividends received from Public Sector Undertakings are:",
+"options":["Tax revenue","Capital receipt","Non-tax revenue","Revenue expenditure"],
+"answer":2,
+"explanation":"Dividends are non-tax revenue."
+},
+{
+"question":"Sale of government land is classified as:",
+"options":["Revenue receipt","Capital receipt","Revenue expenditure","Fiscal deficit"],
+"answer":1,
+"explanation":"Sale of land reduces government assets."
+},
+{
+"question":"Grants received from foreign governments are:",
+"options":["Revenue receipt","Capital receipt (non-debt)","Capital receipt (debt creating)","Revenue expenditure"],
+"answer":1,
+"explanation":"Grants do not create liability."
+},
+{
+"question":"Pension payments are classified under:",
+"options":["Capital expenditure","Revenue expenditure","Capital receipt","Asset creation"],
+"answer":1,
+"explanation":"Pension is a transfer payment."
+},
+{
+"question":"During a deflationary gap, the government should:",
+"options":["Increase taxes","Reduce government expenditure","Increase government expenditure","Reduce subsidies"],
+"answer":2,
+"explanation":"Increasing expenditure increases aggregate demand."
+},
+{
+"question":"To control inflation, the government should adopt:",
+"options":["Expansionary fiscal policy","Contractionary fiscal policy","Increase transfer payments","Increase subsidies"],
+"answer":1,
+"explanation":"Reducing expenditure or increasing taxes reduces aggregate demand."
+},
+{
+"question":"Fiscal deficit = ₹6,000 crore, Interest payments = ₹2,000 crore. Primary deficit = ?",
+"options":["₹8,000 crore","₹6,000 crore","₹4,000 crore","₹2,000 crore"],
+"answer":2,
+"explanation":"Primary deficit = 6000 − 2000 = 4000."
+},
+{
+"question":"Revenue receipts = ₹10,000 crore, Revenue expenditure = ₹12,500 crore. Revenue deficit = ?",
+"options":["₹2,500 crore","₹22,500 crore","₹1,500 crore","Zero"],
+"answer":0,
+"explanation":"Revenue deficit = 12,500 − 10,000."
+},
+{
+"question":"Total expenditure = ₹20,000 crore, Revenue receipts = ₹12,000 crore, Non-debt capital receipts = ₹3,000 crore. Fiscal deficit = ?",
+"options":["₹5,000 crore","₹8,000 crore","₹20,000 crore","₹3,000 crore"],
+"answer":0,
+"explanation":"FD = 20,000 − (12,000 + 3,000) = 5,000."
+},
+{
+"question":"Which of the following indicates dissaving by the government?",
+"options":["Fiscal deficit","Revenue deficit","Primary deficit","Capital receipt"],
+"answer":1,
+"explanation":"Revenue deficit means borrowing for consumption."
+},
+{
+"question":"Assertion (A): Revenue deficit leads to borrowing for consumption. Reason (R): Revenue expenditure does not create assets.",
+"options":["Both A and R are true and R explains A","Both true but R not explanation","A true but R false","A false but R true"],
+"answer":0,
+"explanation":"Revenue expenditure does not create assets."
+},
+{
+"question":"Assertion (A): Revenue deficit indicates dissaving by government. Reason (R): Revenue expenditure exceeds revenue receipts.",
+"options":["Both true & R explains A","Both true but R not explanation","A true R false","A false R true"],
+"answer":0,
+"explanation":"Revenue deficit occurs when expenditure exceeds receipts."
+},
+{
+"question":"Which of the following will reduce Fiscal Deficit?",
+"options":["Increase capital expenditure","Increase subsidies","Increase disinvestment receipts","Increase interest payments"],
+"answer":2,
+"explanation":"Disinvestment increases non-debt capital receipts."
+},
+{
+"question":"If Revenue Deficit is zero but Fiscal Deficit is positive, it implies:",
+"options":["Borrowing for consumption","Borrowing for investment","No borrowing","Budget surplus"],
+"answer":1,
+"explanation":"Borrowing used for capital expenditure."
+},
+{
+"question":"Which of the following is capital expenditure?",
+"options":["Salaries of government employees","Interest payments","Construction of highways","Subsidies"],
+"answer":2,
+"explanation":"Highways create assets."
+},
+{
+"question":"If revenue deficit is zero, then:",
+"options":["Revenue receipts = revenue expenditure","Fiscal deficit = 0","Capital expenditure = 0","Borrowings = 0"],
+"answer":0,
+"explanation":"Revenue deficit is zero when revenue receipts equal revenue expenditure."
+},
+{
+"question":"Primary deficit becomes zero when:",
+"options":["Fiscal deficit = interest payments","Revenue deficit = 0","Borrowings = 0","Capital receipts = 0"],
+"answer":0,
+"explanation":"Primary deficit = Fiscal deficit – Interest payments."
+},
+{
+"question":"Tax revenue = 700, Non-tax revenue = 200. Revenue receipts = ?",
+"options":["500","900","700","200"],
+"answer":1,
+"explanation":"Revenue receipts = Tax revenue + Non-tax revenue = 900."
+},
+{
+"question":"If fiscal deficit increases, public debt:",
+"options":["Falls","Rises","No change","Zero"],
+"answer":1,
+"explanation":"Higher fiscal deficit leads to higher borrowing and public debt."
+},
+{
+"question":"Borrowings are:",
+"options":["Revenue receipt","Capital receipt","Revenue expenditure","Capital expenditure"],
+"answer":1,
+"explanation":"Borrowings create liability and are capital receipts."
+},
+{
+"question":"Interest payment is excluded in calculation of:",
+"options":["Revenue deficit","Fiscal deficit","Primary deficit","Budget surplus"],
+"answer":2,
+"explanation":"Primary deficit excludes interest payments."
+},
+{
+"question":"If total receipts (excluding borrowings) = total expenditure:",
+"options":["Balanced budget","Zero fiscal deficit","Revenue surplus","Primary deficit"],
+"answer":1,
+"explanation":"Fiscal deficit becomes zero when receipts excluding borrowings equal expenditure."
+},
+{
+"question":"Which deficit directly increases debt burden?",
+"options":["Revenue deficit","Fiscal deficit","Primary deficit","Capital deficit"],
+"answer":1,
+"explanation":"Fiscal deficit indicates borrowing requirement."
+},
+{
+"question":"Subsidies given by the government are treated as:",
+"options":["Capital expenditure","Revenue expenditure","Capital receipt","Asset creation"],
+"answer":1,
+"explanation":"Subsidies are transfer payments."
+},
+{
+"question":"Recovery of loans given by the government is:",
+"options":["Revenue receipt","Capital receipt","Revenue expenditure","Tax revenue"],
+"answer":1,
+"explanation":"Loan recovery reduces government assets."
+},
+{
+"question":"Dividends received from Public Sector Undertakings are:",
+"options":["Tax revenue","Capital receipt","Non-tax revenue","Revenue expenditure"],
+"answer":2,
+"explanation":"Dividends are non-tax revenue."
+},
+{
+"question":"Sale of government land is classified as:",
+"options":["Revenue receipt","Capital receipt","Revenue expenditure","Fiscal deficit"],
+"answer":1,
+"explanation":"Sale of land reduces government assets."
+},
+{
+"question":"Grants received from foreign governments are:",
+"options":["Revenue receipt","Capital receipt (non-debt)","Capital receipt (debt creating)","Revenue expenditure"],
+"answer":1,
+"explanation":"Grants do not create liability."
+},
+{
+"question":"Pension payments are classified under:",
+"options":["Capital expenditure","Revenue expenditure","Capital receipt","Asset creation"],
+"answer":1,
+"explanation":"Pension is a transfer payment."
+},
+{
+"question":"During a deflationary gap, the government should:",
+"options":["Increase taxes","Reduce government expenditure","Increase government expenditure","Reduce subsidies"],
+"answer":2,
+"explanation":"Increasing expenditure increases aggregate demand."
+},
+{
+"question":"To control inflation, the government should adopt:",
+"options":["Expansionary fiscal policy","Contractionary fiscal policy","Increase transfer payments","Increase subsidies"],
+"answer":1,
+"explanation":"Reducing expenditure or increasing taxes reduces aggregate demand."
+},
+{
+"question":"Fiscal deficit = ₹6,000 crore, Interest payments = ₹2,000 crore. Primary deficit = ?",
+"options":["₹8,000 crore","₹6,000 crore","₹4,000 crore","₹2,000 crore"],
+"answer":2,
+"explanation":"Primary deficit = 6000 − 2000 = 4000."
+},
+{
+"question":"Revenue receipts = ₹10,000 crore, Revenue expenditure = ₹12,500 crore. Revenue deficit = ?",
+"options":["₹2,500 crore","₹22,500 crore","₹1,500 crore","Zero"],
+"answer":0,
+"explanation":"Revenue deficit = 12,500 − 10,000."
+},
+{
+"question":"Total expenditure = ₹20,000 crore, Revenue receipts = ₹12,000 crore, Non-debt capital receipts = ₹3,000 crore. Fiscal deficit = ?",
+"options":["₹5,000 crore","₹8,000 crore","₹20,000 crore","₹3,000 crore"],
+"answer":0,
+"explanation":"FD = 20,000 − (12,000 + 3,000) = 5,000."
+},
+{
+"question":"Which of the following indicates dissaving by the government?",
+"options":["Fiscal deficit","Revenue deficit","Primary deficit","Capital receipt"],
+"answer":1,
+"explanation":"Revenue deficit means borrowing for consumption."
+},
+{
+"question":"Assertion (A): Revenue deficit leads to borrowing for consumption. Reason (R): Revenue expenditure does not create assets.",
+"options":["Both A and R are true and R explains A","Both true but R not explanation","A true but R false","A false but R true"],
+"answer":0,
+"explanation":"Revenue expenditure does not create assets."
+},
+{
+"question":"Assertion (A): Revenue deficit indicates dissaving by government. Reason (R): Revenue expenditure exceeds revenue receipts.",
+"options":["Both true & R explains A","Both true but R not explanation","A true R false","A false R true"],
+"answer":0,
+"explanation":"Revenue deficit occurs when expenditure exceeds receipts."
+},
+{
+"question":"Which of the following will reduce Fiscal Deficit?",
+"options":["Increase capital expenditure","Increase subsidies","Increase disinvestment receipts","Increase interest payments"],
+"answer":2,
+"explanation":"Disinvestment increases non-debt capital receipts."
+},
+{
+"question":"If Revenue Deficit is zero but Fiscal Deficit is positive, it implies:",
+"options":["Borrowing for consumption","Borrowing for investment","No borrowing","Budget surplus"],
+"answer":1,
+"explanation":"Borrowing used for capital expenditure."
+},
+{
+"question":"Which of the following is capital expenditure?",
+"options":["Salaries of government employees","Interest payments","Construction of highways","Subsidies"],
+"answer":2,
+"explanation":"Highways create assets."
+},
+{
+"question":"Balanced budget multiplier is equal to:",
+"options":["0","0.5","1","Greater than 1"],
+"answer":2,
+"explanation":"Equal increase in taxes and government expenditure increases national income by the same amount."
+},
+{
+"question":"Internal debt refers to borrowings from:",
+"options":["IMF","Foreign governments","Domestic public and institutions","World Bank"],
+"answer":2,
+"explanation":"Internal debt is raised from within the country."
+},
+{
+"question":"External debt is raised from:",
+"options":["RBI","Indian banks","Domestic public","Foreign sources"],
+"answer":3,
+"explanation":"External debt refers to borrowings from foreign institutions or governments."
+},
+{
+"question":"Capital expenditure mainly aims at:",
+"options":["Meeting daily expenses","Asset creation and economic growth","Transfer payments","Interest payment"],
+"answer":1,
+"explanation":"Capital expenditure creates productive assets."
+},
+{
+"question":"Transfer payments are made:",
+"options":["In exchange for goods and services","Without any direct exchange of goods and services","For asset creation","For capital formation"],
+"answer":1,
+"explanation":"Transfer payments like pension are made without receiving goods or services."
+},
+{
+"question":"Total expenditure = 2500, Revenue receipts = 1500, Non-debt capital receipts = 300. Fiscal deficit = ?",
+"options":["500","600","700","800"],
+"answer":2,
+"explanation":"FD = 2500 − (1500 + 300) = 700."
+},
+{
+"question":"Interest payments = 200, Fiscal deficit = 700. Primary deficit = ?",
+"options":["500","900","200","700"],
+"answer":0,
+"explanation":"Primary deficit = 700 − 200 = 500."
+},
+{
+"question":"Revenue expenditure = 1600, Revenue receipts = 1400. Revenue balance is:",
+"options":["200 surplus","200 deficit","300 deficit","Balanced"],
+"answer":1,
+"explanation":"Revenue deficit = 1600 − 1400 = 200."
+},
+{
+"question":"Inflationary gap = 400, Multiplier = 4. Required fall in Government Expenditure = ?",
+"options":["50","100","200","400"],
+"answer":1,
+"explanation":"ΔG = 400 / 4 = 100."
+},
+{
+"question":"Which deficit shows total borrowing requirement of government?",
+"options":["Revenue deficit","Fiscal deficit","Primary deficit","Capital deficit"],
+"answer":1,
+"explanation":"Fiscal deficit represents total borrowing requirement."
+},
+{
+"question":"Monetized deficit occurs when government borrows from:",
+"options":["Commercial banks","Foreign countries","RBI","Public"],
+"answer":2,
+"explanation":"Borrowing from RBI increases money supply."
+},
+{
+"question":"If Primary Deficit is zero, it means:",
+"options":["No fiscal deficit","Borrowing only for interest payments","Revenue surplus","No capital expenditure"],
+"answer":1,
+"explanation":"Primary deficit zero means fiscal deficit equals interest payments."
+},
+{
+"question":"Higher public debt leads to higher:",
+"options":["Revenue receipts","Interest payments","Capital receipts","Tax revenue"],
+"answer":1,
+"explanation":"Higher debt increases interest burden."
+},
+{
+"question":"Fiscal consolidation aims at:",
+"options":["Increasing fiscal deficit","Reducing fiscal deficit and debt","Increasing subsidies","Expanding borrowing"],
+"answer":1,
+"explanation":"Fiscal consolidation reduces deficit and debt."
+},
+{
+"question":"Tax revenue is classified under:",
+"options":["Capital receipts","Revenue receipts","Capital expenditure","Public debt"],
+"answer":1,
+"explanation":"Tax revenue is part of revenue receipts."
+},
+{
+"question":"Fiscal deficit = 900, Interest payments = 300. Primary deficit = ?",
+"options":["600","1200","900","300"],
+"answer":0,
+"explanation":"Primary deficit = 900 − 300 = 600."
+},
+{
+"question":"Revenue deficit = 400, Fiscal deficit = 1000. Capital deficit = ?",
+"options":["600","400","1000","1400"],
+"answer":0,
+"explanation":"Capital deficit = 1000 − 400 = 600."
+},
+{
+"question":"GDP = 50,000, Fiscal deficit = 2,500. Fiscal deficit as % of GDP = ?",
+"options":["2%","3%","4%","5%"],
+"answer":3,
+"explanation":"(2500 / 50000) × 100 = 5%."
+},
+{
+"question":"Revenue receipts = 2000, Revenue expenditure = 2200. Revenue deficit = ?",
+"options":["200 surplus","200 deficit","400 deficit","Balanced"],
+"answer":1,
+"explanation":"Revenue deficit = 2200 − 2000 = 200."
+},
+{
+"question":"Which of the following reduces government assets?",
+"options":["Borrowing","Disinvestment","Tax collection","Grants"],
+"answer":1,
+"explanation":"Disinvestment reduces government assets."
+},
+{
+"question":"Assertion (A): Revenue deficit reduces capital formation. Reason (R): Borrowing is used for consumption purposes.",
+"options":["Both true and R explains A","Both true but R not explanation","A true R false","A false R true"],
+"answer":0,
+"explanation":"Borrowing for consumption reduces capital formation."
+},
+{
+"question":"Subsidy on food grains is classified as:",
+"options":["Capital expenditure","Revenue expenditure","Capital receipt","Asset"],
+"answer":1,
+"explanation":"Subsidies are revenue expenditure."
+},
+{
+"question":"Sale of government land is:",
+"options":["Revenue receipt","Capital receipt (non-debt)","Revenue expenditure","Tax revenue"],
+"answer":1,
+"explanation":"Sale of land reduces government assets."
+},
+{
+"question":"Heavy market borrowing by government may increase:",
+"options":["Interest rate","Exports","Imports","Tax revenue"],
+"answer":0,
+"explanation":"Higher borrowing increases interest rates."
+},
+{
+"question":"Total expenditure = 4000, Revenue receipts = 2500, Non-debt capital receipts = 500, Interest payments = 400. Fiscal deficit and Primary deficit respectively are:",
+"options":["FD = 1000, PD = 600","FD = 900, PD = 500","FD = 800, PD = 400","FD = 1500, PD = 1100"],
+"answer":0,
+"explanation":"FD = 4000 − (2500 + 500) = 1000, PD = 1000 − 400 = 600."
+}
+]

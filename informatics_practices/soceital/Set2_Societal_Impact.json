@@ -1,0 +1,233 @@
+[
+    {
+        "question": "What type of intellectual property protects a book written by an author?",
+        "options": [
+            "Trademark",
+            "Patent",
+            "Copyright",
+            "Trade secret"
+        ],
+        "answer": 2,
+        "explanation": "Copyright protects original literary works."
+    },
+    {
+        "question": "Which of the following cannot be included in a digital footprint?",
+        "options": [
+            "Submitting the form online",
+            "Searching for your friend’s address online",
+            "Walking on the beach",
+            "Online shopping"
+        ],
+        "answer": 2,
+        "explanation": "Walking on the beach does not involve digital activity."
+    },
+    {
+        "question": "For how long does a patent typically protect an invention?",
+        "options": [
+            "5 years",
+            "10 years",
+            "20 years",
+            "50 years"
+        ],
+        "answer": 2,
+        "explanation": "A patent generally provides protection for 20 years."
+    },
+    {
+        "question": "Which of the following is NOT a feature of open source software?",
+        "options": [
+            "Can be shared freely",
+            "Is same as free software",
+            "Can be installed on multiple devices",
+            "Source code is available"
+        ],
+        "answer": 1,
+        "explanation": "Open source software is not necessarily free software."
+    },
+    {
+        "question": "Assertion: Hacking is a cyber crime. Reason: Passwords should not be shared.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 1,
+        "explanation": "Both statements are true, but the reason does not explain why hacking is a crime."
+    },
+   {
+"question": "Riya regularly posts photos of her daily activities, location and travel plans on social media. After some time, she realizes that strangers know a lot about her routine.\nWhich concept best explains this situation?",
+"options": [
+"Cyber bullying",
+"Digital footprint",
+"Phishing",
+"Software piracy"
+],
+"answer": 1,
+"explanation": "Posting information online contributes to a digital footprint that others can track."
+},
+{
+"question": "Aman receives an email that looks like it is from his bank asking him to click a link and enter his account details to 'verify his account'. The website looks similar to the bank's official site.\nWhat type of cybercrime is this?",
+"options": [
+"Hacking",
+"Cyber bullying",
+"Phishing",
+"Plagiarism"
+],
+"answer": 2,
+"explanation": "Phishing involves fraudulent emails or websites designed to trick users into revealing sensitive information."
+},
+{
+"question": "Neha writes a research report for her school project and copies several paragraphs from an online article without mentioning the original author.\nWhat is this practice called?",
+"options": [
+"Licensing",
+"Plagiarism",
+"Trademark",
+"Encryption"
+],
+"answer": 1,
+"explanation": "Plagiarism occurs when someone uses another person's work without giving proper credit."
+},
+{
+"question": "Rahul's company designs a unique logo to represent its brand identity. The company wants legal protection so that other companies cannot use the same logo.\nWhich type of intellectual property protection should they apply for?",
+"options": [
+"Patent",
+"Trademark",
+"Copyright",
+"License"
+],
+"answer": 1,
+"explanation": "Trademarks protect logos, symbols and brand names used to identify a business."
+},
+{
+"question": "A school collects old computers and mobile phones from students and sends them to a recycling facility instead of throwing them away.\nWhich environmental issue is the school helping to address?",
+"options": [
+"Water pollution",
+"E-waste management",
+"Software piracy",
+"Cybercrime"
+],
+"answer": 1,
+"explanation": "Recycling electronic devices helps manage e-waste and reduce environmental hazards."
+},
+{
+"question": "Which type of digital footprint is created intentionally by users when they share information online?",
+"options": [
+"Passive digital footprint",
+"Active digital footprint",
+"Hidden footprint",
+"Temporary footprint"
+],
+"answer": 1,
+"explanation": "Active digital footprints are created when users intentionally share data online such as posts or comments."
+},
+{
+"question": "Which of the following is an example of communication etiquette in emails?",
+"options": [
+"Using clear subject lines",
+"Using abusive language",
+"Sending unnecessary attachments",
+"Writing in all capital letters"
+],
+"answer": 0,
+"explanation": "Clear subject lines help the receiver understand the purpose of the email."
+},
+{
+"question": "Which of the following is the main purpose of data protection laws?",
+"options": [
+"Increase internet speed",
+"Protect personal information from misuse",
+"Reduce internet cost",
+"Improve website design"
+],
+"answer": 1,
+"explanation": "Data protection laws aim to safeguard personal information from unauthorized access or misuse."
+},
+{
+"question": "Which of the following is an example of intellectual property?",
+"options": [
+"A music composition",
+"A computer keyboard",
+"A network cable",
+"A router"
+],
+"answer": 0,
+"explanation": "Creative works such as music compositions are considered intellectual property."
+},
+{
+"question": "Which type of license allows users to use software for a limited time before purchasing?",
+"options": [
+"Trial license",
+"Open source license",
+"Copyright license",
+"Public domain license"
+],
+"answer": 0,
+"explanation": "Trial licenses allow users to test software before buying it."
+},
+{
+"question": "Which cybercrime involves sending fake messages pretending to be from trusted organizations?",
+"options": [
+"Hacking",
+"Phishing",
+"Cyber stalking",
+"Plagiarism"
+],
+"answer": 1,
+"explanation": "Phishing attacks impersonate trusted organizations to steal personal information."
+},
+{
+"question": "Which practice helps protect your digital identity?",
+"options": [
+"Using the same password everywhere",
+"Using strong and unique passwords",
+"Sharing passwords with friends",
+"Posting passwords online"
+],
+"answer": 1,
+"explanation": "Strong and unique passwords help protect digital identity."
+},
+{
+"question": "Which of the following devices contributes most to the generation of e-waste?",
+"options": [
+"Old computers and mobile phones",
+"Wooden furniture",
+"Plastic bottles",
+"Paper notebooks"
+],
+"answer": 0,
+"explanation": "Electronic devices such as computers and mobile phones generate e-waste when discarded."
+},
+{
+"question": "Assertion: Cyber laws are important for safe online activities.\nReason: Cyber laws provide legal action against cybercriminals.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "Cyber laws ensure safety by providing legal protection and punishment for cybercrimes."
+},
+{
+"question": "Assertion: Free and Open Source Software encourages collaboration among developers.\nReason: The source code is publicly available for modification.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "FOSS allows developers to access and modify the source code, promoting collaboration."
+},
+{
+"question": "Assertion: Improper disposal of electronic waste can harm the environment.\nReason: E-waste contains toxic substances such as lead and mercury.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "Toxic substances in e-waste can contaminate soil, water, and air."
+}
+]

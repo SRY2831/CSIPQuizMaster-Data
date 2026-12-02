@@ -1,0 +1,167 @@
+[
+    {
+        "question": "Arshiya wants to design a web page to accept donations for an NGO. Which type of webpage should she create?",
+        "options": [
+            "Static Webpage",
+            "Dynamic Webpage",
+            "Personal Webpage",
+            "Offline Webpage"
+        ],
+        "answer": 1,
+        "explanation": "Dynamic webpages allow user interaction and data processing like accepting donations."
+    },
+    {
+        "question": "Danny wants others to access his website created on his laptop. What should he do?",
+        "options": [
+            "Install antivirus",
+            "Convert it into PDF",
+            "Host the website on a web server",
+            "Disconnect internet"
+        ],
+        "answer": 2,
+        "explanation": "To make a website accessible globally, it must be hosted on a web server."
+    },
+    {
+        "question": "A web browser is:",
+        "options": [
+            "A hardware device",
+            "A software used to access web pages",
+            "A network cable",
+            "A database server"
+        ],
+        "answer": 1,
+        "explanation": "A web browser is software that allows users to access and view web pages."
+    },
+    {
+        "question": "Which of the following is a network device?",
+        "options": [
+            "Router",
+            "Keyboard",
+            "Monitor",
+            "Printer"
+        ],
+        "answer": 0,
+        "explanation": "Router is a network device used to forward data packets."
+    },
+    {
+        "question": "What is the output of SELECT ROUND(21.341,2);",
+        "options": [
+            "21.3",
+            "21.34",
+            "21.341",
+            "21.35"
+        ],
+        "answer": 1,
+        "explanation": "ROUND(21.341,2) rounds the value to two decimal places \u2192 21.34."
+    },
+    {
+        "question": "What is the output of SELECT MOD(10,3);",
+        "options": [
+            "3",
+            "1",
+            "0",
+            "10"
+        ],
+        "answer": 1,
+        "explanation": "MOD(10,3) returns the remainder after division \u2192 1."
+    },
+    {
+        "question": "Plug-ins are:",
+        "options": [
+            "Complete operating systems",
+            "Hardware devices",
+            "Software components that add specific features to programs",
+            "Network protocols"
+        ],
+        "answer": 2,
+        "explanation": "Plug-ins add specific functionality to an existing software application."
+    },
+    {
+        "question": "Add-ons are:",
+        "options": [
+            "Independent operating systems",
+            "Software that increases capabilities of a program",
+            "Database tables",
+            "Network cables"
+        ],
+        "answer": 1,
+        "explanation": "Add-ons enhance the features or capabilities of an existing program."
+    },
+    {
+        "question": "What is the output of SELECT MID('YOUNG INDIA',5);",
+        "options": [
+            "YOUNG",
+            "INDIA",
+            "G INDIA",
+            "OUNG"
+        ],
+        "answer": 2,
+        "explanation": "MID('YOUNG INDIA',5) extracts substring from position 5 \u2192 'G INDIA'."
+    },
+    {
+        "question": "What is the output of SELECT INSTR('MACHINE INTELLIGENCE','IN');",
+        "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+        ],
+        "answer": 2,
+        "explanation": "INSTR returns the starting position of substring \u2192 'IN' starts at position 5."
+    },
+    {
+        "question": "Correct query to find sum of commission department-wise is:",
+        "options": [
+            "SELECT dept,sum(comm) GROUP BY dept FROM EMP;",
+            "SELECT dept,sum(comm) FROM EMP GROUP BY dept;",
+            "SELECT sum(comm) FROM EMP;",
+            "SELECT dept FROM EMP;"
+        ],
+        "answer": 1,
+        "explanation": "GROUP BY must come after FROM clause."
+    },
+    {
+        "question": "Which SQL function removes trailing spaces?",
+        "options": [
+            "LTRIM()",
+            "RTRIM()",
+            "TRIM()",
+            "SPACE()"
+        ],
+        "answer": 1,
+        "explanation": "RTRIM() removes trailing spaces from a string."
+    },
+    {
+        "question": "Which SQL function helps find students born on Tuesday?",
+        "options": [
+            "DAY()",
+            "DAYOFWEEK()",
+            "MONTH()",
+            "YEAR()"
+        ],
+        "answer": 1,
+        "explanation": "DAYOFWEEK() returns numeric representation of weekday."
+    },
+    {
+        "question": "What is the output of SELECT AVG(Per) FROM SCHOOL WHERE House='Red';",
+        "options": [
+            "70.0000",
+            "50.0000",
+            "80.0000",
+            "60.0000"
+        ],
+        "answer": 0,
+        "explanation": "Average of Red house percentages (50, 90, 70) = 70.0000."
+    },
+    {
+        "question": "What is the output of SELECT Sname, Per FROM SCHOOL WHERE MONTH(Dob)=11;",
+        "options": [
+            "Aditya Das 86",
+            "Swapnil Pant 84",
+            "Rahil Arora 70",
+            "Akasha Singh 70"
+        ],
+        "answer": 1,
+        "explanation": "Swapnil Pant was born in November and scored 84."
+    }
+]

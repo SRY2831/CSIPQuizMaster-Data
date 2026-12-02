@@ -1,0 +1,127 @@
+[
+  {
+    "question": "True or False:\nA PAN (Personal Area Network) usually covers a very small area such as around a person or within a room.",
+    "options": ["True", "False","",""],
+    "answer": 0,
+    "explanation": "PAN connects devices within a short range such as Bluetooth devices around a person."
+  },
+  {
+    "question": "True or False:\nA web browser is a software application used to access and view websites on the Internet.",
+    "options": ["True", "False","",""],
+    "answer": 0,
+    "explanation": "Web browsers like Chrome, Firefox, and Edge allow users to access and display web pages."
+  },
+  {
+    "question": "Which network laid the foundation for the modern Internet?",
+    "options": ["NSFNET", "ARPANET", "LAN", "MAN"],
+    "answer": 1,
+    "explanation": "ARPANET (Advanced Research Projects Agency Network) was the first operational packet-switching network and precursor to the Internet."
+  },
+  {
+    "question": "Which organization developed NSFNET to expand networking in the United States?",
+    "options": ["NASA", "National Science Foundation", "Microsoft", "IBM"],
+    "answer": 1,
+    "explanation": "NSFNET was developed by the National Science Foundation to interconnect research institutions."
+  },
+  {
+    "question": "In data communication, the actual information being transmitted is called:",
+    "options": ["Protocol", "Message", "Medium", "Receiver"],
+    "answer": 1,
+    "explanation": "The message is the data or information that is transmitted from sender to receiver."
+  },
+  {
+    "question": "Which component of data communication defines the rules for data transmission?",
+    "options": ["Protocol", "Message", "Sender", "Medium"],
+    "answer": 0,
+    "explanation": "Protocols define the rules and standards that govern data communication."
+  },
+  {
+    "question": "Bandwidth refers to:",
+    "options": ["Amount of data stored in memory", "Range of frequencies supported by communication channel", "Number of computers in a network", "Speed of processor"],
+    "answer": 1,
+    "explanation": "Bandwidth represents the frequency range that a communication medium can carry."
+  },
+  {
+    "question": "Data transfer rate is usually measured in:",
+    "options": ["Bytes", "Bits per second", "Kilometers", "Hertz"],
+    "answer": 1,
+    "explanation": "Data transfer rate indicates how many bits are transmitted per second (bps)."
+  },
+  {
+    "question": "Which wired communication medium is most resistant to electromagnetic interference?",
+    "options": ["Twisted Pair Cable", "Co-axial Cable", "Fiber Optic Cable", "Ethernet Cable"],
+    "answer": 2,
+    "explanation": "Fiber optic cables transmit data using light and are immune to electromagnetic interference."
+  },
+  {
+    "question": "Which cable type is commonly used in television cable networks?",
+    "options": ["Twisted Pair", "Co-axial Cable", "Fiber Optic", "Infrared"],
+    "answer": 1,
+    "explanation": "Co-axial cables are widely used in cable television and broadband connections."
+  },
+  {
+    "question": "Which wireless communication medium is commonly used in TV remote controls?",
+    "options": ["Radio Waves", "Microwaves", "Infrared Waves", "Bluetooth"],
+    "answer": 2,
+    "explanation": "Infrared waves are used in short-distance communication such as remote controls."
+  },
+  {
+    "question": "Which connector is commonly used with Ethernet cables?",
+    "options": ["RJ11", "RJ45", "USB", "HDMI"],
+    "answer": 1,
+    "explanation": "RJ45 connectors are used with Ethernet cables for network connections."
+  },
+  {
+    "question": "Which device forwards data packets between networks using IP addresses?",
+    "options": ["Hub", "Router", "Repeater", "Modem"],
+    "answer": 1,
+    "explanation": "Routers use IP addresses to determine the best path for forwarding packets."
+  },
+  {
+    "question": "Which topology has a main cable to which all devices are connected?",
+    "options": ["Bus", "Star", "Tree", "Ring"],
+    "answer": 0,
+    "explanation": "Bus topology connects devices along a single backbone cable."
+  },
+  {
+    "question": "Which topology is a combination of star and bus topologies?",
+    "options": ["Mesh", "Tree", "Ring", "Hybrid"],
+    "answer": 1,
+    "explanation": "Tree topology combines characteristics of star and bus topologies."
+  },
+  {
+    "question": "Which protocol allows a user to remotely log into another computer over a network?",
+    "options": ["FTP", "TELNET", "HTTP", "SMTP"],
+    "answer": 1,
+    "explanation": "TELNET enables remote login to another computer over a network."
+  },
+  {
+    "question": "Which markup language is designed to store and transport data in a structured format?",
+    "options": ["HTML", "XML", "FTP", "SMTP"],
+    "answer": 1,
+    "explanation": "XML (Extensible Markup Language) is used to store and transport structured data."
+  },
+  {
+    "question": "The part of a URL that identifies the unique name of a website is called:",
+    "options": ["Protocol", "Domain Name", "Web Server", "IP Address"],
+    "answer": 1,
+    "explanation": "A domain name is the human-readable address used to identify a website."
+  },
+  {
+    "question": "Which service provides storage space for websites on the Internet?",
+    "options": ["Web Hosting", "Web Browser", "Domain Name System", "Search Engine"],
+    "answer": 0,
+    "explanation": "Web hosting services store website files on servers accessible through the Internet."
+  },
+  {
+    "question": "Assertion (A): Fiber optic cables are preferred for high-speed data transmission over long distances.\nReason (R): Fiber optic cables transmit data using light signals which suffer very little signal loss.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Fiber optic cables use light signals that experience minimal attenuation, making them suitable for long-distance high-speed communication."
+  }
+]

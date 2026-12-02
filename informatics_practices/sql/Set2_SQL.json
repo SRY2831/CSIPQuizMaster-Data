@@ -1,0 +1,224 @@
+[
+    {
+        "question": "Which SQL function returns the length of a string?",
+        "options": [
+            "SIZE()",
+            "LENGTH()",
+            "LEN()",
+            "COUNT()"
+        ],
+        "answer": 1,
+        "explanation": "LENGTH() returns the number of characters in a string."
+    },
+    {
+        "question": "Which SQL function returns the current date and time?",
+        "options": [
+            "DATE()",
+            "NOW()",
+            "TIME()",
+            "TODAY()"
+        ],
+        "answer": 1,
+        "explanation": "NOW() returns the current date and time."
+    },
+    {
+        "question": "Which SQL function extracts a substring from a string?",
+        "options": [
+            "SUBSTRING()",
+            "MID()",
+            "SUBSTR()",
+            "All of these"
+        ],
+        "answer": 3,
+        "explanation": "SUBSTRING, MID, and SUBSTR are all string functions used for substring operations."
+    },
+    {
+        "question": "Which SQL function returns the position of a substring in a string?",
+        "options": [
+            "SUBSTR()",
+            "MID()",
+            "INSTR()",
+            "LOCATE()"
+        ],
+        "answer": 2,
+        "explanation": "INSTR() returns the position of a substring."
+    },
+    {
+        "question": "Which SQL operator is used to test for NULL values?",
+        "options": [
+            "=",
+            "EXISTS",
+            "IS NULL",
+            "NOT"
+        ],
+        "answer": 2,
+        "explanation": "IS NULL is used to test for NULL values."
+    },
+    {
+        "question": "In column ‘Margin’ contains the data set (2.00, 2.00, NULL, 4.00, NULL, 3.00, 3.00). What will be the output of SELECT AVG(Margin) from SHOP;",
+        "options": [
+            "2.80",
+            "2",
+            "2.0",
+            "error"
+        ],
+        "answer": 0,
+        "explanation": "AVG() ignores NULL values, so average of valid values is 2.80."
+    },
+    {
+        "question": "Write the output of the SQL command: SELECT ROUND(25.532,-1);",
+        "options": [
+            "25",
+            "30",
+            "20",
+            "25.5"
+        ],
+        "answer": 1,
+        "explanation": "Rounding 25.532 to the nearest tens place gives 30."
+    },
+    {
+        "question": "Find the output of: Select substr('BoardExam@2025',4,7);",
+        "options": [
+            "dExam@20",
+            "dExam@2",
+            "rdExam@",
+            "rdExam@2"
+        ],
+        "answer": 2,
+        "explanation": "Substring starts at position 4 and extracts 7 characters."
+    },
+    {
+        "question": "In SQL, a table can have more than one primary key.",
+        "options": [
+            "True",
+            "False",
+            "Depends on DBMS",
+            "None of these"
+        ],
+        "answer": 1,
+        "explanation": "A table can have only one primary key; it may consist of multiple columns."
+    },
+    {
+        "question": "What will be the output of the SQL query: SELECT ROUND(20.294,2);",
+        "options": [
+            "20.29",
+            "20.28",
+            "20.30",
+            "21.29"
+        ],
+        "answer": 0,
+        "explanation": "ROUND(20.294,2) rounds the value to 20.29."
+    },
+    {
+        "question": "The length() function in SQL returns:",
+        "options": [
+            "Position of a character in string",
+            "Total number of characters in the string",
+            "Index of the last character in the string",
+            "None of the above"
+        ],
+        "answer": 1,
+        "explanation": "length() returns the total number of characters in a string."
+    },
+    {
+        "question": "The aggregate function avg() returns ______ from a set of values in an SQL table.",
+        "options": [
+            "Total",
+            "Mean",
+            "Mode",
+            "Difference"
+        ],
+        "answer": 1,
+        "explanation": "avg() calculates the mean of values."
+    },
+    {
+        "question": "Which SQL clause allows dividing the SQL table into groups?",
+        "options": [
+            "group by",
+            "group",
+            "order by",
+            "having"
+        ],
+        "answer": 0,
+        "explanation": "GROUP BY is used to divide records into groups."
+    },
+    {
+        "question": "Assertion: Update is an SQL command used to change the contents in a table. Reason: Update is a DDL command in SQL.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 2,
+        "explanation": "UPDATE changes table data (true), but it is a DML command, not DDL."
+    },
+    {
+        "question": "Which of the following statements correctly uses the WHERE clause?",
+        "options": [
+            "SELECT * FROM Employees WHERE Salary > 50000;",
+            "SELECT * FROM Employees WHERE > 50000;",
+            "SELECT * FROM Employees WHERE Salary 50000;",
+            "SELECT * FROM Employees WHERE Salary =;"
+        ],
+        "answer": 0,
+        "explanation": "The WHERE clause must include a valid condition; option A is syntactically correct."
+    },
+    {
+        "question": "Which of the following SQL statements correctly deletes all records from a table named Customers?",
+        "options": [
+            "DELETE Customers;",
+            "DELETE FROM Customers;",
+            "REMOVE FROM Customers;",
+            "DROP Customers;"
+        ],
+        "answer": 1,
+        "explanation": "DELETE FROM table_name removes all rows while keeping the table structure."
+    },
+    {
+        "question": "The COUNT() function can be used with a __________ clause to count the number of rows that meet specific criteria.",
+        "options": [
+            "GROUP BY",
+            "WHERE",
+            "ORDER BY",
+            "HAVING"
+        ],
+        "answer": 1,
+        "explanation": "WHERE filters rows before COUNT() is applied."
+    },
+    {
+        "question": "Select the correct set of DML commands.",
+
+
+        "options": [
+            "update, drop, alter",
+            "create, alter, drop",
+            "use, save, commit",
+            "insert, update, delete"
+        ],
+        "answer": 3,
+        "explanation": "DML commands - insert, update, delete, they are used to do manipulation on records of the table.."
+    },
+    {
+        "question": "Which SQL function is used to calculate the average of a column?",
+        "options": [
+            "AVG()",
+            "SUM()",
+            "COUNT()",
+            "MIN()"
+        ],
+        "answer": 0,
+        "explanation": "AVG() returns the average (mean) of column values."
+    },
+    {
+        "question": "The SQL command ALTER TABLE is used to:",
+        "options": [
+            "Delete records",
+            "Change table structure",
+            "Retrieve data",
+            "Create a new table"
+        ],
+        "answer": 1,
+        "explanation": "ALTER TABLE modifies the structure of an existing table."
+    }
+]

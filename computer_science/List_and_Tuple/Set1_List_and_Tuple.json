@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What will be the output of the following code?\nL=[\"India\",\"Incredible\",\"Bharat\"]\nprint(L[1][0] + L[2][-1])",
+    "options": [
+      "IT",
+      "it",
+      "It",
+      "iT"
+    ],
+    "answer": 2,
+    "explanation": "L[1][0] is 'I' from Incredible and L[2][-1] is 't' from Bharat."
+  },
+  {
+    "question": "Assertion: (1,2,3,4).append(5) modifies the original sequence.\nReason: append() adds an element to the end of a list.",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 3,
+    "explanation": "append() works on lists, not tuples."
+  },
+  {
+    "question": "Which statement will cause an error?\ntup=(20,30,40,50,80,79)\nprint(tup)          #Statement 1\nprint(tup[3]+50)    #Statement 2\nprint(max(tup))     #Statement 3\ntup[4]=80           #Statement 4",
+    "options": [
+      "Statement 1",
+      "Statement 2",
+      "Statement 3",
+      "Statement 4"
+    ],
+    "answer": 3,
+    "explanation": "Tuples are immutable; assigning tup[4]=80 causes an error."
+  },
+  {
+    "question": "Assertion: List is an immutable data type.\nReason: When immutable variables are updated, a new object is created.",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both A and R true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 3,
+    "explanation": "Lists are mutable, but the statement about immutable variables is true."
+  },
+  {
+    "question": "What will be the output?\ntuple1=(1,2,3)\ntuple2=tuple1\ntuple1+=(4,)\nprint(tuple1==tuple2)",
+    "options": [
+      "True",
+      "False",
+      "tuple1",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "tuple1 becomes (1,2,3,4) while tuple2 remains (1,2,3)."
+  },
+  {
+    "question": "What does list.remove(x) do?",
+    "options": [
+      "Removes element at index x",
+      "Removes first occurrence of value x",
+      "Removes all occurrences of x",
+      "Removes last occurrence of x"
+    ],
+    "answer": 1,
+    "explanation": "remove(x) deletes the first matching element."
+  },
+  {
+    "question": "State if following statement is True or False : \nIf T is a tuple and L is a list, then T+L is a valid statement in Python.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "A tuple and list cannot be concatenated using + operator in Python."
+  },
+  {
+    "question": "What will be the output of the following code segment ? p=list(\"Session 2024–25\") \nprint(p[10:20:])",
+    "options": [
+      "['2', '4', '-', '2', '5']",
+      "['S', 'e', 's', 's', 'i']",
+      "['0', '2', '4', '-', '2']",
+      "['4', '-', '2', '5']"
+    ],
+    "answer": 0,
+    "explanation": "p becomes a list of characters from 'Session 2024–25'. Slicing from index 10 returns ['2','4','-','2','5']."
+  },
+  {
+    "question": "Which of the following list methods accepts exactly 2 parameters ?",
+    "options": [
+      "append()",
+      "extend()",
+      "insert()",
+      "pop()"
+    ],
+    "answer": 2,
+    "explanation": "insert() requires two parameters: index and element."
+  },
+  {
+    "question": "Given the tuple:\nTup=(10,20,30,50)\nWhich of the following statements will result in an error?",
+    "options": [
+      "print(Tup[0])",
+      "Tup.insert(2,3)",
+      "print(Tup[1:2])",
+      "print(len(Tup))"
+    ],
+    "answer": 1,
+    "explanation": "Tuples are immutable and do not support insert() method."
+  },
+  {
+    "question": "Fill in the blank:\n________ function is used to arrange the elements of a list in ascending order.",
+    "options": [
+      "sort()",
+      "arrange()",
+      "ascending()",
+      "asort()"
+    ],
+    "answer": 0,
+    "explanation": "sort() method arranges list elements in ascending order by default."
+  },
+  {
+    "question": "Which function returns the sum of all elements of a list?",
+    "options": [
+      "count()",
+      "sum()",
+      "total()",
+      "add()"
+    ],
+    "answer": 1,
+    "explanation": "sum() returns the total of all numeric elements in a list."
+  },
+  {
+    "question": "Fill in the blank:\n___________ is not a valid built-in function for list manipulation.",
+    "options": [
+      "count()",
+      "length()",
+      "append()",
+      "extend()"
+    ],
+    "answer": 1,
+    "explanation": "Python lists do not have a function named length(); len(listVariable) is used instead to find number of elements in the list."
+  },
+  {
+    "question": "State if following statement is True or False : \nIn Python, tuple is a mutable data type.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "Tuple is an immutable data type in Python."
+  },
+  {
+    "question": "State True or False: A Python List must always contain all its elements of same data type.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "Python lists can store elements of different data types such as integers, strings, floats, etc., so the statement is false."
+  },
+  {
+    "question": "Consider the statements given below and choose the correct output:\nL=['TIC','TAC']\nprint(L[::-1])",
+    "options": [
+      "['CIT','CAT']",
+      "['TIC','TAC']",
+      "['CAT','CIT']",
+      "['TAC','TIC']"
+    ],
+    "answer": 3,
+    "explanation": "The slice [::-1] reverses the list order, producing ['TAC','TIC']."
+  },
+  {
+    "question": "What will be the output of the following code?\nL=[5,10,15,20]\nprint(L[1:3])",
+    "options": [
+      "[10, 15]",
+      "[5, 10]",
+      "[10, 15, 20]",
+      "[15, 20]"
+    ],
+    "answer": 0,
+    "explanation": "Slicing from index 1 to 3 returns elements at index 1 and 2."
+  },
+  {
+    "question": "What will be the output?\nL=[1,2,3]\nL.extend([4,5])\nprint(len(L))",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "extend() adds elements of another list to L making it [1,2,3,4,5]."
+  },
+  {
+    "question": "What will be the output of the following code?\nT=(10,20,30)\nprint(T*2)",
+    "options": [
+      "(10,20,30,10,20,30)",
+      "(20,40,60)",
+      "(10,20,30)",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Tuple repetition duplicates the tuple elements."
+  },
+  {
+    "question": "Which list method removes and returns the last element of the list by default?",
+    "options": [
+      "remove()",
+      "pop()",
+      "delete()",
+      "clear()"
+    ],
+    "answer": 1,
+    "explanation": "pop() removes and returns the last element of the list if no index is specified."
+  }
+]

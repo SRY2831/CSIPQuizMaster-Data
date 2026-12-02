@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What will be the output of the following Python code?\nstr=\"Soft Skills\"\nprint(str[-3::-3])",
+    "options": [
+      "lSf",
+      "Stkl",
+      "StKi",
+      "l"
+    ],
+    "answer": 0,
+    "explanation": "Starting from index -3 ('l') and moving backwards with step -3 forms 'lSf'."
+  },
+  {
+    "question": "What is the output?\nst='Waterskiing is thrilling!'\nprint(st.split(\"i\"))",
+    "options": [
+      "['Watersk','ng ','s thr','ll','ng!']",
+      "['Watersk','','ng ','s thr','ll','ng!']",
+      "['Watersk','i','ng ','s thr','ll','ng!']",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "split('i') divides the string wherever 'i' occurs."
+  },
+  {
+    "question": "What will be the output of the code?\na=\"Year 2022 at All the best\"\na=a.split('2')\nb=a[0]+\". \"+a[1]+\". \"+a[3]\nprint(b)",
+    "options": [
+      "Year . 0. at All the best",
+      "Year 0. at All the best",
+      "Year . 022. at All the best",
+      "Year . 0. at all the best"
+    ],
+    "answer": 0,
+    "explanation": "split('2') divides the string at '2' characters and selected parts are concatenated."
+  },
+  {
+    "question": "Which statement will cause an error?\nS=\"Welcome to class XII\"\nprint(S)\nS=\"Thank you\"\nS[0]='@'\nS=S+\"Thank you\"",
+    "options": [
+      "Statement 3",
+      "Statement 4",
+      "Statement 5",
+      "Statement 4 and 5"
+    ],
+    "answer": 1,
+    "explanation": "Strings are immutable; modifying S[0] causes an error."
+  },
+  {
+    "question": "What will be the output?\npride=\"#G20 Presidency\"\nprint(pride[-2:2:-2])",
+    "options": [
+      "ndsr",
+      "ceieP0",
+      "ceieP",
+      "yndsr"
+    ],
+    "answer": 1,
+    "explanation": "The slice moves backward with step -2 producing-  'ceieP0'."
+  },
+  {
+    "question": "Identify the output:\ntext=\"PYTHONPROGRAM\"\ntext=text.replace('PY','#')\nprint(text)",
+    "options": [
+      "#THONPROGRAM",
+      "##THON#ROGRAM",
+      "#THON#ROGRAM",
+      "#YTHON#ROGRAM"
+    ],
+    "answer": 0,
+    "explanation": "replace('PY','#') replaces 'PY' at the start with '#'."
+  },
+  {
+    "question": "What is the output?\ncountry='International'\nprint(country.split('n'))",
+    "options": [
+      "('I','ter','atio','al')",
+      "['I','ter','atio','al']",
+      "['I','n','ter','n','atio','n','al']",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "split('n') splits the string at each 'n'."
+  },
+  {
+    "question": "What will be the output?\nmessage=\"World Peace\"\nprint(message[-2::-2])",
+    "options": [
+      "cPo",
+      "caeW",
+      "cPloW",
+      "ce lo"
+    ],
+    "answer": 3,
+    "explanation": "Starting from index -2 and moving backward with step -2 gives characters 'c', 'e', ' '(space),'l','o'."
+  },
+  {
+    "question": "Identify the output of the following code segment : s = \"an apple. a toy.\"\n s=s.find('a',2) \nprint(s)",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "'a'"
+    ],
+    "answer": 2,
+    "explanation": "find('a',2) searches for 'a' starting from index 2 and returns index 3."
+  },
+  {
+    "question": "What is the output of the following expression ? \nSports=\"Paralympic Games\" \nprint (Sports.split(\"m\"))",
+    "options": [
+      "['Paraly','m','pic Ga','m','es']",
+      "('Paraly','m','pic Games')",
+      "('Paraly','pic Ga','es')",
+      "['Paraly','pic Ga','es']"
+    ],
+    "answer": 3,
+    "explanation": "split('m') divides the string wherever 'm' occurs."
+  },
+  {
+    "question": "Select the correct output of the code:\nS=\"Amrit Mahotsav @ 75\"\nA=S.partition(\" \")\nprint(A)",
+    "options": [
+      "('Amrit Mahotsav','@','75')",
+      "['Amrit','Mahotsav','@','75']",
+      "('Amrit','Mahotsav @ 75')",
+      "('Amrit','', 'Mahotsav @ 75')"
+    ],
+    "answer": 3,
+    "explanation": "partition(' ') splits at the first occurrence of space and returns ('Amrit',' ','Mahotsav @ 75')."
+  },
+  {
+    "question": "Select the correct output of the code:\nS=\"Amrit Mahotsav @ 75\"\nA=S.split(\" \",2)\nprint(A)",
+    "options": [
+      "('Amrit','Mahotsav','@','75')",
+      "['Amrit','Mahotsav','@ 75']",
+      "('Amrit','Mahotsav','@75')",
+      "['Amrit','Mahotsav','@','75']"
+    ],
+    "answer": 1,
+    "explanation": "split with limit 2 splits into three parts: Amrit, Mahotsav, and '@ 75'."
+  },
+  {
+    "question": "Which statement will give an error after executing the following code?\nS=\"Happy\"\nprint(S*2)\nS+=\"Independence\"\nS.append(\"Day\")\nprint(S)",
+    "options": [
+      "Statement 2",
+      "Statement 3",
+      "Statement 4",
+      "Statement 3 and 4"
+    ],
+    "answer": 2,
+    "explanation": "Strings do not support append(); append() is used with lists."
+  },
+  {
+    "question": "Consider the following code:\nmyStr=\"MISSISSIPPI\"\nprint(myStr[:4] + \"#\" + myStr[-5:])\nWhat will be the output?",
+    "options": [
+      "MISSI#SIPPI",
+      "MISS#SIPPI",
+      "MISS#IPPIS",
+      "MISSI#IPPIS"
+    ],
+    "answer": 1,
+    "explanation": "myStr[:4] gives MISS and myStr[-5:] gives SIPPI."
+  },
+  {
+    "question": "Select the correct output of the following code:\nevent=\"G20 Presidency@2023\"\nL=event.split(' ')\nprint(L[::-2])",
+    "options": [
+      "'G20'",
+      "['Presidency@2023']",
+      "['G20']",
+      "'Presidency@2023'"
+    ],
+    "answer": 1,
+    "explanation": "The string splits into ['G20','Presidency@2023'] and slicing with step -2 returns ['Presidency@2023']."
+  },
+  {
+    "question": "Assertion (A): The expression \"Hello\".sort() in Python will give an error.\nReason (R): sort() does not exist as a method for strings in Python.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Strings do not have a sort() method, so the expression raises an error."
+  },
+  {
+    "question": "Select the correct output of the code:\nS = \"text#next\"\nprint(S.strip(\"t\"))",
+    "options": [
+      "ext#nex",
+      "ex#nex",
+      "text#nex",
+      "ext#next"
+    ],
+    "answer": 0,
+    "explanation": "strip('t') removes 't' from both start and end of the string."
+  },
+  {
+    "question": "Consider the statements given below and choose the correct output:\nGame=\"World Cup 2023\"\nprint(Game[-6::-1])",
+    "options": [
+      "CdrW",
+      "ce o",
+      "puC dlroW",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "Negative slicing reverses characters from index -6 backwards."
+  },
+  {
+    "question": "Identify the correct output of the following code snippet:\ngame=\"Olympic2024\"\nprint(game.index(\"C\"))",
+    "options": [
+      "0",
+      "6",
+      "-1",
+      "ValueError"
+    ],
+    "answer": 3,
+    "explanation": "The string contains lowercase 'c' but not uppercase 'C'. Since the exact substring is not found, index() raises ValueError."
+  },
+  {
+"question": "What will be the output?\ns=\"PYTHON\"\nprint(s.lower())",
+"options": [
+"python",
+"PYTHON",
+"Python",
+"error"
+],
+"answer": 0,
+"explanation": "lower() converts all characters to lowercase."
+}
+]

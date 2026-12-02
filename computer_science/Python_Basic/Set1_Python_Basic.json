@@ -1,0 +1,222 @@
+[
+  {
+    "question": "Consider the expression:\nprint(19<11 and 29>19 or not 75>30)\nWhat will be the output?",
+    "options": [
+      "True",
+      "False",
+      "Null",
+      "No output"
+    ],
+    "answer": 1,
+    "explanation": "19<11 is False, 29>19 is True, 75>30 is True \u2192 not True = False. Expression becomes False and True or False \u2192 False."
+  },
+  {
+    "question": "Write the output of the following Python code:\nfor k in range(7,40,6):\n print(k + '-',end ='')",
+    "options": [
+      "7-13-19-25-31-37-",
+      "7-13-19-25-31-37",
+      "7 13 19 25 31 37",
+      "Error"
+    ],
+    "answer": 3,
+    "explanation": "print(k + '-',end ='') will generate error as a integer values(k) and string value('-') cannot be concatenated."
+  },
+  {
+    "question": "What will be the output of the following Python statement?\nprint(10-3**2**2+144/12)",
+    "options": [
+      "-59.0",
+      "-59",
+      "59",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "3**2**2 = 3**4 = 81. Expression: 10 - 81 + 12 = -59.0."
+  },
+  {
+    "question": "State True or False:\nVariable declaration is implicit in Python.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Python automatically creates variables when values are assigned; explicit declaration is not required."
+  },
+  {
+    "question": "Which of the following is an invalid datatype in Python?",
+    "options": [
+      "Set",
+      "None",
+      "Integer",
+      "Real"
+    ],
+    "answer": 3,
+    "explanation": "Python does not have a datatype called Real; floating point numbers use the float datatype."
+  },
+  {
+    "question": "Evaluate the expression:\nnot True and False or True",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "not True \u2192 False; False and False \u2192 False; False or True \u2192 True."
+  },
+  {
+    "question": "What is the output?\nprint(15.0/4 + (8 + 3.0))",
+    "options": [
+      "14.75",
+      "14.0",
+      "15",
+      "15.5"
+    ],
+    "answer": 0,
+    "explanation": "15.0/4 = 3.75 and (8+3.0)=11 \u2192 total = 14.75."
+  },
+  {
+    "question": "State True or False:\nIn a Python program, if a break statement is given in a nested loop, it terminates the execution of all loops in one go.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "break terminates only the loop in which it is written, not all nested loops."
+  },
+  {
+    "question": "What will be the output?\nprint(3-2**2**3+99/11)",
+    "options": [
+      "244",
+      "244.0",
+      "-244.0",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "2**2**3 = 2**8 = 256 \u2192 3-256+9 = -244.0."
+  },
+  {
+    "question": "Which of the following expressions evaluates to False?",
+    "options": [
+      "not(True) and False",
+      "True or False",
+      "not(False and True)",
+      "True and not(False)"
+    ],
+    "answer": 0,
+    "explanation": "not(True) = False, False and False = False."
+  },
+  {
+    "question": "What is the value of the following expression ? \n3 + 3.00, 3**3.0",
+    "options": [
+      "[6.0, 27.0]",
+      "(6.0, 9.0)",
+      "(6, 27)",
+      "(6.0, 27.0)"
+    ],
+    "answer": 3,
+    "explanation": "3 + 3.00 = 6.0 and 3**3.0 = 27.0, resulting in the tuple (6.0, 27.0)."
+  },
+  {
+    "question": "State whether the following statement is True or False. \nIn Python, the print() evaluates the expression before displaying it on the screen.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "print() evaluates the expression before displaying the result."
+  },
+  {
+    "question": "Assertion (A): Every object in Python is assigned a unique identity (ID).\nReason (R): ID remains the same for the lifetime of that object.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+      "Assertion (A) is true but, Reason (R) is false.",
+      "Assertion (A) is false but, Reason (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Both statements are true and reason explains the assertion."
+  },
+  {
+    "question": "State True or False:\nIdentifiers are names used to identify a variable or function in a program.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Identifiers are names used to represent variables, functions, classes, or objects in Python."
+  },
+  {
+    "question": "Which of the following is a valid keyword in Python?",
+    "options": [
+      "false",
+      "return",
+      "non_local",
+      "none"
+    ],
+    "answer": 1,
+    "explanation": "return is a valid Python keyword used to exit a function and optionally return a value."
+  },
+  {
+    "question": "Consider the expression:\n5<10 and 12>7 or not 7>4\nWhat will be the output?",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "The logical evaluation results in True."
+  },
+  {
+    "question": "Which of the following operators will return either True or False?",
+    "options": [
+      "+=",
+      "!=",
+      "=",
+      "*="
+    ],
+    "answer": 1,
+    "explanation": "!= is a comparison operator and returns True or False."
+  },
+  {
+    "question": "What will be the output of the expression?\nprint(4+3*5/3-5%2)",
+    "options": [
+      "8.5",
+      "8.0",
+      "10.2",
+      "10.0"
+    ],
+    "answer": 1,
+    "explanation": "Evaluating with precedence gives result 8.0."
+  },
+  {
+    "question": "State if the following statement is True or False:\nComments are not executed by interpreter.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Comments are ignored by the Python interpreter and are not executed."
+  },
+  {
+    "question": "Which of the following is not a sequential datatype in Python?",
+    "options": [
+      "Dictionary",
+      "String",
+      "List",
+      "Tuple"
+    ],
+    "answer": 0,
+    "explanation": "Dictionary is a mapping datatype, not a sequential datatype."
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "question": "State True or False:\nwriterow() method writes multiple rows at once into a CSV file.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "writerow() writes only one row while writerows() writes multiple rows."
+  },
+  {
+    "question": "Which of the following represents an absolute file path?",
+    "options": [
+      "data.txt",
+      "./data.txt",
+      "C:/Users/Student/data.txt",
+      "../data.txt"
+    ],
+    "answer": 2,
+    "explanation": "An absolute path specifies the full location of the file starting from the root directory."
+  },
+  {
+    "question": "Which of the following is an example of a relative file path?",
+    "options": [
+      "C:/Documents/report.txt",
+      "/home/user/report.txt",
+      "report.txt",
+      "D:/data/report.txt"
+    ],
+    "answer": 2,
+    "explanation": "Relative paths locate files relative to the current working directory."
+  },
+  {
+    "question": "What will be the output?\nimport os\nprint(os.path.isabs('data.txt'))",
+    "options": [
+      "True",
+      "False",
+      "Error",
+      "None"
+    ],
+    "answer": 1,
+    "explanation": "data.txt is a relative path so isabs() returns False."
+  },
+  {
+    "question": "Which file mode allows reading and writing but does not create a new file if it does not exist?",
+    "options": [
+      "w+",
+      "r+",
+      "a+",
+      "wb+"
+    ],
+    "answer": 1,
+    "explanation": "r+ opens a file for reading and writing but raises an error if the file does not exist."
+  },
+  {
+    "question": "What will be the output?\nf=open('sample.txt','w')\nf.write('ABCDEF')\nf.close()\nf=open('sample.txt','r')\nf.seek(2)\nprint(f.read(2))",
+    "options": [
+      "AB",
+      "CD",
+      "EF",
+      "BC"
+    ],
+    "answer": 1,
+    "explanation": "seek(2) moves pointer to third character and read(2) reads 'CD'."
+  },
+  {
+    "question": "Which function returns the current position of the file pointer?",
+    "options": [
+      "seek()",
+      "tell()",
+      "pointer()",
+      "offset()"
+    ],
+    "answer": 1,
+    "explanation": "tell() returns the current file pointer position."
+  },
+  {
+    "question": "Which function is used to write multiple lines to a text file at once?",
+    "options": [
+      "write()",
+      "writelines()",
+      "append()",
+      "writeall()"
+    ],
+    "answer": 1,
+    "explanation": "writelines() writes a list of strings to a file."
+  },
+  {
+    "question": "What will be the output?\nf=open('demo.txt','w')\nf.write('HELLO')\nf.close()\nf=open('demo.txt','r')\nprint(len(f.read()))",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "The string HELLO has 5 characters."
+  },
+  {
+    "question": "Which module is required for working with binary files using object serialization?",
+    "options": [
+      "csv",
+      "pickle",
+      "os",
+      "sys"
+    ],
+    "answer": 1,
+    "explanation": "pickle module is used for serializing and deserializing Python objects."
+  },
+  {
+    "question": "Which pickle method is used to write objects into a binary file?",
+    "options": [
+      "load()",
+      "write()",
+      "dump()",
+      "append()"
+    ],
+    "answer": 2,
+    "explanation": "dump() writes Python objects to a binary file."
+  },
+  {
+    "question": "Which pickle method reads objects from a binary file?",
+    "options": [
+      "load()",
+      "dump()",
+      "read()",
+      "fetch()"
+    ],
+    "answer": 0,
+    "explanation": "load() retrieves objects stored in a binary file."
+  },
+  {
+    "question": "Which mode is used to append data to a binary file?",
+    "options": [
+      "rb",
+      "wb",
+      "ab",
+      "rb+"
+    ],
+    "answer": 2,
+    "explanation": "ab mode opens a binary file for appending."
+  },
+  {
+    "question": "Which function is used to create a CSV writer object?",
+    "options": [
+      "csv.reader()",
+      "csv.writer()",
+      "csv.open()",
+      "csv.create()"
+    ],
+    "answer": 1,
+    "explanation": "csv.writer() creates a writer object for writing CSV data."
+  },
+  {
+    "question": "Which CSV method writes multiple rows into a CSV file?",
+    "options": [
+      "writerow()",
+      "writerows()",
+      "writeall()",
+      "appendrows()"
+    ],
+    "answer": 1,
+    "explanation": "writerows() writes multiple rows to a CSV file."
+  },
+  {
+    "question": "Which function reads data from a CSV file?",
+    "options": [
+      "csv.read()",
+      "csv.reader()",
+      "csv.fetch()",
+      "csv.load()"
+    ],
+    "answer": 1,
+    "explanation": "csv.reader() reads rows from a CSV file."
+  },
+  {
+    "question": "What will be the output?\nf=open('test.txt','w')\nf.write('ABC')\nf.close()\nf=open('test.txt','a')\nf.write('D')\nf.close()\nf=open('test.txt','r')\nprint(f.read())",
+    "options": [
+      "ABC",
+      "ABCD",
+      "DABC",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "Append mode adds new data to the end of the file."
+  },
+  {
+    "question": "State True or False:\nBinary files store data in the form of bytes rather than readable characters.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Binary files store raw byte data instead of human-readable text."
+  },
+  {
+    "question": "Assertion (A): Binary files are generally more efficient for storing structured data.\nReason (R): Binary files store data in machine-readable format rather than plain text.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Binary format allows faster storage and retrieval because it is machine-readable."
+  },
+  {
+    "question": "Assertion: CSV is a file format for data storage that looks like a text file.\nReason: Each record is stored in a line and fields are separated by commas.",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both A and R true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 0,
+    "explanation": "Both statements are correct and the reason explains the assertion."
+  }
+]

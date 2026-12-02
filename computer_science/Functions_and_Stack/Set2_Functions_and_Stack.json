@@ -1,0 +1,222 @@
+[
+  {
+    "question": "State True or False:\nA stack can be implemented using Python lists.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Lists support push and pop operations which simulate stack behavior."
+  },
+  {
+    "question": "State True or False:\nA function in Python can return more than one value.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Python functions can return multiple values as tuples."
+  },
+  {
+    "question": "What will be the output?\ndef add(a,b):\n return a+b\nprint(add(4,6))",
+    "options": [
+      "10",
+      "46",
+      "Error",
+      "None"
+    ],
+    "answer": 0,
+    "explanation": "Function returns the sum of a and b."
+  },
+  {
+    "question": "What will be the output?\ndef show(x=5):\n print(x)\nshow()",
+    "options": [
+      "0",
+      "5",
+      "Error",
+      "None"
+    ],
+    "answer": 1,
+    "explanation": "Default parameter value 5 is used when no argument is passed."
+  },
+  {
+    "question": "What will be the output?\ndef func(a,b=3):\n print(a+b)\nfunc(4)",
+    "options": [
+      "7",
+      "4",
+      "3",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "b takes default value 3, so 4+3=7."
+  },
+  {
+    "question": "What will be the output?\ndef test(x):\n return x*2\nprint(test(5))",
+    "options": [
+      "10",
+      "25",
+      "5",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Function returns x multiplied by 2."
+  },
+  {
+    "question": "What will be the output?\ndef func(a,b):\n return a,b\nprint(func(2,3))",
+    "options": [
+      "(2, 3)",
+      "5",
+      "2 3",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Function returns multiple values as a tuple."
+  },
+  {
+    "question": "What will be the output?\ndef display(x):\n print(x,end='#')\ndisplay(10)\ndisplay(20)",
+    "options": [
+      "10#20#",
+      "10 20",
+      "1020",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Each function call prints value followed by #."
+  },
+  {
+    "question": "What will be the output?\ndef calc(a,b):\n return a*b\na=3\nb=4\nprint(calc(a,b))",
+    "options": [
+      "12",
+      "7",
+      "34",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Function multiplies the two numbers."
+  },
+  {
+    "question": "What will be the output?\ndef fun(x,y=5):\n print(x+y)\nfun(2,3)",
+    "options": [
+      "7",
+      "5",
+      "8",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "Both parameters are provided so x=2 and y=3, result 5."
+  },
+  {
+    "question": "What will be the output?\ndef show():\n return 'Python'\nprint(show())",
+    "options": [
+      "Python",
+      "show",
+      "None",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Function returns the string 'Python'."
+  },
+  {
+    "question": "What will be the output?\ndef add(a,b=2,c=3):\n print(a+b+c)\nadd(5)",
+    "options": [
+      "10",
+      "5",
+      "7",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "b and c take default values so 5+2+3=10."
+  },
+  {
+    "question": "Which data structure follows the Last In First Out principle?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Array",
+      "Dictionary"
+    ],
+    "answer": 1,
+    "explanation": "Stack follows LIFO principle."
+  },
+  {
+    "question": "Which keyword is used to define a user-defined function in Python?",
+    "options": [
+      "function",
+      "define",
+      "def",
+      "func"
+    ],
+    "answer": 2,
+    "explanation": "Functions in Python are defined using def keyword."
+  },
+  {
+    "question": "Which type of parameter receives a value automatically if no argument is provided?",
+    "options": [
+      "Default parameter",
+      "Positional parameter",
+      "Keyword parameter",
+      "Global parameter"
+    ],
+    "answer": 0,
+    "explanation": "Default parameters use predefined values."
+  },
+  {
+    "question": "Which of the following best describes positional parameters?",
+    "options": [
+      "Parameters that must follow order in function definition",
+      "Parameters that must always be global",
+      "Parameters that cannot have default values",
+      "Parameters used only in recursion"
+    ],
+    "answer": 0,
+    "explanation": "Positional parameters depend on the order in which arguments are passed."
+  },
+  {
+    "question": "Which scope refers to variables defined inside a function?",
+    "options": [
+      "Global scope",
+      "Local scope",
+      "Module scope",
+      "Universal scope"
+    ],
+    "answer": 1,
+    "explanation": "Variables defined inside functions have local scope."
+  },
+  {
+    "question": "Which statement is used to return a value from a function?",
+    "options": [
+      "output",
+      "return",
+      "print",
+      "exit"
+    ],
+    "answer": 1,
+    "explanation": "return statement sends result back to caller."
+  },
+   {
+    "question": "Assertion (A): CSV file is a human readable text file where each line has fields separated by commas.\nReason (R): writerow() method is used to write a single row in a CSV file.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are correct but the reason does not explain the assertion."
+  },
+  {
+    "question": "Assertion (A): readlines() reads all lines from a text file and returns them as a list of strings.\nReason (R): readline() can read the entire file without using loops.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 2,
+    "explanation": "readlines() works as described, but readline() reads only one line at a time."
+  }
+]

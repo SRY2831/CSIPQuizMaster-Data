@@ -1,0 +1,189 @@
+[
+  {
+    "question": "State True or False:\nIn a Python program, if a break statement is given in a nested loop, it terminates the execution of all loops in one go.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "break terminates only the loop in which it is written, not all nested loops."
+  },
+  {
+    "question": "In a MySQL table, attribute A is varchar(20) with value 'Keshav' and attribute B is char(20) with value 'Meenakshi'. How many characters are occupied by A and B?",
+    "options": [
+      "20,6",
+      "6,20",
+      "9,6",
+      "6,9"
+    ],
+    "answer": 1,
+    "explanation": "VARCHAR stores only actual characters (6), while CHAR stores fixed length (20)."
+  },
+  {
+    "question": "What will be the output?\nprint(3-2**2**3+99/11)",
+    "options": [
+      "244",
+      "244.0",
+      "-244.0",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "2**2**3 = 2**8 = 256 \u2192 3-256+9 = -244.0."
+  },
+  {
+    "question": "If table Alpha has degree 5 and cardinality 3, and table Beta has degree 3 and cardinality 5, what will be the degree and cardinality of their Cartesian product?",
+    "options": [
+      "5,3",
+      "8,15",
+      "3,5",
+      "15,8"
+    ],
+    "answer": 1,
+    "explanation": "Degree = 5+3 = 8, Cardinality = 3\u00d75 = 15."
+  },
+  {
+    "question": "If pictures are transferred between a phone and laptop using Bluetooth, what type of network is formed?",
+    "options": [
+      "PAN",
+      "LAN",
+      "MAN",
+      "WAN"
+    ],
+    "answer": 0,
+    "explanation": "Bluetooth communication forms a Personal Area Network."
+  },
+  {
+    "question": "Which statement deletes key 'Red' from dictionary D1?",
+    "options": [
+      "delete D1('Red')",
+      "del D1['Red']",
+      "del.D1['Red']",
+      "D1.del['Red']"
+    ],
+    "answer": 1,
+    "explanation": "The del keyword removes a key-value pair from a dictionary."
+  },
+  {
+    "question": "What will be the output?\npride=\"#G20 Presidency\"\nprint(pride[-2:2:-2])",
+    "options": [
+      "ndsr",
+      "ceieP0",
+      "ceieP",
+      "yndsr"
+    ],
+    "answer": 1,
+    "explanation": "The slice moves backward with step -2 producing-  'ceieP0'."
+  },
+  {
+    "question": "Which statement will cause an error?\ntup=(20,30,40,50,80,79)\nprint(tup)          #Statement 1\nprint(tup[3]+50)    #Statement 2\nprint(max(tup))     #Statement 3\ntup[4]=80           #Statement 4",
+    "options": [
+      "Statement 1",
+      "Statement 2",
+      "Statement 3",
+      "Statement 4"
+    ],
+    "answer": 3,
+    "explanation": "Tuples are immutable; assigning tup[4]=80 causes an error."
+  },
+  {
+    "question": "Possible outputs of the code using \nimport random\nmyNumber = random.randint(0, 3)\nCOLOR = [\"YELLOW\", \"WHITE\", \"BLACK\", \"RED\"]\n\nfor I in range(1, myNumber):\n    print(COLOR[I], end=\"*\")\n    print()",
+    "options": [
+      "WHITE*\nBLACK*",
+      "RED*\nWHITE*\nBLACK*",
+      "WHITE* WHITE*\nBLACK* BLACK*",
+      "YELLOW*\nWHITE*\nBLACK*"
+    ],
+    "answer": 0,
+    "explanation": "Loop runs from index 1 to myNumber-1; possible outputs start from WHITE."
+  },
+  {
+    "question": "Fill in the blank:\nThe modem at the sender\u2019s computer end acts as a ______.",
+    "options": [
+      "Model",
+      "Modulator",
+      "Demodulator",
+      "Converter"
+    ],
+    "answer": 1,
+    "explanation": "Sender side converts digital signals to analog signals (modulation)."
+  },
+  {
+    "question": "Which statement should be written in the blank to produce output 110?\nb=100\ndef test(a):\n ______\n b=b+a\n print(a,b)\ntest(10)\nprint(a)",
+    "options": [
+      "global a",
+      "global b=100",
+      "global b",
+      "global a=100"
+    ],
+    "answer": 2,
+    "explanation": "global b allows modification of global variable b inside the function. If not used then b = b+a will give error"
+  },
+  {
+    "question": "State True or False:\nAn exception may occur even if the program is syntactically correct.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Runtime errors may occur even if syntax is correct."
+  },
+  {
+    "question": "Which statement is FALSE about keys in a relational database?",
+    "options": [
+      "Any candidate key can become a primary key",
+      "Primary key uniquely identifies tuples",
+      "Candidate key not chosen as primary key becomes foreign key",
+      "Foreign key references primary key of another table"
+    ],
+    "answer": 2,
+    "explanation": "Candidate keys not chosen as primary keys are called alternate keys, not foreign keys."
+  },
+  {
+    "question": "Fill in the blank:\nIn ______ switching, a dedicated path is established before communication begins.",
+    "options": [
+      "Packet Switching",
+      "Circuit Switching",
+      "Message Switching",
+      "Frame Switching"
+    ],
+    "answer": 1,
+    "explanation": "Circuit switching establishes a dedicated communication path."
+  },
+  {
+    "question": "Which function moves the file pointer and returns its new position?",
+    "options": [
+      "flush()",
+      "tell()",
+      "seek()",
+      "offset()"
+    ],
+    "answer": 2,
+    "explanation": "seek() changes pointer position in a file."
+  },
+  {
+    "question": "Assertion: List is an immutable data type.\nReason: When immutable variables are updated, a new object is created.",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both A and R true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 3,
+    "explanation": "Lists are mutable, but the statement about immutable variables is true."
+  },
+  {
+    "question": "Assertion: Python Standard Library consists of various modules.\nReason: Functions in modules simplify code and avoid repetition.",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both A and R true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are correct but the reason does not directly explain the assertion."
+  }
+]

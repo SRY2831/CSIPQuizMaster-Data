@@ -1,0 +1,222 @@
+[
+  {
+    "question": "State True or False:\nThe values in a dictionary can be duplicated.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Values may repeat but keys must be unique."
+  },
+  {
+    "question": "State True or False:\nA dictionary can store elements of different data types.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Dictionary values can store different data types such as integers, strings, lists etc."
+  },
+  {
+    "question": "What will be the output?\nD={'A':1,'B':2}\nD['C']=3\nprint(D)",
+    "options": [
+      "{'A':1,'B':2}",
+      "{'A':1,'B':2,'C':3}",
+      "Error",
+      "{'C':3}"
+    ],
+    "answer": 1,
+    "explanation": "Assigning D['C']=3 adds a new key-value pair to the dictionary."
+  },
+  {
+    "question": "What will be the output?\nD={'x':10,'y':20}\nD['x']=50\nprint(D['x'])",
+    "options": [
+      "10",
+      "20",
+      "50",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "Dictionaries are mutable so the value of key 'x' can be modified."
+  },
+  {
+    "question": "What will be the output?\nD={'p':5,'q':10}\nprint(list(D.keys()))",
+    "options": [
+      "['p','q']",
+      "[5,10]",
+      "('p','q')",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "keys() returns dictionary keys which can be converted to a list."
+  },
+  {
+    "question": "What will be the output?\nD={'a':3,'b':6}\nprint(sum(D.values()))",
+    "options": [
+      "9",
+      "3",
+      "6",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "values() returns all dictionary values and sum() adds them."
+  },
+  {
+    "question": "Which method creates a shallow copy of a dictionary?",
+    "options": [
+      "copy()",
+      "update()",
+      "clear()",
+      "fromkeys()"
+    ],
+    "answer": 0,
+    "explanation": "copy() creates a shallow copy of the dictionary."
+  },
+  {
+    "question": "What will be the output?\nD={'A':5,'B':8}\nprint(min(D))",
+    "options": [
+      "5",
+      "8",
+      "A",
+      "B"
+    ],
+    "answer": 2,
+    "explanation": "min() applied to dictionary returns the smallest key."
+  },
+  {
+    "question": "What will be the output?\nD={'a':1,'b':2,'c':3}\nD.pop('b')\nprint(D)",
+    "options": [
+      "{'a':1,'c':3}",
+      "{'a':1,'b':2,'c':3}",
+      "{'b':2}",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "pop('b') removes key 'b' and its value."
+  },
+  {
+    "question": "What will be the output?\nD={'x':4,'y':7}\nD.clear()\nprint(len(D))",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "clear() removes all items, leaving dictionary empty."
+  },
+  {
+    "question": "What will be the output?\nD={'a':1,'b':2}\nD.update({'c':3})\nprint(D)",
+    "options": [
+      "{'a':1,'b':2}",
+      "{'a':1,'b':2,'c':3}",
+      "{'c':3}",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "update() adds key-value pairs from another dictionary."
+  },
+  {
+    "question": "What will be the output?\nD={'x':2,'y':3}\nfor k,v in D.items():\n print(v,end=' ')",
+    "options": [
+      "x y",
+      "2 3",
+      "x 2 y 3",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "items() returns (key,value) pairs and v prints the values."
+  },
+  {
+    "question": "Which method removes a specific key and returns its value?",
+    "options": [
+      "pop()",
+      "remove()",
+      "delete()",
+      "clear()"
+    ],
+    "answer": 0,
+    "explanation": "pop(key) removes the key and returns its value."
+  },
+  {
+    "question": "What will be the output?\nD={'a':1,'b':2}\nprint(sorted(D))",
+    "options": [
+      "['a','b']",
+      "[1,2]",
+      "{'a','b'}",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "sorted() returns sorted list of dictionary keys."
+  },
+  {
+    "question": "Which dictionary method returns the value for a given key without raising an error if the key is missing?",
+    "options": [
+      "get()",
+      "keys()",
+      "values()",
+      "items()"
+    ],
+    "answer": 0,
+    "explanation": "get() returns None or default value if key does not exist."
+  },
+  {
+    "question": "What will be the output?\nD={'A':10,'B':20}\nprint(max(D.values()))",
+    "options": [
+      "10",
+      "20",
+      "A",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "max(D.values()) returns maximum value among dictionary values."
+  },
+  {
+    "question": "Which method returns a dictionary view containing key-value pairs?",
+    "options": [
+      "items()",
+      "values()",
+      "keys()",
+      "get()"
+    ],
+    "answer": 0,
+    "explanation": "items() returns dictionary view containing tuples of key-value pairs."
+  },
+  {
+    "question": "What will be the output?\nD=dict.fromkeys(['a','b','c'],5)\nprint(D)",
+    "options": [
+      "{'a':5,'b':5,'c':5}",
+      "{'a':0,'b':0,'c':0}",
+      "{'a','b','c'}",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "fromkeys() creates dictionary with specified keys and same value."
+  },
+  {
+    "question": "Assertion (A): Dictionary keys must be unique.\nReason (R): If duplicate keys are used, the last value assigned to the key overwrites the previous one.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Duplicate keys are not allowed; latest assignment overwrites previous value."
+  },
+  {
+    "question": "Assertion (A): Dictionary keys must be immutable data types.\nReason (R): Mutable objects like lists cannot be used as dictionary keys.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Dictionary keys must be immutable such as strings, numbers or tuples."
+  }
+]

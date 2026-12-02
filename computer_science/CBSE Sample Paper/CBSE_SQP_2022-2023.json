@@ -1,0 +1,200 @@
+[
+  {
+    "question": "State True or False:\nVariable declaration is implicit in Python.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Python automatically creates variables when values are assigned; explicit declaration is not required."
+  },
+  {
+    "question": "Which of the following is an invalid datatype in Python?",
+    "options": [
+      "Set",
+      "None",
+      "Integer",
+      "Real"
+    ],
+    "answer": 3,
+    "explanation": "Python does not have a datatype called Real; floating point numbers use the float datatype."
+  },
+  {
+    "question": "Which statement merges the contents of two dictionaries dict_exam and dict_result?",
+    "options": [
+      "dict_exam.update(dict_result)",
+      "dict_exam + dict_result",
+      "dict_exam.add(dict_result)",
+      "dict_exam.merge(dict_result)"
+    ],
+    "answer": 0,
+    "explanation": "update() merges the key-value pairs of another dictionary into the current dictionary."
+  },
+  {
+    "question": "Evaluate the expression:\nnot True and False or True",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "not True \u2192 False; False and False \u2192 False; False or True \u2192 True."
+  },
+  {
+    "question": "What will be the output of the code?\na=\"Year 2022 at All the best\"\na=a.split('2')\nb=a[0]+\". \"+a[1]+\". \"+a[3]\nprint(b)",
+    "options": [
+      "Year . 0. at All the best",
+      "Year 0. at All the best",
+      "Year . 022. at All the best",
+      "Year . 0. at all the best"
+    ],
+    "answer": 0,
+    "explanation": "split('2') divides the string at '2' characters and selected parts are concatenated."
+  },
+  {
+    "question": "Which file opening mode generates an error if the file does not exist?",
+    "options": [
+      "a+",
+      "r+",
+      "w+",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "r+ opens a file for reading and writing but raises an error if the file does not exist."
+  },
+  {
+    "question": "Which command removes the primary key from a table in SQL?",
+    "options": [
+      "UPDATE",
+      "REMOVE",
+      "ALTER",
+      "DROP"
+    ],
+    "answer": 2,
+    "explanation": "ALTER TABLE is used to modify table structure, including dropping primary keys."
+  },
+  {
+    "question": "Which command deletes a table from MySQL database?",
+    "options": [
+      "DELETE TABLE",
+      "DROP TABLE",
+      "REMOVE TABLE",
+      "ALTER TABLE"
+    ],
+    "answer": 1,
+    "explanation": "DROP TABLE permanently removes the table from the database."
+  },
+  {
+    "question": "Which statement will cause an error?\nS=\"Welcome to class XII\"\nprint(S)\nS=\"Thank you\"\nS[0]='@'\nS=S+\"Thank you\"",
+    "options": [
+      "Statement 3",
+      "Statement 4",
+      "Statement 5",
+      "Statement 4 and 5"
+    ],
+    "answer": 1,
+    "explanation": "Strings are immutable; modifying S[0] causes an error."
+  },
+  {
+    "question": "________ is a non-key attribute whose values are derived from the primary key of another table.",
+    "options": [
+      "Primary Key",
+      "Foreign Key",
+      "Candidate Key",
+      "Alternate Key"
+    ],
+    "answer": 1,
+    "explanation": "Foreign key references the primary key of another table."
+  },
+  {
+    "question": "What is the correct syntax of seek()?",
+    "options": [
+      "file_object.seek(offset [, reference_point])",
+      "seek(offset [, reference_point])",
+      "seek(offset, file_object)",
+      "seek.file_object(offset)"
+    ],
+    "answer": 0,
+    "explanation": "seek() moves the file pointer to a specified position."
+  },
+  {
+    "question": "SELECT statement combined with which clause returns records without repetition?",
+    "options": [
+      "DESCRIBE",
+      "UNIQUE",
+      "DISTINCT",
+      "NULL"
+    ],
+    "answer": 2,
+    "explanation": "DISTINCT eliminates duplicate records."
+  },
+  {
+    "question": "________ is a communication methodology designed to deliver voice and multimedia over Internet protocol.",
+    "options": [
+      "VoIP",
+      "SMTP",
+      "PPP",
+      "HTTP"
+    ],
+    "answer": 0,
+    "explanation": "VoIP (Voice over Internet Protocol) enables voice communication over IP networks."
+  },
+  {
+    "question": "What is the output?\nprint(15.0/4 + (8 + 3.0))",
+    "options": [
+      "14.75",
+      "14.0",
+      "15",
+      "15.5"
+    ],
+    "answer": 0,
+    "explanation": "15.0/4 = 3.75 and (8+3.0)=11 \u2192 total = 14.75."
+  },
+  {
+    "question": "Which function displays the total number of records in a table?",
+    "options": [
+      "sum(*)",
+      "total(*)",
+      "count(*)",
+      "return(*)"
+    ],
+    "answer": 2,
+    "explanation": "count(*) returns the number of rows in a table."
+  },
+  {
+    "question": "Which argument may not necessarily be given in mysql.connect()?",
+    "options": [
+      "host",
+      "database",
+      "user",
+      "password"
+    ],
+    "answer": 1,
+    "explanation": "Connection can be established without specifying database initially."
+  },
+  {
+    "question": "Assertion: If arguments match number and order in function definition they are positional arguments.\nReason: Default arguments appear before positional arguments in a function call.",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both A and R true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 2,
+    "explanation": "Assertion is correct but the reasoning is incorrect."
+  },
+  {
+    "question": "Assertion: CSV is a file format for data storage that looks like a text file.\nReason: Each record is stored in a line and fields are separated by commas.",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both A and R true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 0,
+    "explanation": "Both statements are correct and the reason explains the assertion."
+  }
+]

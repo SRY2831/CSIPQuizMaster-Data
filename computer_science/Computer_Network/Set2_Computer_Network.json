@@ -1,0 +1,154 @@
+[
+  {
+    "question": "Fill in the blank: The full form of WWW is __________.",
+    "options": [
+      "World Wide Web",
+      "World Web Wide",
+      "Web World Wide",
+      "Wide World Web"
+    ],
+    "answer": 0,
+    "explanation": "WWW stands for World Wide Web."
+  },
+  {
+    "question": "Which networking device regenerates and retransmits weakened signals?",
+    "options": [
+      "Hub",
+      "Ethernet Card",
+      "Repeater",
+      "Modem"
+    ],
+    "answer": 2,
+    "explanation": "A repeater strengthens and retransmits signals in a network."
+  },
+  {
+    "question": "Which protocol is used for phone calls over the Internet?",
+    "options": [
+      "PPP",
+      "FTP",
+      "HTTP",
+      "VoIP"
+    ],
+    "answer": 3,
+    "explanation": "VoIP (Voice over Internet Protocol) enables voice communication over the internet."
+  },
+  {
+    "question": "Expand ARPANET.",
+    "options": [
+      "Advanced Research Projects Agency Network",
+      "Automatic Research Protocol Access Network",
+      "Advanced Routing Protocol Access Network",
+      "Applied Research Packet Access Network"
+    ],
+    "answer": 0,
+    "explanation": "ARPANET stands for Advanced Research Projects Agency Network."
+  },
+  {
+    "question": "Which topology uses a central device to connect all computers in a network?",
+    "options": ["Bus", "Star", "Ring", "Mesh"],
+    "answer": 1,
+    "explanation": "In a star topology, all devices are connected to a central hub or switch."
+  },
+  {
+    "question": "Which of the following is an example of a Wide Area Network (WAN)?",
+    "options": ["School network", "Internet", "Bluetooth connection", "Home WiFi"],
+    "answer": 1,
+    "explanation": "The Internet is the largest example of a WAN connecting networks worldwide."
+  },
+  {
+    "question": "Which protocol is used to transfer web pages securely over the Internet?",
+    "options": ["HTTP", "HTTPS", "FTP", "SMTP"],
+    "answer": 1,
+    "explanation": "HTTPS (HyperText Transfer Protocol Secure) encrypts communication between browser and server."
+  },
+  {
+    "question": "Which network device filters traffic based on security rules?",
+    "options": ["Hub", "Firewall", "Repeater", "Bridge"],
+    "answer": 1,
+    "explanation": "A firewall monitors and filters incoming and outgoing network traffic."
+  },
+  {
+    "question": "Which addressing scheme uniquely identifies a device on the Internet?",
+    "options": ["MAC Address", "IP Address", "Port Address", "Email Address"],
+    "answer": 1,
+    "explanation": "An IP address uniquely identifies a device connected to the Internet."
+  },
+  {
+    "question": "Which transmission medium uses light signals to transfer data?",
+    "options": ["Twisted Pair Cable", "Coaxial Cable", "Optical Fiber", "Ethernet Cable"],
+    "answer": 2,
+    "explanation": "Optical fiber uses light pulses for high-speed data transmission."
+  },
+  {
+    "question": "Which topology connects each device directly to every other device?",
+    "options": ["Star", "Ring", "Mesh", "Bus"],
+    "answer": 2,
+    "explanation": "Mesh topology provides direct connections between every pair of devices."
+  },
+  {
+    "question": "Which protocol is used to automatically assign IP addresses to devices in a network?",
+    "options": ["FTP", "DHCP", "SMTP", "HTTP"],
+    "answer": 1,
+    "explanation": "DHCP (Dynamic Host Configuration Protocol) automatically assigns IP addresses."
+  },
+  {
+    "question": "Which device operates at the network layer and directs data packets between networks?",
+    "options": ["Switch", "Router", "Hub", "Repeater"],
+    "answer": 1,
+    "explanation": "A router forwards packets between different networks."
+  },
+  {
+    "question": "Which network type typically covers a small geographic area like a school or office?",
+    "options": ["WAN", "LAN", "MAN", "PAN"],
+    "answer": 1,
+    "explanation": "LAN (Local Area Network) covers a limited geographic area."
+  },
+
+  {
+    "question": "Assertion (A): A switch is more efficient than a hub in handling network traffic.\nReason (R): A switch sends data only to the intended device while a hub broadcasts to all devices.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Switches send frames only to the target device, reducing network congestion compared to hubs."
+  },
+  {
+    "question": "Assertion (A): Packet switching is widely used in modern computer networks.\nReason (R): Packet switching allows efficient use of network resources by sending data in small packets.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Packet switching divides data into packets which travel independently, making efficient use of network bandwidth."
+  },
+
+  {
+    "question": "True or False:\nA router is used to connect multiple networks together.",
+    "options": ["True", "False", "",""],
+    "answer": 0,
+    "explanation": "Routers connect different networks and direct packets between them."
+  },
+  {
+    "question": "True or False:\nHTTP protocol is mainly used for sending emails over the Internet.",
+    "options": ["True", "False","",""],
+    "answer": 1,
+    "explanation": "SMTP is used for sending emails, not HTTP."
+  },
+  {
+    "question": "Which device divides a network into segments to reduce traffic?",
+    "options": ["Bridge", "Hub", "Modem", "Repeater"],
+    "answer": 0,
+    "explanation": "A bridge connects and segments network sections to reduce traffic."
+  },
+  {
+    "question": "Which network topology connects computers in a circular manner where data travels in one direction?",
+    "options": ["Star", "Ring", "Mesh", "Bus"],
+    "answer": 1,
+    "explanation": "In ring topology, each device connects to two others forming a circular data path."
+  }
+]

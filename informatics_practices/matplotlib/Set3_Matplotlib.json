@@ -1,0 +1,226 @@
+[
+{
+"question": "Which function in matplotlib is used to create a line graph?",
+"options": [
+"plt.draw()",
+"plt.line()",
+"plt.plot()",
+"plt.graph()"
+],
+"answer": 2,
+"explanation": "plt.plot() is used to create line graphs in matplotlib."
+},
+{
+"question": "Which type of graph is suitable to compare quantities of different categories?",
+"options": [
+"Line graph",
+"Bar graph",
+"Histogram",
+"Scatter plot"
+],
+"answer": 1,
+"explanation": "Bar graphs are useful for comparing values across categories."
+},
+{
+"question": "Which type of plot is mainly used to show the distribution of numerical data?",
+"options": [
+"Histogram",
+"Line graph",
+"Bar graph",
+"Pie chart"
+],
+"answer": 0,
+"explanation": "Histograms display the frequency distribution of data."
+},
+{
+"question": "Which parameter of plt.bar() represents the height of bars?",
+"options": [
+"x values",
+"y values",
+"width",
+"color"
+],
+"answer": 1,
+"explanation": "The y-values represent the heights of bars in a bar chart."
+},
+{
+"question": "Which command is used to display the graph after plotting?",
+"options": [
+"plt.draw()",
+"plt.show()",
+"plt.display()",
+"plt.render()"
+],
+"answer": 1,
+"explanation": "plt.show() displays the plotted graph window."
+},
+{
+"question": "Which matplotlib function is used to label the vertical axis of a graph?",
+"options": [
+"plt.ylabel()",
+"plt.yaxis()",
+"plt.ytitle()",
+"plt.labely()"
+],
+"answer": 0,
+"explanation": "plt.ylabel() sets the label for the y-axis."
+},
+{
+"question": "Which feature helps distinguish multiple datasets in the same plot?",
+"options": [
+"title()",
+"legend()",
+"xlabel()",
+"ylabel()"
+],
+"answer": 1,
+"explanation": "legend() helps identify different plotted data."
+},
+{
+"question": "Which plot type is best suited to show changes in temperature over several days?",
+"options": [
+"Histogram",
+"Bar graph",
+"Line graph",
+"Pie chart"
+],
+"answer": 2,
+"explanation": "Line graphs are ideal for showing trends over time."
+},
+
+{
+"question": "Fill in the blank: The ______ function is used to draw a histogram in matplotlib.",
+"options": [
+"bar()",
+"hist()",
+"plot()",
+"line()"
+],
+"answer": 1,
+"explanation": "hist() draws histograms."
+},
+{
+"question": "Fill in the blank: The ______ function is used to add a title to a plot.",
+"options": [
+"heading()",
+"title()",
+"caption()",
+"header()"
+],
+"answer": 1,
+"explanation": "title() sets the title of a graph."
+},
+{
+"question": "Fill in the blank: The ______ function is used to add a label to the horizontal axis.",
+"options": [
+"xlabel()",
+"xaxis()",
+"xname()",
+"xplot()"
+],
+"answer": 0,
+"explanation": "xlabel() labels the x-axis."
+},
+
+{
+"question": "A histogram groups numerical data into intervals.",
+"options": [
+"True",
+"False",
+"Depends on data",
+"None of these"
+],
+"answer": 0,
+"explanation": "Histograms represent data frequency in intervals."
+},
+{
+"question": "A bar graph represents data using rectangular bars.",
+"options": [
+"True",
+"False",
+"Depends on values",
+"None of these"
+],
+"answer": 0,
+"explanation": "Bar charts display categorical data using bars."
+},
+{
+"question": "Matplotlib can be used for creating visual representations of data.",
+"options": [
+"True",
+"False",
+"Depends on system",
+"None of these"
+],
+"answer": 0,
+"explanation": "Matplotlib is a data visualization library."
+},
+
+{
+"question": "Assertion: Data visualization helps in understanding patterns in data.\nReason: Graphical representation makes complex data easier to interpret.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "Visualization simplifies understanding of data patterns."
+},
+{
+"question": "Assertion: A histogram is useful for showing frequency distribution.\nReason: A histogram uses bars to represent data ranges.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "Histograms represent frequency distribution using bars."
+},
+{
+"question": "Assertion: A line plot connects data points using straight lines.\nReason: Line plots are useful for displaying trends in data.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 1,
+"explanation": "Both statements are true but the reason does not directly explain the assertion."
+},
+
+{
+"question": "A teacher plots marks of students using plt.bar() where each bar represents a subject.\nWhich type of chart is created?",
+"options": [
+"Line plot",
+"Bar chart",
+"Histogram",
+"Scatter plot"
+],
+"answer": 1,
+"explanation": "plt.bar() creates bar charts."
+},
+{
+"question": "A researcher records daily rainfall amounts and plots them using plt.plot().\nWhich type of graph will be displayed?",
+"options": [
+"Line graph",
+"Histogram",
+"Bar graph",
+"Pie chart"
+],
+"answer": 0,
+"explanation": "plot() produces a line graph."
+},
+{
+"question": "A data analyst groups exam scores into intervals and plots the frequency using matplotlib.\nWhich type of plot should be used?",
+"options": [
+"Bar graph",
+"Line graph",
+"Histogram",
+"Pie chart"
+],
+"answer": 2,
+"explanation": "Histograms show frequency distribution of grouped data."
+}
+]

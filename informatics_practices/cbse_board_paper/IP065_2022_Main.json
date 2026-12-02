@@ -1,0 +1,167 @@
+[
+    {
+        "question": "Rushil thought WWW and Internet are the same. Which statement correctly differentiates them?",
+        "options": [
+            "Internet is a network of networks; WWW is a collection of web pages on the Internet.",
+            "WWW is a network of cables; Internet is a browser.",
+            "Internet and WWW are exactly the same.",
+            "WWW connects hardware devices only."
+        ],
+        "answer": 0,
+        "explanation": "Internet is a global network infrastructure, while WWW is a hypertext information system running on it."
+    },
+    {
+        "question": "Cookies are:",
+        "options": [
+            "Hardware storage devices",
+            "Small text files stored by a web server on user's computer",
+            "Network cables",
+            "Search engines"
+        ],
+        "answer": 1,
+        "explanation": "Cookies are small text files created by web servers and stored on the user's computer."
+    },
+    {
+        "question": "What is the function of a Gateway?",
+        "options": [
+            "Connects two dissimilar networks",
+            "Stores data permanently",
+            "Creates web pages",
+            "Increases monitor resolution"
+        ],
+        "answer": 0,
+        "explanation": "Gateway connects networks having different architectures."
+    },
+    {
+        "question": "Which of the following is a plug-in?",
+        "options": [
+            "Java",
+            "Keyboard",
+            "CPU",
+            "Router"
+        ],
+        "answer": 0,
+        "explanation": "Java (as browser plug-in), Flash, Adobe Acrobat etc. are plug-ins."
+    },
+    {
+        "question": "What is the output of \nSELECT ROUND(7658.345,2);",
+        "options": [
+            "7658.34",
+            "7658.35",
+            "7658.345",
+            "7658.30"
+        ],
+        "answer": 1,
+        "explanation": "ROUND rounds to 2 decimal places \u2192 7658.35."
+    },
+    {
+        "question": "What is the output of \nSELECT MOD(ROUND(13.9,0),3);",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "0"
+        ],
+        "answer": 1,
+        "explanation": "ROUND(13.9,0)=14 \u2192 MOD(14,3)=2."
+    },
+    {
+        "question": "POWER() and SUM() differ because:",
+        "options": [
+            "POWER is aggregate, SUM is single row",
+            "POWER is single row, SUM is aggregate",
+            "Both are aggregate",
+            "Both are string functions"
+        ],
+        "answer": 1,
+        "explanation": "POWER() is a single row function; SUM() is an aggregate function."
+    },
+    {
+        "question": "One disadvantage of Bus topology is:",
+        "options": [
+            "More cable required",
+            "Entire network fails if main cable fails",
+            "Expensive installation",
+            "Slow internet"
+        ],
+        "answer": 1,
+        "explanation": "Failure in main cable causes complete network failure."
+    },
+    {
+        "question": "One advantage of Star topology is:",
+        "options": [
+            "Minimum cable required",
+            "No central device needed",
+            "Faster as devices connect directly to hub",
+            "Cheap to install"
+        ],
+        "answer": 2,
+        "explanation": "Star topology is faster due to direct connection with hub."
+    },
+    {
+        "question": "What is the output of SELECT SUBSTR('FIT INDIA MOVEMENT',5);",
+        "options": [
+            "FIT",
+            "INDIA MOVEMENT",
+            "MOVEMENT",
+            "T INDIA MOVEMENT"
+        ],
+        "answer": 1,
+        "explanation": "SUBSTR starting from position 5 \u2192 INDIA MOVEMENT."
+    },
+    {
+        "question": "What is the output of SELECT INSTR('ARTIFICIAL INTELLIGENCE','IA');",
+        "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "answer": 1,
+        "explanation": "Substring 'IA' starts at position 8."
+    },
+    {
+        "question": "Correct query to count students in each class where count > 3 is:",
+        "options": [
+            "SELECT MAX(Marks) FROM STUDENT WHERE COUNT(*)>3 GROUP BY Class;",
+            "SELECT Class, COUNT(*) FROM STUDENT GROUP BY Class HAVING COUNT(*)>3;",
+            "SELECT COUNT(*) FROM STUDENT;",
+            "SELECT Class FROM STUDENT;"
+        ],
+        "answer": 1,
+        "explanation": "HAVING is used with GROUP BY to filter grouped results."
+    },
+    {
+        "question": "Which SQL function removes leading spaces?",
+        "options": [
+            "RTRIM()",
+            "LTRIM()",
+            "TRIM()",
+            "SPACE()"
+        ],
+        "answer": 1,
+        "explanation": "LTRIM() removes leading spaces."
+    },
+    {
+        "question": "Which SQL function helps find students born on Sunday?",
+        "options": [
+            "DAYNAME()",
+            "MONTH()",
+            "YEAR()",
+            "DATE()"
+        ],
+        "answer": 0,
+        "explanation": "DAYNAME() returns the weekday name."
+    },
+    {
+        "question": "What is the output of SELECT MAX(Percent) FROM SCHOOLDATA;",
+        "options": [
+            "90",
+            "86",
+            "91",
+            "75"
+        ],
+        "answer": 2,
+        "explanation": "Highest percentage is 91."
+    }
+]

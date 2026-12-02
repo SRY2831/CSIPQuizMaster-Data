@@ -1,0 +1,222 @@
+[
+{
+"question": "What will be the output?\ns=\"COMPUTER\"\nprint(s[::2])",
+"options": [
+"CMUE",
+"CMTR",
+"CPUER",
+"COPTR"
+],
+"answer": 0,
+"explanation": "Step of 2 selects indices 0,2,4,6 → C,M,U,E."
+},
+{
+"question": "Select the correct output of the code:\nS=\"Artificial Intelligence System\"\nA=S.split(\" \",2)\nprint(A)",
+"options": [
+"['Artificial','Intelligence','System']",
+"['Artificial','Intelligence System']",
+"('Artificial','Intelligence','System')",
+"['Artificial Intelligence','System']"
+],
+"answer": 0,
+"explanation": "split with limit 2 splits into three parts: Artificial, Intelligence, System."
+},
+{
+"question": "What will be the output?\ns=\"PYTHON\"\nprint(s[::-1])",
+"options": [
+"NOHTYP",
+"PYTHON",
+"PHTYON",
+"Error"
+],
+"answer": 0,
+"explanation": "Step -1 reverses the string."
+},
+{
+"question": "What will be the output of the code?\na=\"India 2023 is great\"\na=a.split('2')\nb=a[0]+\"*\"+a[1]+\"*\"+a[2]\nprint(b)",
+"options": [
+"India *0*3 is great",
+"India *023* is great",
+"India *0*3* is great",
+"India *23* is great"
+],
+"answer": 0,
+"explanation": "split('2') divides the string at '2'. Parts are concatenated using '*'."
+},
+{
+"question": "Which statement will cause an error?\nS=\"Freedom\"\nprint(S)\nS=\"Day\"\nS[2]='X'\nS=S+\"2023\"",
+"options": [
+"Statement 2",
+"Statement 3",
+"Statement 4",
+"Statement 5"
+],
+"answer": 2,
+"explanation": "Strings are immutable; modifying S[2] causes an error."
+},
+{
+"question": "Select the correct output of the code:\nS=\"Data Science 2024\"\nA=S.partition(\" \")\nprint(A)",
+"options": [
+"('Data Science','2024')",
+"('Data',' ','Science 2024')",
+"['Data','Science','2024']",
+"('Data','Science','2024')"
+],
+"answer": 1,
+"explanation": "partition(' ') splits at the first space and returns ('Data',' ','Science 2024')."
+},
+{
+"question": "Select the correct output of the code:\nS=\"Learn Python Programming\"\nA=S.split(\" \",1)\nprint(A)",
+"options": [
+"['Learn','Python','Programming']",
+"['Learn','Python Programming']",
+"('Learn','Python Programming')",
+"['Learn Python','Programming']"
+],
+"answer": 1,
+"explanation": "split with limit 1 splits only once, producing two parts."
+},
+{
+"question": "What will be the output?\ns=\"Programming\"\nprint(\"gram\" in s)",
+"options": [
+"True",
+"False",
+"Error",
+"None"
+],
+"answer": 0,
+"explanation": "The substring 'gram' exists in the string."
+},
+{
+"question": "What will be the output?\ns=\"PROGRAM\"\nprint(s[-4:-1])",
+"options": [
+"GRA",
+"GRA M",
+"RAM",
+"GRA"
+],
+"answer": 2,
+"explanation": "Indices -4 to -2 → RAM."
+},
+{
+"question": "What will be the output?\ns=\"SCIENCE\"\nprint(s[:4])",
+"options": [
+"SCIE",
+"SCI",
+"SCIEN",
+"CIEN"
+],
+"answer": 0,
+"explanation": "First 4 characters → SCIE."
+},
+{
+"question": "What will be the output?\ns=\"PYTHON\"\nprint(s[::3])",
+"options": [
+"PHN",
+"PTO",
+"PYN",
+"PTH"
+],
+"answer": 0,
+"explanation": "Indices 0,3 → P,H then 6 doesn't exist."
+},
+{
+"question": "What will be the output?\ns=\"HELLO\"\nprint(s[-1:-6:-1])",
+"options": [
+"OLLEH",
+"HELLO",
+"OLLE",
+"OLLEH"
+],
+"answer": 0,
+"explanation": "Reverse slicing produces OLLEH."
+},
+{
+"question": "What will be the output?\ns=\"INFORMATION\"\nprint(s[2:8:2])",
+"options": [
+"FRA",
+"FOM",
+"FRT",
+"FRTN"
+],
+"answer": 2,
+"explanation": "Indices 2,4,6 → F,R,T."
+},
+{
+"question": "What will be the output?\ns=\"ALGORITHM\"\nprint(s[1:-1])",
+"options": [
+"LGORITHM",
+"LGORITH",
+"LGORITHM",
+"LGORIT"
+],
+"answer": 1,
+"explanation": "From index 1 to second last."
+},
+{
+"question": "What will be the output?\ns=\"PYTHON\"\nprint(s[2::-1])",
+"options": [
+"TYP",
+"YTP",
+"YP",
+"PTH"
+],
+"answer": 1,
+"explanation": "Reverse from index 2 → YTP."
+},
+{
+"question": "Which statement will cause an error?\nS=\"Victory\"\nprint(S)\nS=\"Win\"\nS[1]='@'\nS=S+\"2024\"",
+"options": [
+"Statement 2",
+"Statement 3",
+"Statement 4",
+"Statement 5"
+],
+"answer": 2,
+"explanation": "Strings are immutable; modifying S[1] will cause an error."
+},
+{
+"question": "Select the correct output of the code:\nS=\"Digital India Mission\"\nA=S.partition(\" \")\nprint(A)",
+"options": [
+"('Digital',' ','India Mission')",
+"('Digital India','Mission')",
+"['Digital','India','Mission']",
+"('Digital','India','Mission')"
+],
+"answer": 0,
+"explanation": "partition(' ') splits at the first space and returns ('Digital',' ','India Mission')."
+},
+{
+"question": "What will be the output?\ns=\"PROGRAM\"\nprint(s[5:1:-1])",
+"options": [
+"ARG",
+"MARG",
+"ARGOR",
+"ARGO"
+],
+"answer": 3,
+"explanation": "Indices 5,4,3,2 → A,R,G,O."
+},
+{
+"question": "What will be the output?\ns=\"COMPUTER\"\nprint(s[::-2])",
+"options": [
+"RTPOC",
+"RTOC",
+"RTEOC",
+"RTOUC"
+],
+"answer": 1,
+"explanation": "Reverse step of 2 selects indices 7,5,3,1."
+},
+{
+"question": "What will be the output of the code?\na=\"Code 2024 is fun\"\na=a.split('0')\nb=a[0]+\"#\"+a[1]+\"#\"+a[2]\nprint(b)",
+"options": [
+"Code 2#2#4 is fun",
+"Code #22#4 is fun",
+"Code 2#2#4# is fun",
+"Code 2024 is fun"
+],
+"answer": 0,
+"explanation": "split('0') divides the string wherever '0' occurs and the parts are concatenated using '#'."
+}
+]

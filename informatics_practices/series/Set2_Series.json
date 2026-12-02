@@ -1,0 +1,222 @@
+[
+{
+"question": "Which of the following statements correctly creates a Series from a NumPy array arr?",
+"options": [
+"s = pd.Series(arr)",
+"s = pd.Array(arr)",
+"s = pd.create(arr)",
+"s = pd.Data(arr)"
+],
+"answer": 0,
+"explanation": "pd.Series() converts a NumPy ndarray into a Pandas Series."
+},
+{
+"question": "Which of the following statements correctly creates a Pandas Series from a list L?",
+"options": [
+"pd.series(L)",
+"pd.Series(L)",
+"Series.pd(L)",
+"pd.createSeries(L)"
+],
+"answer": 1,
+"explanation": "pd.Series() is the correct function used to create a Series from a list."
+},
+{
+"question": "What will be the output of the following code?\nimport pandas as pd\ns=pd.Series([10,20,30])\nprint(len(s))",
+"options": [
+"2",
+"3",
+"4",
+"Error"
+],
+"answer": 1,
+"explanation": "The Series contains three elements, so len(s) returns 3."
+},
+{
+"question": "Which attribute returns the values stored in a Pandas Series?",
+"options": [
+"data",
+"values",
+"items",
+"content"
+],
+"answer": 1,
+"explanation": "The values attribute returns the data stored in the Series."
+},
+{
+"question": "What will be the output of the following code?\nimport pandas as pd\ns=pd.Series([5,10,15])\nprint(s[1])",
+"options": [
+"5",
+"10",
+"15",
+"Error"
+],
+"answer": 1,
+"explanation": "Indexing starts at 0, so index 1 contains value 10."
+},
+{
+"question": "Which parameter of pd.Series() allows specifying custom index labels?",
+"options": [
+"index",
+"indices",
+"labels",
+"columns"
+],
+"answer": 0,
+"explanation": "The index parameter allows assigning custom labels to Series elements."
+},
+{
+"question": "What will be the output of the following code?\nimport pandas as pd\ns=pd.Series([2,4,6])\nprint(s.sum())",
+"options": [
+"12",
+"6",
+"8",
+"Error"
+],
+"answer": 0,
+"explanation": "sum() adds all elements of the Series (2+4+6=12)."
+},
+{
+"question": "Fill in the blank to create a Series with index labels A,B,C:\nimport pandas as pd\ns=pd.Series([10,20,30], ______ )",
+"options": [
+"labels=['A','B','C']",
+"index=['A','B','C']",
+"indices=['A','B','C']",
+"columns=['A','B','C']"
+],
+"answer": 1,
+"explanation": "The index parameter assigns labels to the Series."
+},
+{
+"question": "What will be the output of the following code?\nimport pandas as pd\ns=pd.Series([1,2,3])\nprint(s*2)",
+"options": [
+"[2,4,6]",
+"Series with values 2,4,6",
+"Error",
+"[1,2,3,2]"
+],
+"answer": 1,
+"explanation": "Arithmetic operations are applied element-wise on Series."
+},
+{
+"question": "Which function converts a dictionary into a Pandas Series?",
+"options": [
+"pd.Series()",
+"pd.DictSeries()",
+"pd.convertSeries()",
+"pd.makeSeries()"
+],
+"answer": 0,
+"explanation": "pd.Series() can directly convert a dictionary into a Series."
+},
+{
+"question": "What will be the output of the following code?\nimport pandas as pd\ns=pd.Series([4,5,6])\nprint(s.ndim)",
+"options": [
+"0",
+"1",
+"2",
+"3"
+],
+"answer": 1,
+"explanation": "A Series is a one-dimensional structure."
+},
+{
+"question": "Which statement checks if a Series is empty?",
+"options": [
+"s.null",
+"s.empty",
+"s.blank",
+"s.none"
+],
+"answer": 1,
+"explanation": "The empty attribute returns True if the Series has no elements."
+},
+{
+"question": "Assertion: A Pandas Series can store numeric and string values together.\nReason: A Series is capable of storing heterogeneous data.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is True but R is False",
+"A is False but R is True"
+],
+"answer": 0,
+"explanation": "Series can hold mixed data types, which explains the assertion."
+},
+{
+"question": "Which statement will display the index labels of a Series s?",
+"options": [
+"print(s.index)",
+"print(s.indices)",
+"print(s.label)",
+"print(s.axes())"
+],
+"answer": 0,
+"explanation": "The index attribute displays the index labels."
+},
+{
+"question": "What will be the output of the following code?\nimport pandas as pd\ns=pd.Series([10,20,30])\ns[1]=50\nprint(s[1])",
+"options": [
+"20",
+"30",
+"50",
+"Error"
+],
+"answer": 2,
+"explanation": "The value at index 1 is updated to 50."
+},
+{
+"question": "Which of the following commands prints the datatype of elements in a Series s?",
+"options": [
+"s.type",
+"s.dtype",
+"s.datatype",
+"s.kind"
+],
+"answer": 1,
+"explanation": "dtype attribute returns the datatype of Series elements."
+},
+{
+"question": "Fill in the blank to create a Series from a NumPy array arr:\nimport pandas as pd\ns=______",
+"options": [
+"pd.Series(arr)",
+"pd.Array(arr)",
+"pd.CreateSeries(arr)",
+"pd.DataSeries(arr)"
+],
+"answer": 0,
+"explanation": "pd.Series(arr) converts a NumPy array into a Series."
+},
+{
+"question": "What will be the output of the following code?\nimport pandas as pd\ns=pd.Series([1,2,3,4])\nprint(s.head(2))",
+"options": [
+"1,2",
+"3,4",
+"1,2,3",
+"Error"
+],
+"answer": 0,
+"explanation": "head(2) returns the first two elements."
+},
+{
+"question": "Which method is used to change the index labels of a Series?",
+"options": [
+"rename()",
+"change()",
+"renameindex()",
+"reset()"
+],
+"answer": 0,
+"explanation": "rename() is commonly used to change or rearrange index labels."
+},
+{
+"question": "What will be the output of the following code?\nimport pandas as pd\ns=pd.Series([7,8,9])\nprint(s.max())",
+"options": [
+"7",
+"8",
+"9",
+"Error"
+],
+"answer": 2,
+"explanation": "max() returns the maximum value in the Series."
+}
+]

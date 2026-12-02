@@ -1,0 +1,233 @@
+[
+    {
+        "question": "Series data structure of Pandas can hold the value of integer data type only.",
+        "options": [
+            "True",
+            "False",
+            "",
+            ""
+        ],
+        "answer": 1,
+        "explanation": "Pandas Series can store multiple data types such as integers, floats, strings, and objects\u2014not just integers."
+    },
+    {
+        "question": "What will be the output of: SELECT MOD(20,6);",
+        "options": [
+            "-2",
+            "-4",
+            "2",
+            "4"
+        ],
+        "answer": 2,
+        "explanation": "MOD(20,6) returns the remainder when 20 is divided by 6. 20 \u00f7 6 leaves remainder 2."
+    },
+    {
+        "question": "Webpages showing stock prices and weather updates that change frequently are:",
+        "options": [
+            "Fixed Webpages",
+            "Dynamic Webpages",
+            "Static Webpages",
+            "Dark Webpages"
+        ],
+        "answer": 1,
+        "explanation": "Dynamic webpages update their content automatically based on real-time or user-based data."
+    },
+    {
+        "question": "Equi-join in SQL combines data from tables based on matching values in a common attribute.",
+        "options": [
+            "True",
+            "False",
+            "",
+            ""
+        ],
+        "answer": 0,
+        "explanation": "Equi-join matches rows from two tables using an equality condition on common columns."
+    },
+    {
+        "question": "Fraudulent act of obtaining personal information to commit online fraud is called:",
+        "options": [
+            "Copyright Infringement",
+            "Plagiarism",
+            "Cyberbullying",
+            "Identity Theft"
+        ],
+        "answer": 3,
+        "explanation": "Identity theft involves stealing personal information to commit fraud or illegal activities."
+    },
+    {
+        "question": "Function used to delete a row from a DataFrame:",
+        "options": [
+            "drop()",
+            "delete()",
+            "remove_row()",
+            "pop_attribute()"
+        ],
+        "answer": 0,
+        "explanation": "The drop() function is used to remove rows or columns from a Pandas DataFrame."
+    },
+    {
+        "question": "Type of indexing that filters a DataFrame by applying a condition:",
+        "options": [
+            "Label Indexing",
+            "Boolean Indexing",
+            "",
+            ""
+        ],
+        "answer": 1,
+        "explanation": "Boolean indexing filters data based on conditions that evaluate to True or False."
+    },
+    {
+        "question": "Output of SELECT MID('INCREDIBLE INDIA',6,3);",
+        "options": [
+            "EDI",
+            "RED",
+            "DIB",
+            "CREDIB"
+        ],
+        "answer": 2,
+        "explanation": "Starting from position 6, three characters are extracted: DIB."
+    },
+    {
+        "question": "Correct full form of CSV:",
+        "options": [
+            "Common Separated Values",
+            "Comma Separated Values",
+            "Colon Separated Values",
+            "Ctrl Separated Values"
+        ],
+        "answer": 1,
+        "explanation": "CSV stands for Comma Separated Values, a format used to store tabular data."
+    },
+    {
+        "question": "Which statement about Copyright is true?",
+        "options": [
+            "Allows anyone to use without restrictions",
+            "Grants exclusive legal rights to owner",
+            "Applies only to books",
+            "Does not cover digital content"
+        ],
+        "answer": 1,
+        "explanation": "Copyright grants exclusive rights to the creator to copy, distribute, or create derivatives of their work."
+    },
+    {
+        "question": "What does the SQL query do? \n SELECT name, COUNT(*) FROM students GROUP BY name HAVING COUNT(*)>1;",
+        "options": [
+            "Selects students with unique name",
+            "Selects students who have the same name and counts them",
+            "Displays names and number of occurrences appearing more than once",
+            "Orders students by name and counts them"
+        ],
+        "answer": 2,
+        "explanation": "The query groups records by name and shows only those names that appear more than once."
+    },
+    {
+        "question": "Device that regenerates and amplifies signals for long-distance communication:",
+        "options": [
+            "Modem",
+            "Router",
+            "Repeater",
+            "Switch"
+        ],
+        "answer": 2,
+        "explanation": "A repeater regenerates and amplifies signals to extend transmission distance."
+    },
+    {
+        "question": "NumPy stands for ________ Python.",
+        "options": [
+            "Numerous",
+            "Neural",
+            "Numerical",
+            "Numron"
+        ],
+        "answer": 2,
+        "explanation": "NumPy stands for Numerical Python."
+    },
+    {
+        "question": "Potential hazard associated with e-waste disposal:",
+        "options": [
+            "Phishing",
+            "Spread of computer virus",
+            "Decrease in computer performance",
+            "Pollution"
+        ],
+        "answer": 3,
+        "explanation": "Improper disposal of e-waste can cause environmental pollution."
+    },
+    {
+        "question": "To create a Pandas Series from ndarray array1:",
+        "options": [
+            "pd.array(array1)",
+            "nd.series(array1)",
+            "pd.Series(array1)",
+            "array1.toSeries()"
+        ],
+        "answer": 2,
+        "explanation": "pd.Series(array1) converts a NumPy array into a Pandas Series."
+    },
+    {
+        "question": "The ALTER command in SQL is used to:",
+        "options": [
+            "Alter data within a table",
+            "Delete data from a table",
+            "Modify the structure of a table",
+            "Create a new table"
+        ],
+        "answer": 2,
+        "explanation": "ALTER is used to change the structure of an existing table."
+    },
+    {
+        "question": "Method used to store DataFrame dF into a CSV file:",
+        "options": [
+            "dF.store_csv()",
+            "dF.csv_store()",
+            "dF.to_csv()",
+            "dF.set_csv()"
+        ],
+        "answer": 2,
+        "explanation": "The to_csv() method writes DataFrame data into a CSV file."
+    },
+    {
+        "question": "How to add a new column named 'name' to DataFrame dF (values in list 'data'):",
+        "options": [
+            "dF.add_column(name,data)",
+            "dF[name] = data",
+            "dF.set_column(name,data)",
+            "dF.add(name,data)"
+        ],
+        "answer": 1,
+        "explanation": "Assigning dF[name] = data creates a new column with given values."
+    },
+    {
+        "question": "Device that converts digital data to analog and vice versa:",
+        "options": [
+            "Router",
+            "Repeater",
+            "Modem",
+            "Gateway"
+        ],
+        "answer": 2,
+        "explanation": "A modem modulates and demodulates signals between digital and analog forms."
+    },
+    {
+        "question": "Assertion: Pandas is a high-level data manipulation tool. Reason: It provides rich functions for importing and exporting data.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "Both statements are true and the reason correctly explains why Pandas is considered high-level."
+    },
+    {
+        "question": "Assertion: There can be multiple primary keys in a relation. Reason: There can be multiple candidate keys but only one primary key.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 3,
+        "explanation": "A table can have multiple candidate keys but only one primary key, so the assertion is false."
+    }
+]

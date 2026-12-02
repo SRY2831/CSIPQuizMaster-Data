@@ -1,0 +1,827 @@
+[
+  {
+    "question": "National Income is the sum of factor incomes earned by:",
+    "options": [
+      "Residents only",
+      "Non-residents only",
+      "Residents and non-residents within domestic territory",
+      "Government only"
+    ],
+    "answer": 0,
+    "explanation": "National income includes factor income earned by normal residents of a country, whether earned within or outside domestic territory."
+  },
+  {
+    "question": "GDP at market price includes:",
+    "options": [
+      "Transfer payments",
+      "Intermediate goods",
+      "Net indirect taxes",
+      "Capital losses"
+    ],
+    "answer": 2,
+    "explanation": "GDP at MP includes indirect taxes and excludes subsidies. Hence, it includes Net Indirect Taxes (Indirect tax – Subsidy)."
+  },
+  {
+    "question": "The value of intermediate goods is excluded to avoid:",
+    "options": [
+      "Underestimation",
+      "Double counting",
+      "Inflation",
+      "Depreciation"
+    ],
+    "answer": 1,
+    "explanation": "Including intermediate goods would count the same value multiple times. Hence, only final goods are included."
+  },
+  {
+    "question": "Net National Product (NNP) at MP is equal to:",
+    "options": [
+      "GDP – Depreciation",
+      "GNP – Depreciation",
+      "GDP + NFIA",
+      "GDP – NFIA"
+    ],
+    "answer": 1,
+    "explanation": "NNP = GNP – Depreciation."
+  },
+  {
+    "question": "Which of the following is included in National Income?",
+    "options": [
+      "Pension",
+      "Profit earned by an Indian company in the USA",
+      "Sale of second-hand goods",
+      "Lottery winnings"
+    ],
+    "answer": 1,
+    "explanation": "Income earned abroad by residents is included. Transfer payments and second-hand sales are excluded."
+  },
+  {
+    "question": "Net Factor Income from Abroad (NFIA) is:",
+    "options": [
+      "Factor income earned abroad – factor income paid abroad",
+      "Exports – Imports",
+      "GDP – GNP",
+      "Saving – Investment"
+    ],
+    "answer": 0,
+    "explanation": "NFIA measures the difference between factor income received from abroad and paid abroad."
+  },
+  {
+    "question": "Which method is also called the value-added method?",
+    "options": [
+      "Income method",
+      "Expenditure method",
+      "Product method",
+      "Saving method"
+    ],
+    "answer": 2,
+    "explanation": "Product method calculates national income by adding value added at each stage of production."
+  },
+  {
+    "question": "Personal Income is:",
+    "options": [
+      "Income actually received by households",
+      "Income earned by firms",
+      "Income before tax",
+      "National income"
+    ],
+    "answer": 0,
+    "explanation": "It includes income received by households including transfer payments."
+  },
+  {
+    "question": "Disposable Income =",
+    "options": [
+      "PI – Direct Taxes",
+      "NI – Indirect taxes",
+      "GDP – Depreciation",
+      "GNP – Direct taxes"
+    ],
+    "answer": 0,
+    "explanation": "Disposable Income is income available for spending and saving."
+  },
+  {
+    "question": "Depreciation refers to:",
+    "options": [
+      "Loss due to theft",
+      "Loss in value of capital goods due to wear and tear",
+      "Profit loss",
+      "Tax"
+    ],
+    "answer": 1,
+    "explanation": "Depreciation is consumption of fixed capital."
+  },
+  {
+    "question": "Which of the following is included in the calculation of Gross Domestic Product (GDP)?",
+    "options": [
+      "Transfer payments",
+      "Purchase of old machinery",
+      "Salary paid to a government teacher",
+      "Sale of second-hand goods"
+    ],
+    "answer": 2,
+    "explanation": "GDP includes factor payments for current production within domestic territory. Salary paid to a government teacher is payment for services rendered and is part of government final consumption expenditure. Transfer payments and sale of second-hand goods are not included as they do not represent current production."
+  },
+  {
+    "question": "If Gross National Product (GNP) at Market Price is ₹8,000 crore and Net Factor Income from Abroad (NFIA) is ₹200 crore, what is GDP at Market Price?",
+    "options": [
+      "₹8,200 crore",
+      "₹7,800 crore",
+      "₹8,000 crore",
+      "₹7,600 crore"
+    ],
+    "answer": 1,
+    "explanation": "Formula:\nGNPMP=GDPMP+NFIA \nGDPMP=GNPMP−NFIA \n GDPMP=8000−200=₹7800 crore"
+  },
+  {
+    "question": "(Assertion–Reason Type)\nAssertion (A): National income includes only final goods and services.\nReason (R): Including intermediate goods leads to double counting.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "National income includes only final goods to avoid double counting. Intermediate goods are already included in the value of final goods. Hence, the reason correctly explains the assertion."
+  },
+  {
+    "question": "Which of the following is a stock variable?",
+    "options": [
+      "National Income",
+      "Investment",
+      "Capital",
+      "Consumption"
+    ],
+    "answer": 2,
+    "explanation": "Stock variables are measured at a point of time. Capital represents accumulated assets at a specific date. National income, investment, and consumption are flow variables measured over a period of time."
+  },
+  {
+    "question": "(Statement Type)\nConsider the following statements:\n    1. Net Domestic Product at Market Price (NDPMP) = GDPMP – Depreciation\n    2. National Income = NNP at Factor Cost\nChoose the correct option:",
+    "options": [
+      "Only statement 1 is correct",
+      "Only statement 2 is correct",
+      "Both statements are correct",
+      "Both statements are incorrect"
+    ],
+    "answer": 2,
+    "explanation": "• NDPMP is obtained by deducting depreciation from GDPMP.\n    • National Income is defined as Net National Product at Factor Cost (NNPFC).\nBoth statements are correct as per national income accounting concepts.\nCase-Based MCQs (16–20)\nCase Study:\nAn economy reports the following (₹ in crores):\nGDP at MP = 1000\nDepreciation = 100\nNFIA = 50\nIndirect tax = 120\nSubsidy = 20"
+  },
+  {
+    "question": "GNP at MP =",
+    "options": [
+      "950",
+      "1050",
+      "1100",
+      "1150"
+    ],
+    "answer": 1,
+    "explanation": "GNP = GDP + NFIA = 1000 + 50 = 1050"
+  },
+  {
+    "question": "NNP at MP =",
+    "options": [
+      "950",
+      "1000",
+      "1050",
+      "1100"
+    ],
+    "answer": 0,
+    "explanation": "NNP = GNP – Depreciation = 1050 – 100 = 950"
+  },
+  {
+    "question": "Net Indirect Tax =",
+    "options": [
+      "100",
+      "120",
+      "140",
+      "80"
+    ],
+    "answer": 0,
+    "explanation": "120 – 20 = 100"
+  },
+  {
+    "question": "NNP at FC (National Income) =",
+    "options": [
+      "850",
+      "900",
+      "950",
+      "1000"
+    ],
+    "answer": 0,
+    "explanation": "NNP at FC = NNP at MP – NIT = 950 – 100 = 850"
+  },
+  {
+    "question": "If depreciation increases, NDP will:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Remain same",
+      "Double"
+    ],
+    "answer": 1,
+    "explanation": "NDP = GDP – Depreciation. Higher depreciation reduces NDP."
+  },
+  {
+    "question": "GDP at FC = ₹800, Indirect tax = ₹100, Subsidy = ₹20. GDP at MP =",
+    "options": [
+      "880",
+      "920",
+      "900",
+      "820"
+    ],
+    "answer": 0,
+    "explanation": "GDPMP = GDPFC + (IT – Subsidy) = 800 + (100–20) = 880."
+  },
+  {
+    "question": "GNPMP = ₹1200, NFIA = ₹200. GDPMP =",
+    "options": [
+      "1000",
+      "1100",
+      "1200",
+      "1400"
+    ],
+    "answer": 0,
+    "explanation": "GNP = GDP + NFIA → GDP = 1200 – 200 = 1000."
+  },
+  {
+    "question": "NDPMP = 900, Depreciation = 100. GDPMP =",
+    "options": [
+      "800",
+      "900",
+      "1000",
+      "1100"
+    ],
+    "answer": 2,
+    "explanation": "GDP = NDP + Depreciation = 900 + 100."
+  },
+  {
+    "question": "National Income = 700, NFIA = 50. NDP at FC =",
+    "options": [
+      "650",
+      "700",
+      "750",
+      "600"
+    ],
+    "answer": 0,
+    "explanation": "NI = NNPFC.\nNDPFC = NI – NFIA = 700 – 50."
+  },
+  {
+    "question": "If GDPMP = 2000, Depreciation = 200, NIT = 300, NFIA = 100. National Income =",
+    "options": [
+      "1600",
+      "1700",
+      "1800",
+      "1500"
+    ],
+    "answer": 0,
+    "explanation": "GDPMP = 2000\nGNPMP = 2100\nNNPMP = 1900\nNNPFC = 1900 – 300 = 1600"
+  },
+  {
+    "question": "Which of the following is included in income method?",
+    "options": [
+      "Rent",
+      "Pension",
+      "Capital gain",
+      "Old age allowance"
+    ],
+    "answer": 0,
+    "explanation": "Rent is factor income."
+  },
+  {
+    "question": "Inventory change is part of:",
+    "options": [
+      "Final consumption",
+      "Investment",
+      "Transfer",
+      "Import"
+    ],
+    "answer": 1,
+    "explanation": "Change in stock is included in gross domestic capital formation."
+  },
+  {
+    "question": "Which is not included in GDP?",
+    "options": [
+      "New house purchase",
+      "Old house resale",
+      "New car",
+      "Government salary"
+    ],
+    "answer": 1,
+    "explanation": "Second-hand goods excluded."
+  },
+  {
+    "question": "Compensation of employees includes:",
+    "options": [
+      "Wages only",
+      "Wages + Bonus + Employer contribution",
+      "Profit",
+      "Rent"
+    ],
+    "answer": 1,
+    "explanation": "Includes all monetary and non-monetary benefits."
+  },
+  {
+    "question": "Operating surplus includes:",
+    "options": [
+      "Wages",
+      "Rent",
+      "Profit, Rent, Interest",
+      "Transfer"
+    ],
+    "answer": 2,
+    "explanation": "It includes income from property and entrepreneurship."
+  },
+  {
+    "question": "Mixed income refers to income of:",
+    "options": [
+      "Corporates",
+      "Government",
+      "Self-employed",
+      "Foreign firms"
+    ],
+    "answer": 2,
+    "explanation": "Self-employed earn mixed income (labour + capital)."
+  },
+  {
+    "question": "Which method avoids double counting?",
+    "options": [
+      "Income method",
+      "Expenditure method",
+      "Value added method",
+      "Saving method"
+    ],
+    "answer": 2,
+    "explanation": "It counts value addition only."
+  },
+  {
+    "question": "Per capita income =",
+    "options": [
+      "NI / Population",
+      "GDP / Population",
+      "GNP / Population",
+      "PI / Population"
+    ],
+    "answer": 0,
+    "explanation": "It measures average income per person."
+  },
+  {
+    "question": "Real GDP is calculated using:",
+    "options": [
+      "Current prices",
+      "Base year prices",
+      "Market prices",
+      "Factor cost"
+    ],
+    "answer": 1,
+    "explanation": "Real GDP uses constant (base year) prices."
+  },
+  {
+    "question": "Nominal GDP increases due to:",
+    "options": [
+      "Rise in price only",
+      "Rise in output only",
+      "Rise in price or output",
+      "Depreciation"
+    ],
+    "answer": 2,
+    "explanation": "It reflects price and quantity changes."
+  },
+  {
+    "question": "Assertion (A): GDP measures domestic production.\nReason (R): It includes production within the domestic territory of a country.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both true but R not explanation",
+      "A true, R false",
+      "A false, R true"
+    ],
+    "answer": 0,
+    "explanation": "GDP measures value of goods and services produced within domestic territory."
+  },
+  {
+    "question": "Assertion (A): NFIA can be negative.\nReason (R): Factor income paid to abroad may exceed factor income received from abroad.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": "If payments to foreign residents exceed receipts, NFIA becomes negative."
+  },
+  {
+    "question": "Assertion (A): Transfer payments are included in national income.\nReason (R): They increase purchasing power.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 3,
+    "explanation": "Transfer payments increase purchasing power but are not payments for factor services, hence excluded."
+  },
+  {
+    "question": "Assertion (A): Depreciation is deducted to calculate net domestic product.\nReason (R): Net concept excludes consumption of fixed capital.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": "Net = Gross – Depreciation."
+  },
+  {
+    "question": "Assertion (A): Income method and expenditure method give equal national income.\nReason (R): Both measure the same economic activity from different angles.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": "One measures income earned; the other measures spending on final goods."
+  },
+  {
+    "question": "Assertion (A): Imports are subtracted in expenditure method.\nReason (R): They are produced outside domestic territory.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": "Imports are excluded to measure domestic production correctly."
+  },
+  {
+    "question": "Assertion (A): GNP may be greater than GDP.\nReason (R): NFIA may be positive.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": "If income received from abroad exceeds income paid, GNP > GDP."
+  },
+  {
+    "question": "Assertion (A): Capital gains are included in national income.\nReason (R): They arise from current production.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 3,
+    "explanation": "Capital gains are excluded since they are not related to current production."
+  },
+  {
+    "question": "Assertion (A): NNP at factor cost is called National Income.\nReason (R): It represents total factor income earned by residents.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": "NNPFC equals sum of factor incomes."
+  },
+  {
+    "question": "Assertion (A): Personal Income is always equal to National Income.\nReason (R): Corporate taxes and undistributed profits are deducted from NI.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 3,
+    "explanation": "PI ≠ NI. Corporate taxes and retained earnings reduce PI."
+  },
+  {
+    "question": "Assertion (A): Subsidies increase GDP at market price.\nReason (R): GDPMP excludes subsidies.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 2,
+    "explanation": "Subsidies reduce market price; GDPMP excludes them."
+  },
+  {
+    "question": "Assertion (A): Mixed income is earned by self-employed persons.\nReason (R): It includes income from labour and capital together.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Assertion (A): Per capita income is a perfect measure of welfare.\nReason (R): It ignores income distribution.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 3,
+    "explanation": "PCI is not perfect because it ignores inequality."
+  },
+  {
+    "question": "Assertion (A): Net Indirect Tax = Indirect Tax – Subsidy.\nReason (R): Indirect taxes increase market price while subsidies reduce it.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Assertion (A): Inventory change is part of investment.\nReason (R): It represents unsold goods produced in the current year.",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Which of the following are included in GDP?\n    1. Final goods\n    2. Intermediate goods\n    3. Government salary\n    4. Second-hand goods",
+    "options": [
+      "1 & 3 only",
+      "1,2,3",
+      "1,3,4",
+      "All"
+    ],
+    "answer": 0,
+    "explanation": "Intermediate and second-hand goods excluded."
+  },
+  {
+    "question": "Identify corrects statements:\n    1. GDP includes NFIA\n    2. GNP includes NFIA\n    3. NI = NNPFC\n    4. Depreciation included in net concept",
+    "options": [
+      "2 & 3",
+      "1 & 4",
+      "2,3,4",
+      "1,2,3"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Which are transfer payments?\n    1. Pension\n    2. Scholarship\n    3. Wages\n    4. Unemployment allowance",
+    "options": [
+      "1,2,4",
+      "1,3,4",
+      "2,3,4",
+      "All"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Expenditure method includes:\n    1. Private consumption\n    2. Investment\n    3. Exports\n    4. Imports",
+    "options": [
+      "1,2,3",
+      "1,2,4",
+      "1,3,4",
+      "All"
+    ],
+    "answer": 0,
+    "explanation": "Imports are subtracted."
+  },
+  {
+    "question": "Which are factor incomes?\n    1. Rent\n    2. Interest\n    3. Profit\n    4. Bonus",
+    "options": [
+      "1,2,3",
+      "1,2,3,4",
+      "1,3,4",
+      "2,3,4"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "question": "Disposable income is used for:",
+    "options": [
+      "Saving & spending",
+      "Tax payment",
+      "Imports",
+      "Subsidy"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Real GDP differs from nominal GDP because:",
+    "options": [
+      "It uses base year prices",
+      "It uses current prices",
+      "It excludes depreciation",
+      "It excludes exports"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Which are excluded from NI?\n    1. Capital gain\n    2. Lottery\n    3. Pension\n    4. Rent",
+    "options": [
+      "1,2,3",
+      "1,3",
+      "2,4",
+      "3,4"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "If NFIA is negative:",
+    "options": [
+      "GDP > GNP",
+      "GNP > GDP",
+      "Both equal",
+      "No relation"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "NDP at FC =",
+    "options": [
+      "GDPMP – Dep – NIT",
+      "GDPMP + Dep",
+      "GDPMP – NFIA",
+      "GNPMP – Dep"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Which sector earns mixed income?",
+    "options": [
+      "Corporate",
+      "Government",
+      "Household",
+      "Foreign"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "Investment includes:",
+    "options": [
+      "Purchase of shares",
+      "Construction of factory",
+      "Old house purchase",
+      "Transfer"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "question": "Which is not counted in GDP?",
+    "options": [
+      "Teacher salary",
+      "New machinery",
+      "Sale of old car",
+      "Export of software"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "NNPMP =",
+    "options": [
+      "GNPMP – Depreciation",
+      "GDPMP – NFIA",
+      "GDPFC + NIT",
+      "GDPMP + NFIA"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "National Income measures:",
+    "options": [
+      "Domestic production",
+      "Factor income of residents",
+      "Market value",
+      "Government revenue"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "question": "If subsidies increase, NI will:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Remain same",
+      "Double"
+    ],
+    "answer": 0,
+    "explanation": "Higher subsidy lowers NIT, increasing NNPFC."
+  },
+  {
+    "question": "Corporate tax is deducted while calculating:",
+    "options": [
+      "PI",
+      "GDP",
+      "GNP",
+      "NDP"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "Which is added in PI?",
+    "options": [
+      "Undistributed profit",
+      "Corporate tax",
+      "Transfer payment",
+      "Depreciation"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "question": "Operating surplus includes:",
+    "options": [
+      "Wages",
+      "Rent & Profit",
+      "Pension",
+      "Subsidy"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "question": "Most comprehensive measure of residents’ income:",
+    "options": [
+      "GDP",
+      "GNP",
+      "NNP at FC",
+      "PI"
+    ],
+    "answer": 2,
+    "explanation": "NNP at FC equals National Income.\nBottom of Form\nCase Study Based MCQs (71–85)\nCase:\nAn economy reports (₹ crores):\nPrivate Consumption = 500\nGovt Expenditure = 200\nInvestment = 300\nExports = 150\nImports = 100"
+  },
+  {
+    "question": "GDP by expenditure method =",
+    "options": [
+      "950",
+      "1050",
+      "1000",
+      "1150"
+    ],
+    "answer": 1,
+    "explanation": "C+I+G+(X-M) = 500+300+200+(150-100)"
+  },
+  {
+    "question": "Net Exports =",
+    "options": [
+      "50",
+      "100",
+      "-50",
+      "250"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "question": "If NFIA is negative and depreciation rises, NI will:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Remain constant",
+      "Double"
+    ],
+    "answer": 1,
+    "explanation": "NI = GDP + NFIA – Dep – NIT. Both reduce NI."
+  },
+  {
+    "question": "If subsidy increases keeping everything constant, NI will:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Remain same",
+      "Become zero"
+    ],
+    "answer": 0,
+    "explanation": "Higher subsidy lowers NIT → raises NNPFC."
+  },
+  {
+    "question": "The most comprehensive measure of economic activity is:",
+    "options": [
+      "GDP",
+      "GNP",
+      "NNP at FC",
+      "Disposable income"
+    ],
+    "answer": 2,
+    "explanation": "NNP at FC (National Income) reflects real factor earnings of residents.\nBottom of Form\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBottom of Form\n\nChapter 3: MONEY & BANKING\n1. Which of the following is not a function of money?\nA. Medium of exchange\nB. Store of value\nC. Measure of utility\nD. Standard of deferred payments\nAnswer: C\nExplanation: Money measures value, not utility. Utility is subjective and cannot be measured in monetary terms.\n2. Legal tender money refers to:\nA. Money issued by commercial banks\nB. Money accepted by law as payment\nC. Cheques\nD. Credit cards\nAnswer: B\nExplanation: Legal tender must be accepted by law for settlement of debts.\n3. Assertion (A): Demand deposits are a part of money supply.\nReason (R): Demand deposits can be withdrawn by cheque.\nA. Both A and R are true and R is correct explanation of A\nB. Both A and R are true but R is not correct explanation\nC. A is true, R is false\nD. A is false, R is true\nAnswer: A\nExplanation: Demand deposits are included in M1 because they are chequeable and act as money.\n4. If CRR increases, credit creation capacity of banks will:\nA. Increase\nB. Decrease\nC. Remain same\nD. Double\nAnswer: B\nExplanation: Higher CRR means banks keep more reserves → less lending → lower credit creation.\n5. Value of Money is:\nA. Directly proportional to price level\nB. Inversely proportional to price level\nC. Independent of price level\nD. Equal to price level\nAnswer: B\nExplanation: Value of money = 1/Price level.\n6. If initial deposit is ₹10,000 and CRR = 10%, total credit creation will be:\nA. ₹1,00,000\nB. ₹90,000\nC. ₹10,000\nD. ₹1,10,000\nAnswer: B\nExplanation:\nMoney multiplier = 1/CRR = 1/0.1 = 10\nTotal deposits = 10,000 × 10 = 1,00,000\nCredit created = 1,00,000 – 10,000 = 90,000\n7. Open Market Operations refer to:\nA. Buying & selling of goods\nB. Buying & selling of securities by RBI\nC. Printing currency\nD. Foreign trade\nAnswer: B\nExplanation: RBI buys/sells government securities to control money supply.\n8. Assertion (A): Bank rate policy affects long-term credit.\nReason (R): Bank rate is the rate at which RBI lends to commercial banks without collateral.\nA. Both true, R explains A\nB. Both true, R does not explain A\nC. A true, R false\nD. A false, R true\nAnswer: A\n9. M1 includes:\nA. Currency + Demand deposits\nB. Time deposits only\nC. Savings deposits only\nD. Government bonds\nAnswer: A\n10. During inflation, RBI should:\nA. Buy securities\nB. Reduce CRR\nC. Sell securities\nD. Reduce bank rate\nAnswer: C\nExplanation: Selling securities reduces money supply.\n11. Commercial banks create credit on the basis of:\nA. Cash reserves\nB. Time deposits only\nC. Gold reserves\nD. Foreign exchange\nAnswer: A\n12. If CRR = 20%, money multiplier is:\nA. 4\nB. 5\nC. 2\nD. 0.2\nAnswer: B\nExplanation: Multiplier = 1/0.20 = 5\n13. High Powered Money is:\nA. M3\nB. Currency + Bank reserves\nC. Time deposits\nD. Credit\nAnswer: B\n14. Assertion: Repo rate increase reduces inflation.\nReason: It increases borrowing cost of banks.\nA. Both true & correct explanation\nB. Both true but not explanation\nC. A true, R false\nD. A false, R true\nAnswer: A\n15. Which is qualitative credit control?\nA. CRR\nB. SLR\nC. Selective credit control\nD. Repo rate\nAnswer: C\n16. Primary function of money:\nA. Store of value\nB. Medium of exchange\nC. Transfer of value\nD. Measure of wealth\nAnswer: B\n17. Excess reserves lead to:\nA. Less credit\nB. More credit\nC. No impact\nD. Inflation automatically\nAnswer: B\n18. Which is not included in M3?\nA. Time deposits\nB. Demand deposits\nC. Currency\nD. Shares\nAnswer: D\n19. If RBI purchases securities worth ₹5,000 crore, money supply will:\nA. Decrease\nB. Increase\nC. Remain same\nD. Stop\nAnswer: B\n20. Statement I: Time deposits earn interest.\nStatement II: Time deposits are included in narrow money.\nA. Both true\nB. I true, II false\nC. I false, II true\nD. Both false\nAnswer: B\nExplanation: Time deposits are included in broad money (M3), not narrow money (M1).\n21. Which of the following will increase money supply in the economy?\nA. Increase in CRR\nB. Sale of government securities by RBI\nC. Decrease in Repo Rate\nD. Increase in SLR\nAnswer: C\nExplanation: A decrease in repo rate reduces borrowing cost for banks, encouraging more lending and increasing money supply.\n22. If the Cash Reserve Ratio is 5%, the maximum credit creation on an initial deposit of ₹2,000 will be:\nA. ₹40,000\nB. ₹38,000\nC. ₹2,000\nD. ₹10,000\nAnswer: B\nExplanation:\nMoney Multiplier = 1 / 0.05 = 20\nTotal Deposits = 2,000 × 20 = 40,000\nCredit created = 40,000 – 2,000 = ₹38,000\n23. Assertion (A): Central Bank is the lender of last resort.\nReason (R): It gives loans to commercial banks during financial crisis.\nA. Both A and R are true and R explains A\nB. Both true but R does not explain A\nC. A true, R false\nD. A false, R true\nAnswer: A\nExplanation: RBI provides emergency loans to banks when no other source is available.\n24. Which of the following is a liability of a commercial bank?\nA. Loans\nB. Advances\nC. Demand Deposits\nD. Investments\nAnswer: C\nExplanation: Deposits are liabilities because banks must repay depositors.\n25. If RBI increases SLR, banks will:\nA. Lend more\nB. Lend less\nC. Create more credit\nD. Increase deposits\nAnswer: B\nExplanation: Higher SLR means banks must keep more funds in liquid form, reducing lending capacity.\n26. Which of the following is not a quantitative tool of credit control?\nA. Repo rate\nB. CRR\nC. Open Market Operations\nD. Margin Requirement\nAnswer: D\nExplanation: Margin requirement is a qualitative credit control measure.\n27. High-powered money is also called:\nA. Credit money\nB. Narrow money\nC. Monetary base\nD. Broad money\nAnswer: C\nExplanation: High-powered money (H) is also known as monetary base.\n28. If the Reserve Ratio increases, the money multiplier will:\nA. Increase\nB. Decrease\nC. Remain constant\nD. Become zero\nAnswer: B\nExplanation: Money multiplier = 1 / Reserve Ratio. Increase in ratio reduces multiplier.\n29. Assertion: Commercial banks cannot issue currency.\nReason: Currency issue is the monopoly of the central bank.\nA. Both true and R explains A\nB. Both true but R does not explain A\nC. A true, R false\nD. A false, R true\nAnswer: A\n30. The main objective of monetary policy during deflation is to:\nA. Reduce money supply\nB. Increase money supply\nC. Increase taxes\nD. Reduce government expenditure\nAnswer: B\nExplanation: During deflation, expansionary monetary policy is adopted to increase money supply.\n31. Which of the following decreases credit creation?\nA. Decrease in CRR\nB. Increase in bank rate\nC. Purchase of securities\nD. Decrease in SLR\nAnswer: B\nExplanation: Increase in bank rate increases cost of borrowing for banks, reducing credit creation.\n32. If total deposits increase by ₹50,000 and CRR is 10%, total credit creation will be:\nA. ₹4,50,000\nB. ₹5,00,000\nC. ₹50,000\nD. ₹45,000\nAnswer: A\nExplanation:\nMultiplier = 1/0.10 = 10\nTotal Deposits = 50,000 × 10 = 5,00,000\nCredit = 5,00,000 – 50,000 = ₹4,50,000\n33. Narrow Money (M1) includes:\nA. Currency + Demand Deposits + Time Deposits\nB. Currency + Demand Deposits\nC. Time Deposits only\nD. Savings Deposits only\nAnswer: B\n34. Which of the following is a function of the Central Bank?\nA. Accepting public deposits\nB. Issuing currency\nC. Giving loans to public\nD. Trading securities\nAnswer: B\n35. Assertion: Sale of securities reduces liquidity.\nReason: Buyers pay money to RBI.\nA. Both true and R explains A\nB. Both true but R not explanation\nC. A true, R false\nD. A false, R true\nAnswer: A\n36. During inflation, which policy is appropriate?\nA. Decrease Repo Rate\nB. Purchase securities\nC. Increase CRR\nD. Reduce Bank Rate\nAnswer: C\nExplanation: Increasing CRR reduces money supply and controls inflation.\n37. Which of the following is an example of fiat money?\nA. Gold coins\nB. Silver\nC. Paper currency\nD. Barter goods\nAnswer: C\nExplanation: Fiat money has value because of government authority.\n38. If CRR is reduced from 10% to 5%, money multiplier will:\nA. Fall from 10 to 5\nB. Rise from 10 to 20\nC. Remain 10\nD. Become 5\nAnswer: B\nExplanation:\nOld multiplier = 1/0.10 = 10\nNew multiplier = 1/0.05 = 20\n39. Statement I: Time deposits are less liquid than demand deposits.\nStatement II: Demand deposits can be withdrawn anytime.\nA. Both true\nB. Both false\nC. I true, II false\nD. I false, II true\nAnswer: A\n40. The ability of commercial banks to create credit depends mainly on:\nA. Total population\nB. Reserve ratio\nC. Government expenditure\nD. Exports\nAnswer: B\nExplanation: Lower reserve ratio increases credit creation capacity.\nCase Study ("
+  }
+]

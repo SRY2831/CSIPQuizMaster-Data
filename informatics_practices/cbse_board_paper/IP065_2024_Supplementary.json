@@ -1,0 +1,200 @@
+[
+    {
+        "question": "What does a modem do at the sender\u2019s end?",
+        "options": [
+            "It converts analog signals into digital data.",
+            "It converts digital data into analog signals.",
+            "It converts digital data into optical signals.",
+            "It converts optical signals into digital data."
+        ],
+        "answer": 1,
+        "explanation": "At the sender\u2019s end, a modem modulates digital data into analog signals so that it can be transmitted over telephone lines."
+    },
+    {
+        "question": "Which out of the following cannot be included in digital footprint?",
+        "options": [
+            "Submitting the form online",
+            "Searching for your friend\u2019s address online",
+            "Walking on the beach",
+            "Online shopping"
+        ],
+        "answer": 2,
+        "explanation": "A digital footprint consists of online activities. Walking on the beach is a physical activity and does not create any digital record."
+    },
+    {
+        "question": "Emma copied a paragraph from the Internet into her research paper and it was rejected due to plagiarism. What should she have done?",
+        "options": [
+            "Copying the content from a book in her college library.",
+            "Rewriting the paragraph in her own words and citing the original source.",
+            "Asking her friends for information and using it without mentioning them.",
+            "Posting the paper on her college website."
+        ],
+        "answer": 1,
+        "explanation": "Plagiarism can be avoided by paraphrasing the content in one\u2019s own words and properly citing the original source."
+    },
+    {
+        "question": "What will be the output of the following query? \nSELECT MOD(5,15);",
+        "options": [
+            "10",
+            "3",
+            "0",
+            "5"
+        ],
+        "answer": 3,
+        "explanation": "MOD(5,15) returns the remainder when 5 is divided by 15. Since 5 is smaller than 15, the remainder is 5."
+    },
+    {
+        "question": "Which aggregate function returns the average of values in a specified column of a MySQL table?",
+        "options": [
+            "AVG(Column)",
+            "AVERAGE(Column)",
+            "MEAN(Column)",
+            "TOTAL(Column)"
+        ],
+        "answer": 0,
+        "explanation": "AVG() is the correct MySQL aggregate function used to calculate the average of column values."
+    },
+    {
+        "question": "For how long does a patent typically protect an invention?",
+        "options": [
+            "5 years",
+            "10 years",
+            "20 years",
+            "50 years"
+        ],
+        "answer": 2,
+        "explanation": "A patent generally provides protection for 20 years from the date of filing."
+    },
+    {
+        "question": "In Pandas library of Python, a one-dimensional array containing a sequence of values of any datatype is known as:",
+        "options": [
+            "DataFrame",
+            "Histogram",
+            "Series",
+            "Panel"
+        ],
+        "answer": 2,
+        "explanation": "A Series in pandas is a one-dimensional labeled array capable of holding data of any type."
+    },
+    {
+        "question": "Now() in MySQL returns:",
+        "options": [
+            "Today\u2019s date",
+            "Today\u2019s date and current time",
+            "System\u2019s date and time",
+            "Name of active database"
+        ],
+        "answer": 2,
+        "explanation": "NOW() returns the current system date and time."
+    },
+    {
+        "question": "What will be the output of the query? \nSELECT SUBSTR('Swachh Survekshan',2,4);",
+        "options": [
+            "wac",
+            "wach",
+            "shan",
+            "achh"
+        ],
+        "answer": 1,
+        "explanation": "SUBSTR(string, start, length) extracts characters starting from position 2 for 4 characters. Hence output is 'wach'."
+    },
+    {
+        "question": "What will be the output of the following Python code?\n\nimport pandas as pd\n\ndd=   {'Jan':31,'Feb':28,'Mar':31,'Apr':30}\nrr=pd.Series(dd)\nprint(rr)",
+        "options": [
+            "Jan 31\nFeb 28\nMar 31\nApr 30\ndtype: int64",
+            "Jan  Feb  Mar  Apr\n31   28   31   30\ndtype: int64",
+            "Jan \u2013 31\nFeb \u2013 28\nMar \u2013 31\nApr \u2013 30\ndtype: int64",
+            "Jan   Feb   Mar   Apr\n|     |     |     |\n31    28    31    30\ndtype: int64"
+        ],
+        "answer": 0,
+        "explanation": "When a dictionary is passed to pd.Series(), the dictionary keys become index labels and the values become data values. Therefore, the output prints each key-value pair on separate lines followed by the data type."
+    },
+    {
+        "question": "With respect to databases, a row in a relation is also known as a/an ________.",
+        "options": [
+            "Attribute",
+            "Tuple",
+            "Field",
+            "Domain"
+        ],
+        "answer": 1,
+        "explanation": "In relational databases, a row is called a tuple."
+    },
+    {
+        "question": "Which command is used to display first three rows of a DataFrame DF?",
+        "options": [
+            "DF.head()",
+            "DF.header()",
+            "DF.head(3)",
+            "DF.Head(3)"
+        ],
+        "answer": 2,
+        "explanation": "head(3) displays the first three rows of a DataFrame."
+    },
+    {
+        "question": "Which Internet service is used for instant messaging?",
+        "options": [
+            "Chat",
+            "Email",
+            "WWW",
+            "Python"
+        ],
+        "answer": 0,
+        "explanation": "Chat services enable instant messaging between users over the Internet."
+    },
+    {
+        "question": "What is the output of \nSELECT INSTR('KNOWLEDGE','E');",
+        "options": [
+            "7",
+            "5",
+            "6",
+            "-6"
+        ],
+        "answer": 2,
+        "explanation": "INSTR() returns the position of first occurrence of substring. 'E' first appears at position 6."
+    },
+    {
+        "question": "Which of the following is not a feature of Open Source Software?",
+        "options": [
+            "It can be shared without licensing burden.",
+            "It is same as free software.",
+            "It can be downloaded on multiple devices.",
+            "Its source code is available for free distribution."
+        ],
+        "answer": 1,
+        "explanation": "Open source software provides source code access, but it is not necessarily the same as free software."
+    },
+    {
+        "question": "What is a common symptom of extended use of digital devices?",
+        "options": [
+            "Improved eyesight",
+            "Enhanced physical fitness",
+            "Eye strain",
+            "Increased muscle strength"
+        ],
+        "answer": 2,
+        "explanation": "Long use of screens can cause digital eye strain."
+    },
+    {
+        "question": "Assertion (A): Hacking is a cyber crime.\nReason (R): To avoid hacking, one should not share the password with anyone.",
+        "options": [
+            "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+            "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+            "Assertion (A) is true, but Reason (R) is false.",
+            "Assertion (A) is false, but Reason (R) is true."
+        ],
+        "answer": 1,
+        "explanation": "Hacking is indeed a cyber crime. Not sharing passwords helps prevent hacking, but it does not explain why hacking is classified as a cyber crime. Hence, both statements are true but the reason is not the correct explanation."
+    },
+    {
+        "question": "Assertion (A): The Pandas library in Python is primarily used for creating static, animated and interactive 2D plots or figures.\nReason (R): Data visualization can be achieved with the help of a variety of charts and plots, including static plots, animations, and interactive visualizations.",
+        "options": [
+            "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+            "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+            "Assertion (A) is true, but Reason (R) is false.",
+            "Assertion (A) is false, but Reason (R) is true."
+        ],
+        "answer": 3,
+        "explanation": "Pandas is primarily used for data manipulation and analysis, not for creating plots (that is mainly done using libraries like matplotlib). However, data visualization can indeed be achieved using various charts and plots, so the reason is true."
+    }
+]

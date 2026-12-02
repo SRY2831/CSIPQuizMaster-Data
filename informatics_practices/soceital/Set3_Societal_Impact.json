@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Which of the following best describes a digital footprint?",
+        "options": [
+            "A person's physical movement record",
+            "Data left behind from online activities",
+            "A computer virus",
+            "A hardware device"
+        ],
+        "answer": 1,
+        "explanation": "A digital footprint is the record of a person's activities and interactions on the internet."
+    },
+    {
+        "question": "Which action contributes to a digital footprint?",
+        "options": [
+            "Sending emails",
+            "Posting photos on social media",
+            "Browsing websites",
+            "All of the above"
+        ],
+        "answer": 3,
+        "explanation": "Any activity performed online leaves a digital footprint."
+    },
+    {
+        "question": "Which of the following is an example of good net etiquette?",
+        "options": [
+            "Using offensive language online",
+            "Respecting others' opinions online",
+            "Posting spam messages",
+            "Sharing false information"
+        ],
+        "answer": 1,
+        "explanation": "Good net etiquette involves respectful and responsible communication online."
+    },
+    {
+        "question": "Which of the following helps protect personal data online?",
+        "options": [
+            "Using strong passwords",
+            "Sharing passwords with friends",
+            "Using public computers for banking",
+            "Posting personal details online"
+        ],
+        "answer": 0,
+        "explanation": "Strong passwords improve security and protect personal data."
+    },
+    {
+        "question": "Which type of intellectual property protects inventions?",
+        "options": [
+            "Patent",
+            "Trademark",
+            "Copyright",
+            "License"
+        ],
+        "answer": 0,
+        "explanation": "A patent protects inventions and technological innovations."
+    },
+    {
+        "question": "Which intellectual property right protects brand names and logos?",
+        "options": [
+            "Patent",
+            "Trademark",
+            "Copyright",
+            "License"
+        ],
+        "answer": 1,
+        "explanation": "Trademarks protect logos, symbols, and brand names."
+    },
+    {
+        "question": "Which of the following is an example of plagiarism?",
+        "options": [
+            "Citing a source properly",
+            "Writing your own content",
+            "Copying text from a website without credit",
+            "Creating original work"
+        ],
+        "answer": 2,
+        "explanation": "Plagiarism occurs when someone presents others' work as their own."
+    },
+    {
+        "question": "Which type of software license allows users to view and modify source code?",
+        "options": [
+            "Proprietary license",
+            "Closed source license",
+            "Open source license",
+            "Trial license"
+        ],
+        "answer": 2,
+        "explanation": "Open source licenses allow access and modification of source code."
+    },
+    {
+        "question": "Which of the following is a feature of Free and Open Source Software (FOSS)?",
+        "options": [
+            "Source code is hidden",
+            "Users cannot modify it",
+            "Users can modify and distribute the code",
+            "Requires special hardware"
+        ],
+        "answer": 2,
+        "explanation": "FOSS allows users to access, modify, and distribute source code."
+    },
+    {
+        "question": "Which of the following is considered a cybercrime?",
+        "options": [
+            "Sending spam emails",
+            "Identity theft",
+            "Phishing attacks",
+            "All of the above"
+        ],
+        "answer": 3,
+        "explanation": "All listed activities are forms of cybercrime."
+    },
+    {
+        "question": "Hacking refers to:",
+        "options": [
+            "Authorized system testing",
+            "Unauthorized access to computer systems",
+            "Updating software",
+            "Sharing files online"
+        ],
+        "answer": 1,
+        "explanation": "Hacking involves gaining unauthorized access to systems or data."
+    },
+    {
+        "question": "Phishing attacks usually occur through:",
+        "options": [
+            "Fake emails or websites",
+            "Hardware malfunction",
+            "Computer keyboards",
+            "Printer devices"
+        ],
+        "answer": 0,
+        "explanation": "Phishing involves fraudulent emails or websites to steal information."
+    },
+    {
+        "question": "Cyber bullying refers to:",
+        "options": [
+            "Helping someone online",
+            "Online harassment using digital platforms",
+            "Sending emails",
+            "Downloading files"
+        ],
+        "answer": 1,
+        "explanation": "Cyber bullying involves harassment or intimidation through digital platforms."
+    },
+    {
+        "question": "The Indian law that deals with cybercrime is:",
+        "options": [
+            "Cyber Act 2005",
+            "IT Act 2000",
+            "Internet Law 2001",
+            "Digital Act 2010"
+        ],
+        "answer": 1,
+        "explanation": "The Information Technology Act 2000 addresses cybercrime and electronic commerce."
+    },
+    {
+        "question": "Which organization in India deals with cyber security incidents?",
+        "options": [
+            "CERT-In",
+            "NASA",
+            "WHO",
+            "UNESCO"
+        ],
+        "answer": 0,
+        "explanation": "CERT-In handles cybersecurity incidents in India."
+    },
+    {
+        "question": "Which of the following is an example of passive digital footprint?",
+        "options": [
+            "Posting on social media",
+            "Filling online forms",
+            "Websites tracking browsing activity",
+            "Uploading photos"
+        ],
+        "answer": 2,
+        "explanation": "Passive digital footprints are created automatically when websites track user activity."
+    },
+    {
+        "question": "Which practice helps maintain good online communication etiquette?",
+        "options": [
+            "Using polite language",
+            "Sending spam messages",
+            "Using abusive words",
+            "Sharing private messages publicly"
+        ],
+        "answer": 0,
+        "explanation": "Polite communication is part of good online etiquette."
+    },
+    {
+        "question": "Which type of software is distributed only with permission from the owner?",
+        "options": [
+            "Open source software",
+            "Proprietary software",
+            "Freeware",
+            "Public domain software"
+        ],
+        "answer": 1,
+        "explanation": "Proprietary software restricts access and modification of its source code."
+    },
+    {
+        "question": "Which of the following is an environmental hazard caused by e-waste?",
+        "options": [
+            "Water pollution",
+            "Soil contamination",
+            "Air pollution",
+            "All of the above"
+        ],
+        "answer": 3,
+        "explanation": "Improper disposal of e-waste causes multiple environmental hazards."
+    },
+    {
+        "question": "Which method helps manage e-waste effectively?",
+        "options": [
+            "Burning electronic waste",
+            "Dumping in landfills",
+            "Recycling electronic components",
+            "Throwing in rivers"
+        ],
+        "answer": 2,
+        "explanation": "Recycling electronic components helps reduce environmental impact."
+    }
+]

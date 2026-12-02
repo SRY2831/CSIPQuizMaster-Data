@@ -1,0 +1,222 @@
+[
+   {
+    "question": "State True or False:\nA cursor object is required to execute SQL commands in Python MySQL connectivity.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Cursor object is used to execute SQL queries and retrieve results."
+  },
+  {
+    "question": "State True or False:\nThe try block must always be followed by at least one except or finally block.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "A try block must have at least one except or finally clause."
+  },
+  {
+    "question": "Which Python module is commonly used to connect Python programs with a MySQL database?",
+    "options": [
+      "mysql.connector",
+      "mysql.connect",
+      "pymysql.connect",
+      "sql.connector"
+    ],
+    "answer": 0,
+    "explanation": "mysql.connector module is commonly used in Python to establish MySQL database connections."
+  },
+  {
+    "question": "Which function is used to establish a connection with a MySQL database in Python?",
+    "options": [
+      "open()",
+      "connect()",
+      "cursor()",
+      "execute()"
+    ],
+    "answer": 1,
+    "explanation": "connect() function is used to establish a connection with a MySQL database."
+  },
+  {
+    "question": "Which method of cursor is used to execute SQL SELECT statements?",
+    "options": [
+      "cursor()",
+      "execute()",
+      "commit()",
+      "fetchone()"
+    ],
+    "answer": 1,
+    "explanation": "execute() method runs SQL statements such as SELECT, INSERT, UPDATE, and DELETE."
+  },
+  {
+    "question": "Which method is used to retrieve multiple rows returned by a SELECT query?",
+    "options": [
+      "fetchone()",
+      "fetchall()",
+      "rowcount()",
+      "execute()"
+    ],
+    "answer": 1,
+    "explanation": "fetchall() retrieves all rows returned by the query."
+  },
+  {
+    "question": "Which method would you use to retrieve records one at a time from a query result?",
+    "options": [
+      "fetchall()",
+      "rowcount()",
+      "fetchone()",
+      "commit()"
+    ],
+    "answer": 2,
+    "explanation": "fetchone() retrieves one row at a time from the result set."
+  },
+  {
+    "question": "Which of the following SQL operations adds a new record to a table through Python?",
+    "options": [
+      "INSERT",
+      "UPDATE",
+      "DELETE",
+      "SELECT"
+    ],
+    "answer": 0,
+    "explanation": "INSERT statement is used to add new records into a table."
+  },
+  {
+    "question": "Which attribute of the cursor object tells how many rows were returned or affected by a query?",
+    "options": [
+      "rowcount",
+      "rows",
+      "fetchcount",
+      "countrows"
+    ],
+    "answer": 0,
+    "explanation": "rowcount attribute returns the number of rows affected by the last executed SQL statement."
+  },
+  {
+    "question": "Which SQL query is used to retrieve data from a table in a database?",
+    "options": [
+      "INSERT",
+      "DELETE",
+      "SELECT",
+      "UPDATE"
+    ],
+    "answer": 2,
+    "explanation": "SELECT statement retrieves data from database tables."
+  },
+  {
+    "question": "Which method should be used after executing INSERT, UPDATE or DELETE queries to make the changes permanent?",
+    "options": [
+      "execute()",
+      "fetchall()",
+      "commit()",
+      "cursor()"
+    ],
+    "answer": 2,
+    "explanation": "commit() saves the transaction permanently to the database."
+  },
+  {
+    "question": "Which block is used to place code that may raise an exception in Python?",
+    "options": [
+      "try",
+      "except",
+      "else",
+      "finally"
+    ],
+    "answer": 0,
+    "explanation": "The try block contains code that might cause an exception."
+  },
+  {
+    "question": "Which block is executed if no exception occurs in the try block?",
+    "options": [
+      "finally",
+      "except",
+      "else",
+      "commit"
+    ],
+    "answer": 2,
+    "explanation": "else block runs only when the try block executes successfully without errors."
+  },
+  {
+    "question": "Which clause is used to perform cleanup actions regardless of whether an exception occurs?",
+    "options": [
+      "else",
+      "finally",
+      "try",
+      "execute"
+    ],
+    "answer": 1,
+    "explanation": "finally block executes always and is typically used for cleanup actions."
+  },
+  {
+    "question": "Which SQL statement is used to remove all records from a table without deleting the table structure?",
+    "options": [
+      "DELETE",
+      "DROP",
+      "REMOVE",
+      "CLEAR"
+    ],
+    "answer": 0,
+    "explanation": "DELETE removes records from a table but keeps the table structure intact."
+  },
+  {
+    "question": "Which placeholder method can also be used instead of %s to insert values into SQL queries in Python?",
+    "options": [
+      "format()",
+      "replace()",
+      "insert()",
+      "values()"
+    ],
+    "answer": 0,
+    "explanation": "format() method can also be used to dynamically insert values into SQL queries."
+  },
+  {
+    "question": "Which of the following is a correct order of steps to interact with a MySQL database in Python?",
+    "options": [
+      "connect → cursor → execute → fetch",
+      "cursor → connect → execute → commit",
+      "execute → connect → cursor → fetch",
+      "fetch → execute → cursor → connect"
+    ],
+    "answer": 0,
+    "explanation": "Typical sequence: connect to database, create cursor, execute query, then fetch results."
+  },
+  {
+    "question": "Which SQL command is used to modify existing records in a table?",
+    "options": [
+      "ALTER",
+      "UPDATE",
+      "INSERT",
+      "DELETE"
+    ],
+    "answer": 1,
+    "explanation": "UPDATE command changes existing data in a table."
+  },
+  {
+    "question": "Assertion (A): Using try-except blocks helps prevent abrupt program termination.\nReason (R): Exceptions can be caught and handled gracefully using except blocks.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Exception handling allows programs to manage errors and continue execution."
+  },
+  {
+    "question": "Assertion (A): The commit() method is necessary after executing INSERT, UPDATE or DELETE queries.\nReason (R): Without commit(), the changes made in the database may not be saved permanently.",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "commit() confirms the transaction and saves the changes permanently."
+  }
+]

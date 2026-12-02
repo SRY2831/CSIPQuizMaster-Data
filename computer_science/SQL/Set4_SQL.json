@@ -1,0 +1,222 @@
+[
+  {
+    "question": "State True or False: If table A has 6 rows and table B has 5 rows, their Cartesian product will have 30 rows.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Rows multiply in Cartesian product: 6 \u00d7 5 = 30."
+  },
+{
+"question": "If a relation STUDENT has 4 attributes and 10 tuples, what will be its degree and cardinality respectively?",
+"options": [
+"10,4",
+"4,10",
+"14,10",
+"10,14"
+],
+"answer": 1,
+"explanation": "Degree refers to number of attributes (columns) and cardinality refers to number of tuples (rows)."
+},
+{
+"question": "Which SQL command is used to view the structure of an existing table?",
+"options": [
+"SHOW STRUCTURE",
+"DESCRIBE",
+"VIEW TABLE",
+"STRUCTURE"
+],
+"answer": 1,
+"explanation": "DESCRIBE table_name shows the structure of the table."
+},
+{
+"question": "Which SQL query will display all students whose marks are either 60, 70 or 80?",
+"options": [
+"SELECT * FROM student WHERE marks BETWEEN 60 AND 80;",
+"SELECT * FROM student WHERE marks IN (60,70,80);",
+"SELECT * FROM student WHERE marks LIKE (60,70,80);",
+"SELECT * FROM student WHERE marks = (60,70,80);"
+],
+"answer": 1,
+"explanation": "IN operator checks whether a value matches any value in a list."
+},
+{
+"question": "What will be the output of the query?\nSELECT SUM(salary) FROM employee;",
+"options": [
+"Total salary of all employees",
+"Highest salary",
+"Average salary",
+"Number of employees"
+],
+"answer": 0,
+"explanation": "SUM() calculates the total of numeric values."
+},
+{
+"question": "Assertion (A): A table can have only one primary key.\nReason (R): Primary key uniquely identifies each record in a table.",
+"options": [
+"Both A and R true and R explains A",
+"Both true but R not explanation",
+"A true but R false",
+"A false but R true"
+],
+"answer": 0,
+"explanation": "A primary key uniquely identifies records and therefore only one primary key can exist in a table."
+},
+{
+"question": "Which clause is used to rename a column in the output of an SQL query?",
+"options": [
+"AS",
+"ALIAS",
+"RENAME",
+"CHANGE"
+],
+"answer": 0,
+"explanation": "AS keyword assigns an alias to a column."
+},
+{
+"question": "Which SQL operator checks whether a value falls within a given range?",
+"options": [
+"IN",
+"BETWEEN",
+"LIKE",
+"ORDER"
+],
+"answer": 1,
+"explanation": "BETWEEN selects values within a specified range."
+},
+{
+"question": "Which SQL command is used to remove all records from a table but keep the table intact?",
+"options": [
+"DELETE",
+"REMOVE",
+"DROP",
+"ERASE"
+],
+"answer": 0,
+"explanation": "DELETE removes records while preserving table structure."
+},
+{
+"question": "Which SQL command will add a new column 'AGE' to the STUDENT table?",
+"options": [
+"ALTER TABLE STUDENT ADD AGE INT;",
+"UPDATE TABLE STUDENT ADD AGE;",
+"INSERT AGE INTO STUDENT;",
+"MODIFY TABLE STUDENT AGE;"
+],
+"answer": 0,
+"explanation": "ALTER TABLE is used to modify table structure."
+},
+{
+"question": "Which SQL clause is used to display only those records where AGE is greater than 18?",
+"options": [
+"ORDER BY",
+"WHERE",
+"HAVING",
+"GROUP BY"
+],
+"answer": 1,
+"explanation": "WHERE clause filters rows based on conditions."
+},
+{
+"question": "Which SQL function returns the smallest value from a column?",
+"options": [
+"LOW()",
+"MIN()",
+"SMALL()",
+"BOTTOM()"
+],
+"answer": 1,
+"explanation": "MIN() returns the smallest value."
+},
+{
+"question": "Fill in the blank:\n________ clause is used to group rows that have the same values in specified columns.",
+"options": [
+"ORDER BY",
+"GROUP BY",
+"WHERE",
+"DISTINCT"
+],
+"answer": 1,
+"explanation": "GROUP BY groups rows with identical values."
+},
+{
+"question": "Which SQL statement will remove the table structure and data permanently?",
+"options": [
+"DELETE TABLE",
+"REMOVE TABLE",
+"DROP TABLE",
+"CLEAR TABLE"
+],
+"answer": 2,
+"explanation": "DROP TABLE deletes both structure and data."
+},
+{
+"question": "Which keyword is used to eliminate duplicate rows from query results?",
+"options": [
+"UNIQUE",
+"DISTINCT",
+"SORT",
+"FILTER"
+],
+"answer": 1,
+"explanation": "DISTINCT removes duplicate records."
+},
+{
+"question": "Which SQL condition checks whether a column contains no value?",
+"options": [
+"= NULL",
+"IS NULL",
+"= EMPTY",
+"NULL VALUE"
+],
+"answer": 1,
+"explanation": "IS NULL checks for missing values."
+},
+{
+"question": "Which operator is used to combine multiple conditions where all conditions must be true?",
+"options": [
+"OR",
+"AND",
+"NOT",
+"BETWEEN"
+],
+"answer": 1,
+"explanation": "AND returns TRUE only if all conditions are true."
+},
+{
+"question": "What will be the result of the query?\nSELECT COUNT(*) FROM orders WHERE amount>500;",
+"options": [
+"Number of orders greater than 500",
+"Total amount greater than 500",
+"Average order value",
+"Maximum order value"
+],
+"answer": 0,
+"explanation": "COUNT(*) returns the number of rows satisfying the condition."
+},
+{
+"question": "Assertion (A): Foreign key creates a relationship between two tables.\nReason (R): Foreign key references the primary key of another table.",
+"options": [
+"Both A and R true and R explains A",
+"Both true but R not explanation",
+"A true but R false",
+"A false but R true"
+],
+"answer": 0,
+"explanation": "Foreign keys reference primary keys and establish relationships between tables."
+},
+  {
+    "question": "Assertion (A): We can retrieve records from more than one table in MYSQL.\nReason (R): Foreign key is used to establish a relationship between two tables.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are true, but retrieving from multiple tables can be done using JOIN irrespective of foreign keys."
+  }
+]

@@ -1,0 +1,222 @@
+[
+{
+"question": "What will be the output?\ns=\"python\"\nprint(s.capitalize())",
+"options": [
+"Python",
+"PYTHON",
+"python",
+"pYTHON"
+],
+"answer": 0,
+"explanation": "capitalize() converts the first character to uppercase."
+},
+{
+"question": "What will be the output?\ns=\"india is great\"\nprint(s.title())",
+"options": [
+"India Is Great",
+"INDIA IS GREAT",
+"India is great",
+"india Is Great"
+],
+"answer": 0,
+"explanation": "title() capitalizes the first letter of each word."
+},
+{
+"question": "What will be the output?\ns=\"coding\"\nprint(s.upper())",
+"options": [
+"CODING",
+"Coding",
+"coding",
+"error"
+],
+"answer": 0,
+"explanation": "upper() converts all characters to uppercase."
+},
+{
+"question": "What will be the output?\ns=\"banana\"\nprint(s.count('a'))",
+"options": [
+"2",
+"3",
+"4",
+"1"
+],
+"answer": 1,
+"explanation": "count() returns the number of occurrences."
+},
+{
+"question": "What will be the output?\ns=\"education\"\nprint(s.find('a'))",
+"options": [
+"2",
+"3",
+"4",
+"-1"
+],
+"answer": 3,
+"explanation": "find() returns -1 if substring is not found."
+},
+{
+"question": "What will be the output?\ns=\"computer\"\nprint(s.startswith(\"com\"))",
+"options": [
+"True",
+"False",
+"Error",
+"None"
+],
+"answer": 0,
+"explanation": "startswith() checks the beginning of the string."
+},
+{
+"question": "What will be the output?\ns=\"database\"\nprint(s.endswith(\"base\"))",
+"options": [
+"True",
+"False",
+"Error",
+"None"
+],
+"answer": 0,
+"explanation": "endswith() checks the ending substring."
+},
+{
+"question": "What will be the output?\ns=\"abc123\"\nprint(s.isalnum())",
+"options": [
+"True",
+"False",
+"Error",
+"None"
+],
+"answer": 0,
+"explanation": "isalnum() checks if string contains only letters and digits."
+},
+{
+"question": "What will be the output?\ns=\"Python\"\nprint(s.isalpha())",
+"options": [
+"True",
+"False",
+"Error",
+"None"
+],
+"answer": 0,
+"explanation": "isalpha() checks if all characters are alphabetic."
+},
+{
+"question": "What will be the output?\ns=\"12345\"\nprint(s.isdigit())",
+"options": [
+"True",
+"False",
+"Error",
+"None"
+],
+"answer": 0,
+"explanation": "isdigit() checks if all characters are digits."
+},
+{
+"question": "What will be the output?\ns=\"hello\"\nprint(s.islower())",
+"options": [
+"True",
+"False",
+"Error",
+"None"
+],
+"answer": 0,
+"explanation": "islower() returns True if all characters are lowercase."
+},
+{
+"question": "What will be the output?\ns=\"HELLO\"\nprint(s.isupper())",
+"options": [
+"True",
+"False",
+"Error",
+"None"
+],
+"answer": 0,
+"explanation": "isupper() returns True if all characters are uppercase."
+},
+{
+"question": "What will be the output?\ns=\"   python\"\nprint(s.lstrip())",
+"options": [
+"python",
+"   python",
+"python   ",
+"error"
+],
+"answer": 0,
+"explanation": "lstrip() removes leading spaces."
+},
+{
+"question": "What will be the output?\ns=\"python   \"\nprint(s.rstrip())",
+"options": [
+"python",
+"   python",
+"python   ",
+"error"
+],
+"answer": 0,
+"explanation": "rstrip() removes trailing spaces."
+},
+{
+"question": "What will be the output?\ns=\"  python  \"\nprint(s.strip())",
+"options": [
+"python",
+"  python",
+"python  ",
+"error"
+],
+"answer": 0,
+"explanation": "strip() removes spaces from both ends."
+},
+{
+"question": "What will be the output?\ns=\"apple\"\nprint(\"-\".join(s))",
+"options": [
+"a-p-p-l-e",
+"apple-",
+"a--p--p--l--e",
+"error"
+],
+"answer": 0,
+"explanation": "join() inserts '-' between characters."
+},
+{
+"question": "What will be the output?\ns=\"one,two,three\"\nprint(s.split(\",\"))",
+"options": [
+"[one,two,three]",
+"['one','two','three']",
+"(one,two,three)",
+"error"
+],
+"answer": 1,
+"explanation": "split(',') separates string into list."
+},
+{
+"question": "What will be the output?\ns=\"apple orange\"\nprint(s.partition(\" \"))",
+"options": [
+"('apple',' ','orange')",
+"['apple','orange']",
+"('apple','orange')",
+"error"
+],
+"answer": 0,
+"explanation": "partition() splits into tuple of three parts."
+},
+{
+"question": "What will be the output?\ns=\"hello world\"\nprint(s.replace(\"world\",\"python\"))",
+"options": [
+"hello python",
+"hello world",
+"python hello",
+"error"
+],
+"answer": 0,
+"explanation": "replace() substitutes substring."
+},
+{
+"question": "What will be the output?\ns=\"python\"\nfor i in s:\n print(i,end='-')",
+"options": [
+"p-y-t-h-o-n-",
+"python",
+"n-o-h-t-y-p",
+"error"
+],
+"answer": 0,
+"explanation": "Loop traverses each character in the string."
+}
+]

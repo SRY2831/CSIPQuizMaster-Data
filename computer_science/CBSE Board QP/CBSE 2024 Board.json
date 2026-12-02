@@ -1,0 +1,200 @@
+[
+  {
+    "question": "State if the following statement is True or False:\nWhile defining a function in Python, the positional parameters in the function header must always be written after the default parameters.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "In Python, positional parameters must appear before default parameters in a function definition."
+  },
+  {
+    "question": "The SELECT statement when combined with ___ clause returns records without repetition.",
+    "options": [
+      "DISTINCT",
+      "DESCRIBE",
+      "UNIQUE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "DISTINCT removes duplicate records from the result set."
+  },
+  {
+    "question": "What will be the output of the following statement?\nprint(16*5/4*2/5-8)",
+    "options": [
+      "-3.33",
+      "6.0",
+      "0.0",
+      "-13.33"
+    ],
+    "answer": 2,
+    "explanation": "Following operator precedence and left-to-right evaluation, the result becomes 0.0."
+  },
+  {
+    "question": "What possible output from the given options is expected when the following Python code is executed?\nimport random\nSignal=['RED','YELLOW','GREEN']\nfor K in range(2,0,-1):\n R=random.randrange(K)\n print(Signal[R],end='#')",
+    "options": [
+      "YELLOW # RED #",
+      "RED # GREEN #",
+      "GREEN # RED #",
+      "YELLOW # GREEN #"
+    ],
+    "answer": 0,
+    "explanation": "random.randrange(K) returns values within range 0 to K-1, producing the sequence YELLOW then RED."
+  },
+  {
+    "question": "In SQL, the aggregate function which will display the cardinality of the table is:__",
+    "options": [
+      "sum()",
+      "count(*)",
+      "avg()",
+      "sum(*)"
+    ],
+    "answer": 1,
+    "explanation": "COUNT(*) returns the total number of rows in a table."
+  },
+  {
+    "question": "Which protocol out of the following is used to send and receive emails over a computer network?",
+    "options": [
+      "PPP",
+      "HTTP",
+      "FTP",
+      "SMTP"
+    ],
+    "answer": 3,
+    "explanation": "SMTP (Simple Mail Transfer Protocol) is used for sending emails."
+  },
+  {
+    "question": "Identify the invalid Python statement from the following:",
+    "options": [
+      "d = dict()",
+      "e = {}",
+      "f = []",
+      "g = dict{}"
+    ],
+    "answer": 3,
+    "explanation": "dict{} is invalid syntax. Correct syntax is dict() or {}."
+  },
+  {
+    "question": "Consider the following code:\nmyStr=\"MISSISSIPPI\"\nprint(myStr[:4] + \"#\" + myStr[-5:])\nWhat will be the output?",
+    "options": [
+      "MISSI#SIPPI",
+      "MISS#SIPPI",
+      "MISS#IPPIS",
+      "MISSI#IPPIS"
+    ],
+    "answer": 1,
+    "explanation": "myStr[:4] gives MISS and myStr[-5:] gives SIPPI."
+  },
+  {
+    "question": "Identify the statement which will raise an error:",
+    "options": [
+      "print(\"A\"*3)",
+      "print(5*3)",
+      "print(\"15\" + 3)",
+      "print(\"15\" + \"13\")"
+    ],
+    "answer": 2,
+    "explanation": "Python cannot concatenate a string with an integer."
+  },
+  {
+    "question": "Select the correct output of the following code:\nevent=\"G20 Presidency@2023\"\nL=event.split(' ')\nprint(L[::-2])",
+    "options": [
+      "'G20'",
+      "['Presidency@2023']",
+      "['G20']",
+      "'Presidency@2023'"
+    ],
+    "answer": 1,
+    "explanation": "The string splits into ['G20','Presidency@2023'] and slicing with step -2 returns ['Presidency@2023']."
+  },
+  {
+    "question": "Which of the following options is the correct unit of measurement for network bandwidth?",
+    "options": [
+      "KB",
+      "Bit",
+      "Hz",
+      "Km"
+    ],
+    "answer": 2,
+    "explanation": "Bandwidth refers to frequency range measured in Hertz."
+  },
+  {
+    "question": "Observe the following Python code:\na=20\ndef convert(a):\n b=20\n a=a+b\nconvert(10)\nprint(a)\nWhat will be the output?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "The global variable a remains unchanged because the function parameter is local."
+  },
+  {
+    "question": "State whether the following statement is True or False:\nWhile handling exceptions in Python, name of the exception has to be compulsorily added with except clause.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "explanation": "except can be written without specifying the exception name."
+  },
+  {
+    "question": "Which of the following is not a DDL command in SQL?",
+    "options": [
+      "DROP",
+      "CREATE",
+      "UPDATE",
+      "ALTER"
+    ],
+    "answer": 2,
+    "explanation": "UPDATE is a DML command, not a DDL command."
+  },
+  {
+    "question": "Fill in the blank:\n___________ is a set of rules that needs to be followed by communicating parties in order to have reliable data communication over a network.",
+    "options": [
+      "Protocol",
+      "Topology",
+      "Bandwidth",
+      "Gateway"
+    ],
+    "answer": 0,
+    "explanation": "Protocol defines rules for communication between network devices."
+  },
+  {
+    "question": "Consider the following Python statement:\nF=open('CONTENT.TXT')\nWhich of the following is an invalid statement?",
+    "options": [
+      "F.seek(1,0)",
+      "F.seek(0,1)",
+      "F.seek(0,-1)",
+      "F.seek(0,2)"
+    ],
+    "answer": 2,
+    "explanation": "Negative values are not valid for the second argument(whence/reference_point) of seek()."
+  },
+  {
+    "question": "Assertion (A): CSV file is a human readable text file where each line has fields separated by commas.\nReason (R): writerow() method is used to write a single row in a CSV file.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are correct but the reason does not explain the assertion."
+  },
+  {
+    "question": "Assertion (A): The expression \"Hello\".sort() in Python will give an error.\nReason (R): sort() does not exist as a method for strings in Python.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Strings do not have a sort() method, so the expression raises an error."
+  }
+]

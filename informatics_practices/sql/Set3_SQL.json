@@ -1,0 +1,222 @@
+[
+    {
+        "question": "The HAVING clause can be used without a GROUP BY clause.",
+        "options": [
+            "True",
+            "False",
+            "Depends on SQL version",
+            "Cannot determine"
+        ],
+        "answer": 1,
+        "explanation": "HAVING is generally used with GROUP BY to filter grouped results."
+    },
+    {
+        "question": "Which SQL function returns the total number of rows?",
+        "options": [
+            "AVG()",
+            "SUM()",
+            "COUNT(*)",
+            "MAX()"
+        ],
+        "answer": 2,
+        "explanation": "COUNT(*) returns the number of rows."
+    },
+    {
+        "question": "In SQL, the function LENGTH('Database') returns:",
+        "options": [
+            "9",
+            "8",
+            "7",
+            "6"
+        ],
+        "answer": 1,
+        "explanation": "The word 'Database' has 8 characters."
+    },
+    {
+        "question": "What will be the output of SELECT DISTINCT(MARKS) FROM STUDENTS when Marks are (25,35,25,35,38)?",
+        "options": [
+            "25,35,25,35,38",
+            "25,25,35,35,38",
+            "25,35,38",
+            "25,35,25,35"
+        ],
+        "answer": 2,
+        "explanation": "DISTINCT removes duplicate values."
+    },
+    {
+        "question": "The JOIN clause in SQL is primarily used to:",
+        "options": [
+            "Filter records",
+            "Combine rows from multiple tables",
+            "Sort data",
+            "Aggregate data"
+        ],
+        "answer": 1,
+        "explanation": "JOIN combines data from related tables."
+    },
+    {
+        "question": "The purpose of DISTINCT clause in a SQL statement is to:",
+        "options": [
+            "Show all the rows in a column of table",
+            "Show all duplicate values in a column",
+            "Display all unique values in a column",
+            "Sort all the results based on a column"
+        ],
+        "answer": 2,
+        "explanation": "DISTINCT displays only unique records."
+    },
+    {
+        "question": "SQL function to find the lowest among a group of values is:",
+        "options": [
+            "minimum()",
+            "min()",
+            "low()",
+            "lowest()"
+        ],
+        "answer": 1,
+        "explanation": "MIN() function returns the smallest value from a set of values."
+    },
+    {
+        "question": "If a column Fee contains (75, NULL, NULL, 100, 200), what is the output of SELECT COUNT(Fee) FROM emp;",
+        "options": [
+            "5",
+            "2",
+            "3",
+            "Output cannot be predicted"
+        ],
+        "answer": 2,
+        "explanation": "COUNT(column) ignores NULL values, so only 3 non-NULL values are counted."
+    },
+    {
+        "question": "Assertion: SUM() is an aggregate function. Reason: Multiple row functions work on a group of rows and return a single result.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "SUM() aggregates multiple rows into a single value, correctly explained by the reason."
+    },
+    {
+        "question": "In column Margin contains the data set (4, NULL, NULL, 12). What will be the output of SELECT AVG(Margin) FROM SHOP;",
+        "options": [
+            "4.0",
+            "8.0",
+            "16.0",
+            "12.0"
+        ],
+        "answer": 1,
+        "explanation": "AVG() ignores NULL values, so average of 4 and 12 is (4+12)/2 = 8.0."
+    },
+    {
+        "question": "In SQL, the HAVING clause is used to filter data on groups formed by GROUP BY clause.",
+        "options": [
+            "True",
+            "False",
+          "",
+          ""
+        ],
+        "answer": 0,
+        "explanation": "HAVING filters grouped records after GROUP BY is applied."
+    },
+    {
+        "question": "Which one of the following is a string function?",
+        "options": [
+            "COUNT()",
+            "SUBSTR()",
+            "MOD()",
+            "MAX()"
+        ],
+        "answer": 1,
+        "explanation": "SUBSTR() is used to extract part of a string."
+    },
+    {
+        "question": "Assertion: SELECT INSTR('Python Program','thon') gives output 2. Reason: INSTR() returns position of first occurrence of substring.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 3,
+        "explanation": "INSTR returns position 3, not 2; reason is correct but assertion is false."
+    },
+    {
+        "question": "The purpose of the GROUP BY clause in a SQL statement is to:",
+        "options": [
+            "Filter rows based on a condition",
+            "Group rows that have the same values in specified columns",
+            "Sort the result based on a column",
+            "Specify the columns to be displayed"
+        ],
+        "answer": 1,
+        "explanation": "GROUP BY groups rows that share common values in specified columns."
+    },
+    {
+        "question": "Which SQL query retrieves rows where the email column contains NULL values?",
+        "options": [
+            "SELECT * FROM customers WHERE email = NULL;",
+            "SELECT * FROM customers WHERE email IS NOT NULL;",
+            "SELECT * FROM customers WHERE ISNULL(email);",
+            "SELECT * FROM customers WHERE email IS NULL;"
+        ],
+        "answer": 3,
+        "explanation": "IS NULL is used to check NULL values in SQL."
+    },
+    {
+        "question": "In SQL, the DELETE command removes rows along with the table structure.",
+        "options": [
+            "True",
+            "False",
+          "",
+          ""
+        ],
+        "answer": 1,
+        "explanation": "DELETE removes rows but not the table structure."
+    },
+    {
+        "question": "The query SELECT department, SUM(salary) FROM employees ______ department;",
+        "options": [
+            "GROUP BY",
+            "ORDER BY",
+            "HAVING",
+            "WHERE"
+        ],
+        "answer": 0,
+        "explanation": "GROUP BY is required when using aggregate functions with columns."
+    },
+    {
+        "question": "Assertion: CREATE TABLE is used to add new rows to an existing table. Reason: CREATE TABLE defines the structure of a new table.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 3,
+        "explanation": "CREATE TABLE does not add rows; it defines a new table structure."
+    },
+    {
+        "question": "What will be the output of the SQL query: SELECT MOD(5,15);",
+        "options": [
+            "10",
+            "3",
+            "0",
+            "5"
+        ],
+        "answer": 3,
+        "explanation": "MOD(5,15) returns the remainder when 5 is divided by 15, which is 5."
+    },
+    {
+        "question": "Which aggregate function returns the average of values in a MySQL column?",
+        "options": [
+            "AVG(Column)",
+            "AVERAGE(Column)",
+            "MEAN(Column)",
+            "TOTAL(Column)"
+        ],
+        "answer": 0,
+        "explanation": "AVG() calculates the average of column values."
+    }
+]

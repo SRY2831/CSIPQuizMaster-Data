@@ -1,0 +1,222 @@
+[
+    {
+        "question": "A DataFrame can be thought of as a group of multiple Series objects.",
+        "options": [
+            "True",
+            "False",
+            "Depends on data",
+            "None of these"
+        ],
+        "answer": 0,
+        "explanation": "A DataFrame is a two-dimensional structure made up of multiple Series sharing the same index."
+    },
+    {
+        "question": "Assertion: The loc[] method is used for label-based indexing in Pandas.\nReason: iloc[] is used for integer-based indexing.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "loc[] and iloc[] serve different indexing purposes; both statements are correct and related."
+    },
+    {
+        "question": "In a DataFrame, each column can be of a different data type.",
+        "options": [
+            "True",
+            "False",
+            "Depends on index",
+            "Depends on rows"
+        ],
+        "answer": 0,
+        "explanation": "Each column in a Pandas DataFrame can store a different data type."
+    },
+    {
+        "question": "Which method is used for label-based indexing in Pandas?",
+        "options": [
+            "iloc[]",
+            "loc[]",
+            "ix[]",
+            "index[]"
+        ],
+        "answer": 1,
+        "explanation": "loc[] is used for label-based row and column selection."
+    },
+    {
+        "question": "Assertion: loc() is used for label-based indexing in Pandas.\nReason: iloc() cannot work with custom indices.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 2,
+        "explanation": "loc() is label-based, but iloc() works only with integer positions; the reason is false."
+    },
+    {
+        "question": "Which attribute of a DataFrame gives the number of rows and columns?",
+        "options": [
+            "df.size",
+            "df.count()",
+            "df.shape",
+            "df.ndim"
+        ],
+        "answer": 2,
+        "explanation": "df.shape returns a tuple representing (rows, columns)."
+    },
+    {
+        "question": "Which statement correctly exports a DataFrame named marks to a CSV file without index?",
+        "options": [
+            "marks.to_csv(\"marks.csv\")",
+            "marks.to_csv(\"marks.csv\", index=False)",
+            "marks.save_csv(\"marks.csv\")",
+            "marks.export_csv(\"marks.csv\", index=False)"
+        ],
+        "answer": 1,
+        "explanation": "index=False prevents writing row indices into the CSV file."
+    },
+    {
+        "question": "If df is a DataFrame, what does df.head() return by default?",
+        "options": [
+            "Last 5 rows",
+            "First 4 rows",
+            "First 5 columns",
+            "First 5 rows"
+        ],
+        "answer": 3,
+        "explanation": "df.head() returns the first five rows by default."
+    },
+    {
+        "question": "If a DataFrame has 10 rows and 4 columns, what is the value of df.size?",
+        "options": [
+            "10",
+            "4",
+            "40",
+            "(10, 4)"
+        ],
+        "answer": 2,
+        "explanation": "df.size returns total elements = rows × columns."
+    },
+    {
+        "question": "Which Python statement selects a column column_name from DataFrame df?",
+        "options": [
+            "df.getcolumn('column_name')",
+            "df['column_name']",
+            "df.select('column_name')",
+            "df(column_name)"
+        ],
+        "answer": 1,
+        "explanation": "Square-bracket notation is used to access DataFrame columns."
+    },
+    {
+        "question": "Which statement correctly reads a CSV file into a DataFrame df?",
+        "options": [
+            "df.read_csv(file)",
+            "file.read_csv(df)",
+            "df = pandas.read(file)",
+            "df = pandas.read_csv(file)"
+        ],
+        "answer": 3,
+        "explanation": "read_csv() is a Pandas function used to load CSV files."
+    },
+    {
+        "question": "Assertion: To use Pandas library, it must be imported.\nReason: Only alias allowed is pd.",
+        "options": [
+            "Both true and R explains A",
+            "Both true but R does not explain A",
+            "A true, R false",
+            "A false, R true"
+        ],
+        "answer": 2,
+        "explanation": "Pandas must be imported, but alias name is not restricted to pd."
+    },
+    {
+        "question": "Which Python statement is used to write a DataFrame to a CSV file?",
+        "options": [
+            "df.write_csv()",
+            "df.export()",
+            "df.to_csv()",
+            "df.save_csv()"
+        ],
+        "answer": 2,
+        "explanation": "to_csv() writes DataFrame data into a CSV file."
+    },
+    {
+        "question": "Which function displays the first five rows of a DataFrame by default?",
+        "options": [
+            "head()",
+            "tail()",
+            "top()",
+            "first()"
+        ],
+        "answer": 0,
+        "explanation": "head() displays the first five rows by default."
+    },
+    {
+        "question": "Which function displays the last five rows of a DataFrame by default?",
+        "options": [
+            "head()",
+            "tail()",
+            "bottom()",
+            "end()"
+        ],
+        "answer": 1,
+        "explanation": "tail() displays the last five rows by default."
+    },
+    {
+        "question": "Which method is used to delete rows or columns from a DataFrame?",
+        "options": [
+            "remove()",
+            "delete()",
+            "drop()",
+            "clear()"
+        ],
+        "answer": 2,
+        "explanation": "drop() is used to remove rows or columns from a DataFrame."
+    },
+    {
+        "question": "Which function is used to rename rows or columns in a DataFrame?",
+        "options": [
+            "reindex()",
+            "rename()",
+            "set_index()",
+            "change()"
+        ],
+        "answer": 1,
+        "explanation": "rename() is used to rename row or column labels."
+    },
+    {
+        "question": "Which Pandas method selects rows using label-based indexing?",
+        "options": [
+            "iloc[]",
+            "loc[]",
+            "at[]",
+            "Both b and c"
+        ],
+        "answer": 3,
+        "explanation": "loc[] and at[] are label-based indexing methods."
+    },
+    {
+        "question": "Which Pandas method selects rows using integer-position indexing?",
+        "options": [
+            "loc[]",
+            "iloc[]",
+            "at[]",
+            "ix[]"
+        ],
+        "answer": 1,
+        "explanation": "iloc[] is used for integer-position based indexing."
+    },
+    {
+        "question": "Which of the following functions returns the number of rows in a DataFrame?",
+        "options": [
+            "find()",
+            "count()",
+            "len()",
+            "None of these"
+        ],
+        "answer": 2,
+        "explanation": "len() returns the number of rows in a DataFrame."
+    }
+]

@@ -1,0 +1,200 @@
+[
+    {
+        "question": "Which of the following topologies is very efficient and all nodes are connected to a central hub?",
+        "options": [
+            "Star",
+            "Tree",
+            "Bus",
+            "Ring"
+        ],
+        "answer": 0,
+        "explanation": "In Star topology, all nodes are connected to a central hub making it efficient and easy to manage."
+    },
+    {
+        "question": "Ramandeep is a young woman with great aspirations and has a good team of like-minded people. She along with her team members started a company to sell handicrafts online and also designed a logo for their company. What type of intellectual property does this logo represent?",
+        "options": [
+            "Patents",
+            "Copyright",
+            "Design",
+            "Trademark"
+        ],
+        "answer": 3,
+        "explanation": "A Trademark is a unique symbol, word, logo, or design used to represent a company or product and distinguish it from others in the market."
+    },
+    {
+        "question": "Which of the following is a type of cybercrime where objectionable and demeaning comments are posted on social media platform about a person, such that he/she is mentally harassed ?",
+        "options": [
+            "Phishing",
+            "Hacking",
+            "Cyber bullying",
+            "Identity Theft"
+        ],
+        "answer": 2,
+        "explanation": "Cyber bullying involves posting objectionable or demeaning comments online to harass someone."
+    },
+    {
+        "question": "Which of the following is the correct output of the following SQL command? \nSELECT ROUND (7876.4568, 2) ;",
+        "options": [
+            "7876.46",
+            "7876.45",
+            "7900",
+            "7900.4568"
+        ],
+        "answer": 0,
+        "explanation": "ROUND(7876.4568,2) rounds the number to two decimal places resulting in 7876.46."
+    },
+    {
+        "question": "Aggregate functions are also known as:",
+        "options": [
+            "Scalar Functions",
+            "Single Row Functions",
+            "Multiple Row Functions",
+            "Hybrid Functions"
+        ],
+        "answer": 2,
+        "explanation": "Aggregate functions operate on multiple rows and return a single result, hence called Multiple Row Functions."
+    },
+    {
+        "question": "Primary law in India for matters related to e-commerce and cyber crime is :",
+        "options": [
+            "IT Act 1995",
+            "IT Act 2000",
+            "IT Act 1998",
+            "IT Act 2010"
+        ],
+        "answer": 1,
+        "explanation": "The IT Act 2000 is the primary law in India dealing with cyber crime and e-commerce."
+    },
+    {
+        "question": "Ravisha has stored the records of all students of her class in a MYSQL table. Suggest a suitable SQL clause that she should use to display the names of students in alphabetical order.",
+        "options": [
+            "SORT BY",
+            "ALIGN BY",
+            "GROUP BY",
+            "ORDER BY"
+        ],
+        "answer": 3,
+        "explanation": "ORDER BY clause is used to sort records in ascending or descending order."
+    },
+    {
+        "question": "To remove the leading and trailing space from data values in a column of MySql Table, we use",
+        "options": [
+            "Left( )",
+            "Right( )",
+            "Trim( )",
+            "Ltrim( )"
+        ],
+        "answer": 2,
+        "explanation": "TRIM() removes both leading and trailing spaces from a string."
+    },
+    {
+        "question": "If the substring is not present in a string, the INSTR() returns:",
+        "options": [
+            "\u2013 1",
+            "1",
+            "NULL",
+            "0"
+        ],
+        "answer": 3,
+        "explanation": "INSTR() returns 0 when the substring is not found."
+    },
+    {
+        "question": "What will be the output of the following code ?\nimport pandas as pd\nmyser = pd.Series([0,0,0])\nprint(myser)",
+        "options": [
+            "0  0\n0  0\n0  0",
+            "0  1\n0  1\n0  2",
+            "0  0\n1  0\n2  0",
+            "0  0\n1  1\n2  2"
+        ],
+        "answer": 2,
+        "explanation": "The Series prints index and corresponding values: 0 0, 1 0, 2 0."
+    },
+    {
+        "question": "Which of the following is a two-dimensional labelled data structure of Python ?",
+        "options": [
+            "Relation",
+            "Dataframe",
+            "Series",
+            "Square"
+        ],
+        "answer": 1,
+        "explanation": "DataFrame is a two-dimensional labeled data structure in Pandas."
+    },
+    {
+        "question": "To compare data values of commission earned by salesmen over a year, which of the following type of graph should preferably be used ?",
+        "options": [
+            "line",
+            "area",
+            "bar",
+            "scatter"
+        ],
+        "answer": 0,
+        "explanation": "Line graph is commonly used to compare data values over a period of time."
+    },
+    {
+        "question": "Which of the following is not a web browser ?",
+        "options": [
+            "Opera",
+            "Google Chrome",
+            "Linux",
+            "Mozilla Firefox"
+        ],
+        "answer": 2,
+        "explanation": "Linux is an operating system, not a web browser."
+    },
+    {
+        "question": "Which of the following is not a valid aggregate function in MYSQL ?",
+        "options": [
+            "COUNT( )",
+            "SUM( )",
+            "MAX( )",
+            "LEN( )"
+        ],
+        "answer": 3,
+        "explanation": "LEN() is not a valid aggregate function in MySQL."
+    },
+    {
+        "question": "The digital footprint that we leave online unintentionally is called",
+        "options": [
+            "Active digital footprint",
+            "Passive digital footprint",
+            "True digital footprint",
+            "False digital footprint"
+        ],
+        "answer": 1,
+        "explanation": "Passive digital footprint refers to data left unintentionally online."
+    },
+    {
+        "question": "E-waste is responsible for the degradation of our environment if not properly treated or disposed of. Some of the feasible methods of e-waste management are reduce,___and recycle.",
+        "options": [
+            "reuse",
+            "recheck",
+            "resubmit",
+            "regular"
+        ],
+        "answer": 0,
+        "explanation": "The 3R principle is Reduce, Reuse and Recycle."
+    },
+    {
+        "question": "Assertion (A) : A static webpage does not change for each person visiting the web page. Reason (R) : When a web server receives a request for a dynamic web page, it locates and updates the page and sends it to the browser of the client.",
+        "options": [
+            "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+            "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+            "(A) is true and (R) is false.",
+            "(A) is false but (R) is true."
+        ],
+        "answer": 1,
+        "explanation": "Both statements are true but the reason does not correctly explain the assertion."
+    },
+    {
+        "question": "Assertion (A) : The output of addition of two series will be NaN, if one of the elements or both the elements have no value(s). Reason (R) : While performing mathematical operations on a series, by default all missing values are filled in with 0.",
+        "options": [
+            "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+            "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+            "(A) is true and (R) is false.",
+            "(A) is false but (R) is true."
+        ],
+        "answer": 2,
+        "explanation": "Assertion is true because missing values produce NaN. Reason is false since missing values are not filled with 0 by default."
+    }
+]

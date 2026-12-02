@@ -1,0 +1,222 @@
+[
+  {
+    "question": "Evaluate the expression:\n7<4 or 6>3 and not 10==10 or 17>4",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "Operator precedence evaluates the expression to True."
+  },
+  {
+    "question": "Which of the following is an example of an identity operator in Python?",
+    "options": [
+      "is",
+      "on",
+      "in",
+      "not in"
+    ],
+    "answer": 0,
+    "explanation": "The identity operators in Python are 'is' and 'is not'."
+  },
+  {
+    "question": "What will the following expression evaluate to?\nprint(6/3 + 4**3//8 - 4)",
+    "options": [
+      "6.5",
+      "4.0",
+      "6.0",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Evaluation gives 6.0 after applying operator precedence."
+  },
+  {
+    "question": "What will be the output of the following statement?\nprint(16*5/4*2/5-8)",
+    "options": [
+      "-3.33",
+      "6.0",
+      "0.0",
+      "-13.33"
+    ],
+    "answer": 2,
+    "explanation": "Following operator precedence and left-to-right evaluation, the result becomes 0.0."
+  },
+  {
+    "question": "Identify the invalid Python statement from the following:",
+    "options": [
+      "d = dict()",
+      "e = {}",
+      "f = []",
+      "g = dict{}"
+    ],
+    "answer": 3,
+    "explanation": "dict{} is invalid syntax. Correct syntax is dict() or {}."
+  },
+  {
+    "question": "Identify the statement which will raise an error:",
+    "options": [
+      "print(\"A\"*3)",
+      "print(5*3)",
+      "print(\"15\" + 3)",
+      "print(\"15\" + \"13\")"
+    ],
+    "answer": 2,
+    "explanation": "Python cannot concatenate a string with an integer."
+  },
+  {
+    "question": "What will be the output of the following statement?\nprint(6+5/4**2//5+8)",
+    "options": [
+      "-14.0",
+      "14.0",
+      "14",
+      "-14"
+    ],
+    "answer": 1,
+    "explanation": "Operator precedence gives 14.0 as the final result."
+  },
+  {
+    "question": "Identify the valid Python identifier from the following:",
+    "options": [
+      "2user",
+      "user@2",
+      "user_2",
+      "user 2"
+    ],
+    "answer": 2,
+    "explanation": "Identifiers cannot start with digits or contain spaces or special characters except underscore."
+  },
+  {
+    "question": "For the following Python statement:\nN = (25)\nWhat shall be the type of N?",
+    "options": [
+      "Integer",
+      "String",
+      "Tuple",
+      "List"
+    ],
+    "answer": 0,
+    "explanation": "(25) is treated as integer; a tuple requires a comma like (25,)."
+  },
+  {
+    "question": "What will be the output of the following statement?\nprint(14%3**2*4)",
+    "options": [
+      "16",
+      "64",
+      "20",
+      "256"
+    ],
+    "answer": 2,
+    "explanation": "Exponent is evaluated first: 3**2=9. Then 14%9=5. Finally 5*4=20."
+  },
+  {
+    "question": "Which of the following is the correct identifier?",
+    "options": [
+      "global",
+      "Break",
+      "def",
+      "with"
+    ],
+    "answer": 1,
+    "explanation": "Python keywords like global, def, and with cannot be used as identifiers. 'Break' is valid because Python break keyword is in lowercase (break)."
+  },
+  {
+    "question": "Identify the invalid Python statement out of the following options:",
+    "options": [
+      "print(\"A\",10,end=\"*\")",
+      "print(\"A\",sep=\"*\",10)",
+      "print(\"A\",10,sep=\"*\")",
+      "print(\"A\"*10)"
+    ],
+    "answer": 1,
+    "explanation": "Keyword arguments like sep must appear after positional arguments, so this syntax is invalid."
+  },
+  {
+    "question": "Which operator evaluates to True if two variables point to the same memory location?",
+    "options": [
+      "is",
+      "is not",
+      "and",
+      "or"
+    ],
+    "answer": 0,
+    "explanation": "The 'is' operator checks identity (same memory location)."
+  },
+  {
+    "question": "Which step of problem solving involves breaking a large problem into smaller manageable parts?",
+    "options": [
+      "Coding",
+      "Decomposition",
+      "Debugging",
+      "Testing"
+    ],
+    "answer": 1,
+    "explanation": "Decomposition divides a complex problem into smaller sub-problems."
+  },
+  {
+    "question": "Which of the following is a graphical representation of an algorithm?",
+    "options": [
+      "Pseudocode",
+      "Flowchart",
+      "Program",
+      "Compiler"
+    ],
+    "answer": 1,
+    "explanation": "Flowcharts visually represent algorithms using symbols and arrows."
+  },
+  {
+    "question": "Which execution mode allows Python statements to be executed one by one immediately?",
+    "options": [
+      "Script Mode",
+      "Interactive Mode",
+      "Compile Mode",
+      "Batch Mode"
+    ],
+    "answer": 1,
+    "explanation": "Interactive mode executes Python commands line by line."
+  },
+  {
+    "question": "Which of the following best describes an l-value in Python?",
+    "options": [
+      "A value assigned to a variable",
+      "A variable that can appear on the left side of assignment",
+      "An operator",
+      "A constant value"
+    ],
+    "answer": 1,
+    "explanation": "An l-value refers to a variable that can appear on the left side of an assignment."
+  },
+  {
+    "question": "Which type of error occurs due to incorrect indentation or missing colon in Python code?",
+    "options": [
+      "Logical Error",
+      "Runtime Error",
+      "Syntax Error",
+      "Arithmetic Error"
+    ],
+    "answer": 2,
+    "explanation": "Syntax errors occur when the Python grammar rules are violated."
+  },
+  {
+    "question": "What will be the output of the following Python code?\nprint(int(5.8))",
+    "options": [
+      "5.8",
+      "6",
+      "5",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "Explicit type conversion using int() removes the decimal part."
+  },
+  {
+    "question": "Which of the following statements is used to skip the remaining statements in a loop iteration and move to the next iteration?",
+    "options": [
+      "break",
+      "continue",
+      "pass",
+      "exit"
+    ],
+    "answer": 1,
+    "explanation": "continue skips the remaining loop body and proceeds with the next iteration."
+  }
+]

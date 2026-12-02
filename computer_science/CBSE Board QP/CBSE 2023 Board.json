@@ -1,0 +1,200 @@
+[
+  {
+    "question": "State True or False:\nIdentifiers are names used to identify a variable or function in a program.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Identifiers are names used to represent variables, functions, classes, or objects in Python."
+  },
+  {
+    "question": "Which of the following is a valid keyword in Python?",
+    "options": [
+      "false",
+      "return",
+      "non_local",
+      "none"
+    ],
+    "answer": 1,
+    "explanation": "return is a valid Python keyword used to exit a function and optionally return a value."
+  },
+  {
+    "question": "Given the tuple:\nTup=(10,20,30,50)\nWhich of the following statements will result in an error?",
+    "options": [
+      "print(Tup[0])",
+      "Tup.insert(2,3)",
+      "print(Tup[1:2])",
+      "print(len(Tup))"
+    ],
+    "answer": 1,
+    "explanation": "Tuples are immutable and do not support insert() method."
+  },
+  {
+    "question": "Consider the expression:\n5<10 and 12>7 or not 7>4\nWhat will be the output?",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "The logical evaluation results in True."
+  },
+  {
+    "question": "Select the correct output of the code:\nS=\"Amrit Mahotsav @ 75\"\nA=S.partition(\" \")\nprint(A)",
+    "options": [
+      "('Amrit Mahotsav','@','75')",
+      "['Amrit','Mahotsav','@','75']",
+      "('Amrit','Mahotsav @ 75')",
+      "('Amrit','', 'Mahotsav @ 75')"
+    ],
+    "answer": 3,
+    "explanation": "partition(' ') splits at the first occurrence of space and returns ('Amrit',' ','Mahotsav @ 75')."
+  },
+  {
+    "question": "Which of the following mode keeps the file offset position at the end of the file?",
+    "options": [
+      "r+",
+      "r",
+      "w",
+      "a"
+    ],
+    "answer": 3,
+    "explanation": "Append mode (a) opens the file with the pointer positioned at the end."
+  },
+  {
+    "question": "Fill in the blank:\n________ function is used to arrange the elements of a list in ascending order.",
+    "options": [
+      "sort()",
+      "arrange()",
+      "ascending()",
+      "asort()"
+    ],
+    "answer": 0,
+    "explanation": "sort() method arranges list elements in ascending order by default."
+  },
+  {
+    "question": "Which of the following operators will return either True or False?",
+    "options": [
+      "+=",
+      "!=",
+      "=",
+      "*="
+    ],
+    "answer": 1,
+    "explanation": "!= is a comparison operator and returns True or False."
+  },
+  {
+    "question": "Which statement(s) would give an error after executing the following code?\nStud={\"Murugan\":100,\"Mithu\":95}\nprint(Stud[95])\nStud[\"Murugan\"]=99\nprint(Stud.pop())\nprint(Stud)",
+    "options": [
+      "Statement 2",
+      "Statement 3",
+      "Statement 4",
+      "Statements 2 and 4"
+    ],
+    "answer": 0,
+    "explanation": "Stud[95] causes a KeyError because 95 is not a key in the dictionary."
+  },
+  {
+    "question": "Fill in the blank:\n________ is the number of tuples in a relation.",
+    "options": [
+      "Attribute",
+      "Degree",
+      "Domain",
+      "Cardinality"
+    ],
+    "answer": 3,
+    "explanation": "Cardinality refers to the number of rows (tuples) in a table."
+  },
+  {
+    "question": "The syntax of seek() is file_object.seek(offset[,reference_point]). What is the default value of reference_point?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Default reference point is 0 (beginning of the file)."
+  },
+  {
+    "question": "Fill in the blank:\n________ clause is used with SELECT statement to display data in sorted order.",
+    "options": [
+      "WHERE",
+      "ORDER BY",
+      "HAVING",
+      "DISTINCT"
+    ],
+    "answer": 1,
+    "explanation": "ORDER BY sorts query results based on a column."
+  },
+  {
+    "question": "________ is used for point-to-point communication such as radar and satellite.",
+    "options": [
+      "Infrared waves",
+      "Bluetooth",
+      "Microwaves",
+      "Radiowaves"
+    ],
+    "answer": 2,
+    "explanation": "Microwaves are commonly used in satellite and radar communication."
+  },
+  {
+    "question": "What will be the output of the expression?\nprint(4+3*5/3-5%2)",
+    "options": [
+      "8.5",
+      "8.0",
+      "10.2",
+      "10.0"
+    ],
+    "answer": 1,
+    "explanation": "Evaluating with precedence gives result 8.0."
+  },
+  {
+    "question": "Which function returns the sum of all elements of a list?",
+    "options": [
+      "count()",
+      "sum()",
+      "total()",
+      "add()"
+    ],
+    "answer": 1,
+    "explanation": "sum() returns the total of all numeric elements in a list."
+  },
+  {
+    "question": "fetchall() method fetches all rows in a result set and returns a:",
+    "options": [
+      "Tuple of lists",
+      "List of tuples",
+      "List of strings",
+      "Tuple of strings"
+    ],
+    "answer": 1,
+    "explanation": "fetchall() returns all rows as a list of tuples."
+  },
+  {
+    "question": "Assertion (A): To use a function from a module, we must import the module.\nReason (R): import statement can be written anywhere before using the module.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are true, but the reason does not explain the assertion."
+  },
+  {
+    "question": "Assertion (A): A stack is a LIFO structure.\nReason (R): Any new element pushed into the stack always gets positioned after the last existing element.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 2,
+    "explanation": "Stack follows LIFO, but the reason does not correctly explain the concept."
+  }
+]

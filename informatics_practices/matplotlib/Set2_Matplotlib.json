@@ -1,0 +1,222 @@
+[
+{
+"question": "Which type of plot is most suitable to represent continuous data trends?",
+"options": [
+"Line plot",
+"Bar graph",
+"Histogram",
+"Scatter plot"
+],
+"answer": 0,
+"explanation": "Line plots are best for showing trends or changes in data over time."
+},
+{
+"question": "What will be the output of the following code?\nimport matplotlib.pyplot as plt\nx=[1,2,3]\ny=[2,4,6]\nplt.plot(x,y)\nplt.show()",
+"options": [
+"A histogram",
+"A line graph",
+"A bar graph",
+"An error"
+],
+"answer": 1,
+"explanation": "plot() draws a line graph by default."
+},
+{
+"question": "Which plot is commonly used to compare quantities among different categories?",
+"options": [
+"Histogram",
+"Line plot",
+"Bar graph",
+"Pie chart"
+],
+"answer": 2,
+"explanation": "Bar graphs are used to compare values across categories."
+},
+{
+"question": "What will be the output of the following code?\nimport matplotlib.pyplot as plt\nplt.bar([1,2,3],[4,5,6])\nplt.show()",
+"options": [
+"Histogram",
+"Bar graph",
+"Line plot",
+"Error"
+],
+"answer": 1,
+"explanation": "bar() creates a bar graph."
+},
+{
+"question": "A histogram is mainly used to:",
+"options": [
+"Compare categories",
+"Show frequency distribution of data",
+"Plot trends over time",
+"Store numeric values"
+],
+"answer": 1,
+"explanation": "Histograms display frequency distribution of numerical data."
+},
+{
+"question": "Which function draws a histogram in Matplotlib?",
+"options": [
+"plt.bar()",
+"plt.plot()",
+"plt.hist()",
+"plt.graph()"
+],
+"answer": 2,
+"explanation": "hist() function draws a histogram."
+},
+{
+"question": "What will be the output of the following code?\nimport matplotlib.pyplot as plt\ndata=[1,2,2,3,3,3]\nplt.hist(data)\nplt.show()",
+"options": [
+"Line plot",
+"Bar chart",
+"Histogram",
+"Error"
+],
+"answer": 2,
+"explanation": "hist() creates a histogram showing frequency of values."
+},
+{
+"question": "Which command is used to display the graph on screen?",
+"options": [
+"plt.display()",
+"plt.show()",
+"plt.print()",
+"plt.output()"
+],
+"answer": 1,
+"explanation": "show() displays the graph window."
+},
+{
+"question": "Which function is used to set the label of the Y-axis?",
+"options": [
+"plt.ylabel()",
+"plt.title()",
+"plt.label()",
+"plt.yaxis()"
+],
+"answer": 0,
+"explanation": "ylabel() sets the label for the Y-axis."
+},
+{
+"question": "What will be the output of the following code?\nimport matplotlib.pyplot as plt\nx=[1,2,3]\ny=[4,5,6]\nplt.plot(x,y,label='Data')\nplt.legend()\nplt.show()",
+"options": [
+"A graph with legend 'Data'",
+"A graph without legend",
+"Error",
+"Only text 'Data'"
+],
+"answer": 0,
+"explanation": "legend() displays the label provided in plot()."
+},
+{
+"question": "Which function is used to add a title to a plot?",
+"options": [
+"plt.heading()",
+"plt.caption()",
+"plt.title()",
+"plt.label()"
+],
+"answer": 2,
+"explanation": "title() adds a heading to the plot."
+},
+{
+"question": "What will be the output of the following code?\nimport matplotlib.pyplot as plt\nplt.bar(['A','B','C'],[3,5,2])\nplt.show()",
+"options": [
+"Line graph",
+"Bar graph with three bars",
+"Histogram",
+"Error"
+],
+"answer": 1,
+"explanation": "bar() draws bars for categories A, B, and C."
+},
+{
+"question": "Which function adds description text to identify plotted data?",
+"options": [
+"title()",
+"legend()",
+"xlabel()",
+"ylabel()"
+],
+"answer": 1,
+"explanation": "legend() displays labels for plotted data."
+},
+{
+"question": "Which of the following is necessary before using plotting functions?",
+"options": [
+"Import matplotlib.pyplot",
+"Import numpy",
+"Import pandas",
+"No import required"
+],
+"answer": 0,
+"explanation": "matplotlib.pyplot must be imported for plotting."
+},
+{
+"question": "Which plot is useful for displaying distribution of exam marks?",
+"options": [
+"Histogram",
+"Bar graph",
+"Line plot",
+"Scatter plot"
+],
+"answer": 0,
+"explanation": "Histogram shows frequency distribution."
+},
+{
+"question": "Which of the following best describes a bar graph?",
+"options": [
+"Uses connected lines",
+"Uses rectangular bars",
+"Uses dots only",
+"Uses circular sectors"
+],
+"answer": 1,
+"explanation": "Bar graphs represent values using rectangular bars."
+},
+{
+"question": "Which of the following elements helps explain different lines or bars in a plot?",
+"options": [
+"title",
+"legend",
+"xlabel",
+"ylabel"
+],
+"answer": 1,
+"explanation": "Legend identifies different plotted data."
+},
+{
+"question": "Assertion: A bar graph is useful for comparing values across different categories.\nReason: In a bar graph, each bar represents a category and its height represents the value.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is True but R is False",
+"A is False but R is True"
+],
+"answer": 0,
+"explanation": "Bar graphs compare categories using bars where height represents the value."
+},
+{
+"question": "Assertion: The plt.show() function is used to display the graph window.\nReason: The plt.show() function adds labels to the axes of a graph.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is True but R is False",
+"A is False but R is True"
+],
+"answer": 2,
+"explanation": "plt.show() displays the graph, but it does not add axis labels."
+},
+{
+"question": "Assertion: The plt.title() function is used to set the title of a plot.\nReason: The title helps describe the data being represented in the graph.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is True but R is False",
+"A is False but R is True"
+],
+"answer": 1,
+"explanation": "Both statements are true, but the reason describes the purpose of the title rather than explaining the function itself."
+}
+]

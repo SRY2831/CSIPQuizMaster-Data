@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What will be the output?\nL=[1,2,3]\nL.reverse()\nprint(L)",
+    "options": [
+      "[1,2,3]",
+      "[3,2,1]",
+      "[2,3,1]",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "reverse() reverses the order of elements in the list."
+  },
+  {
+    "question": "What will be the output?\nL=[4,1,3]\nprint(sorted(L))",
+    "options": [
+      "[4,1,3]",
+      "[1,3,4]",
+      "[3,4,1]",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "sorted() returns a new sorted list."
+  },
+  {
+    "question": "What will be the output?\nL=[1,2,2,3]\nprint(L.count(2))",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "count() returns number of occurrences."
+  },
+  {
+    "question": "What will be the output?\nL=[10,20,30]\nprint(L.index(20))",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "index() returns position of first occurrence."
+  },
+  {
+    "question": "What will be the output?\nL=[[1,2],[3,4]]\nprint(L[1][0])",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Accessing nested list element."
+  },
+  {
+    "question": "What will be the output?\nL=[2,4,6,8]\nprint(sum(L)/len(L))",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Mean = (2+4+6+8)/4 = 5."
+  },
+  {
+    "question": "What will be the output?\nL=[3,6,9]\nkey=6\nprint(key in L)",
+    "options": [
+      "True",
+      "False",
+      "Error",
+      "None"
+    ],
+    "answer": 0,
+    "explanation": "Membership operator checks presence."
+  },
+  {
+    "question": "What will be the output?\nT=(10,20,30)\nprint(20 in T)",
+    "options": [
+      "True",
+      "False",
+      "Error",
+      "None"
+    ],
+    "answer": 0,
+    "explanation": "Membership works with tuples."
+  },
+  {
+    "question": "What will be the output?\nT=(5,2,8)\nprint(sorted(T))",
+    "options": [
+      "(2,5,8)",
+      "[2,5,8]",
+      "(5,2,8)",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "sorted() returns a list."
+  },
+  {
+    "question": "What will be the output?\nT=(1,2,3)\na,b,c=T\nprint(b)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "Tuple unpacking assigns values by position."
+  },
+  {
+    "question": "What will be the output?\nT=((1,2),(3,4))\nprint(T[1][1])",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Accessing nested tuple element."
+  },
+  {
+    "question": "What will be the output?\nT=(2,4,6,8)\nprint(T[1:3])",
+    "options": [
+      "(4,6)",
+      "[4,6]",
+      "(2,4)",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Tuple slicing returns a tuple."
+  },
+  {
+    "question": "Which list method reverses elements in place?",
+    "options": [
+      "sort()",
+      "reverse()",
+      "sorted()",
+      "rearrange()"
+    ],
+    "answer": 1,
+    "explanation": "reverse() changes order of list elements."
+  },
+  {
+    "question": "Which function converts a sequence into a tuple?",
+    "options": [
+      "list()",
+      "tuple()",
+      "set()",
+      "dict()"
+    ],
+    "answer": 1,
+    "explanation": "tuple() converts iterable into tuple."
+  },
+  {
+    "question": "Which function returns smallest element in a tuple?",
+    "options": [
+      "min()",
+      "least()",
+      "small()",
+      "low()"
+    ],
+    "answer": 0,
+    "explanation": "min() returns smallest value."
+  },
+  {
+    "question": "Which function returns largest element in a list?",
+    "options": [
+      "top()",
+      "largest()",
+      "max()",
+      "big()"
+    ],
+    "answer": 2,
+    "explanation": "max() returns largest value."
+  },
+  {
+    "question": "Which list method adds elements of another list?",
+    "options": [
+      "append()",
+      "extend()",
+      "insert()",
+      "merge()"
+    ],
+    "answer": 1,
+    "explanation": "extend() adds multiple elements."
+  },
+  {
+    "question": "Which function is commonly used to calculate mean of numeric list values?",
+    "options": [
+      "sum()/len()",
+      "mean()",
+      "average()",
+      "calc()"
+    ],
+    "answer": 0,
+    "explanation": "Mean is calculated using sum(list)/len(list)."
+  },
+  {
+    "question": "State True or False:\nNested lists allow storing lists inside another list.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "Lists can contain other lists."
+  },
+  {
+    "question": "Assertion (A): Tuple elements cannot be modified.\nReason (R): Tuples are immutable in Python.",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 0,
+    "explanation": "Tuples are immutable."
+  }
+]

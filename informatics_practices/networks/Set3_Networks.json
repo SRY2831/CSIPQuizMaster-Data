@@ -1,0 +1,222 @@
+[
+{
+"question": "Which network type covers a city or metropolitan area?",
+"options": [
+"LAN",
+"MAN",
+"WAN",
+"PAN"
+],
+"answer": 1,
+"explanation": "MAN connects networks within a city."
+},
+{
+"question": "Which network device directs data packets between different networks?",
+"options": [
+"Router",
+"Hub",
+"Switch",
+"Repeater"
+],
+"answer": 0,
+"explanation": "Routers connect multiple networks and direct data packets."
+},
+{
+"question": "Which topology uses a single backbone cable to which all computers are connected?",
+"options": [
+"Bus",
+"Star",
+"Mesh",
+"Tree"
+],
+"answer": 0,
+"explanation": "Bus topology uses a single central cable."
+},
+{
+"question": "Which topology combines characteristics of star and bus topologies?",
+"options": [
+"Tree",
+"Ring",
+"Mesh",
+"Bus"
+],
+"answer": 0,
+"explanation": "Tree topology is a hierarchical structure combining star and bus."
+},
+{
+"question": "Which Internet service allows real-time voice communication?",
+"options": [
+"Email",
+"VoIP",
+"FTP",
+"Chat"
+],
+"answer": 1,
+"explanation": "VoIP enables voice communication over the Internet."
+},
+{
+"question": "Which of the following is an example of a web browser?",
+"options": [
+"Google Chrome",
+"Yahoo",
+"Gmail",
+"HTTP"
+],
+"answer": 0,
+"explanation": "Chrome is a commonly used web browser."
+},
+{
+"question": "Which part of a URL identifies the website name?",
+"options": [
+"Domain name",
+"Protocol",
+"Path",
+"Query"
+],
+"answer": 0,
+"explanation": "Domain name identifies the website."
+},
+{
+"question": "Which network device connects networks using different communication protocols?",
+"options": [
+"Switch",
+"Hub",
+"Gateway",
+"Repeater"
+],
+"answer": 2,
+"explanation": "A gateway connects networks using different protocols."
+},
+{
+"question": "Which of the following is an example of a dynamic web page?",
+"options": [
+"A static HTML page showing fixed text",
+"A login page that changes content based on user input",
+"A PDF document",
+"A text file"
+],
+"answer": 1,
+"explanation": "Dynamic pages change based on user interaction."
+},
+{
+"question": "Which feature of browsers allows additional functionality like ad blocking?",
+"options": [
+"Cookies",
+"Add-ons",
+"Servers",
+"Protocols"
+],
+"answer": 1,
+"explanation": "Add-ons extend browser functionality."
+},
+{
+"question": "Assertion: A LAN usually covers a small geographical area.\nReason: LAN is commonly used in schools, offices and homes.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explanation": "LANs are small networks used in local environments."
+},
+{
+"question": "Assertion: A hub sends data only to the intended device.\nReason: A switch is an intelligent hub.",
+"options": [
+"Both A and R are true and R explains A",
+"Both A and R are true but R does not explain A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 3,
+"explanation": "Hub broadcasts data to all devices while switch forwards to the correct device."
+},
+{
+"question": "An online shopping website updates product availability automatically whenever a customer places an order. What type of webpage is this?",
+"options": [
+"Static webpage",
+"Dynamic webpage",
+"Offline webpage",
+"Local webpage"
+],
+"answer": 1,
+"explanation": "Dynamic webpages update automatically based on user interaction."
+},
+{
+"question": "A student installs an extension in the browser to block advertisements while browsing websites. What type of browser feature is this?",
+"options": [
+"Cookie",
+"Add-on",
+"Protocol",
+"Server"
+],
+"answer": 1,
+"explanation": "Browser add-ons add extra features."
+},
+{
+"question": "Which topology failure causes entire network failure if backbone cable breaks?",
+"options": [
+"Star",
+"Mesh",
+"Bus",
+"Tree"
+],
+"answer": 2,
+"explanation": "Bus topology depends on a single backbone cable."
+},
+{
+"question": "Which service of the Internet allows users to browse web pages?",
+"options": [
+"WWW",
+"VoIP",
+"Chat",
+"Email"
+],
+"answer": 0,
+"explanation": "World Wide Web allows users to browse web pages."
+},
+{
+"question": "Which component stores small files on user's computer to remember browsing preferences?",
+"options": [
+"Add-ons",
+"Cookies",
+"Plugins",
+"Servers"
+],
+"answer": 1,
+"explanation": "Cookies store browsing information and preferences."
+},
+{
+"question": "Which software is required to access websites on the Internet?",
+"options": [
+"Web browser",
+"Compiler",
+"Database",
+"Operating system"
+],
+"answer": 0,
+"explanation": "Web browsers allow users to access websites."
+},
+{
+"question": "Which topology provides better fault tolerance due to multiple connections between nodes?",
+"options": [
+"Bus",
+"Star",
+"Mesh",
+"Tree"
+],
+"answer": 2,
+"explanation": "Mesh topology has multiple redundant connections."
+},
+{
+"question": "A technician wants to connect a desktop computer to a local area network using an Ethernet cable. The computer needs a hardware component that enables it to communicate with other devices on the network.\nWhich device is required?",
+"options": [
+"Router",
+"Modem",
+"NIC",
+"Repeater"
+],
+"answer": 2,
+"explanation": "A NIC (Network Interface Card) is the hardware component that allows a computer to connect to a network."
+}
+]

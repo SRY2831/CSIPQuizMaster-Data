@@ -1,0 +1,222 @@
+[
+    {
+        "question": "While creating a Pandas Series of N elements, if index is not explicitly specified, the default indices range from:",
+        "options": [
+            "1 to N",
+            "0 to N-1",
+            "1 to N-1",
+            "0 to N"
+        ],
+        "answer": 1,
+        "explanation": "By default, Pandas assigns integer indices starting from 0 to N-1."
+    },
+    {
+        "question": "Which command displays the last four elements of a Pandas Series p_series?",
+        "options": [
+            "print(p_series.Tail(4))",
+            "print(p_series.Tails(4))",
+            "print(p_series.tail(4))",
+            "print(p_series.Tails(4))"
+        ],
+        "answer": 2,
+        "explanation": "tail(4) correctly displays the last four elements of a Series."
+    },
+    {
+        "question": "What will be the content of the Series S1 created as pd.Series(range(5))?",
+        "options": [
+            "1, 2, 3, 4, 5",
+            "5",
+            "0, 1, 2, 3, 4",
+            "None of the above"
+        ],
+        "answer": 2,
+        "explanation": "range(5) generates values from 0 to 4."
+    },
+    {
+        "question": "In Python Pandas, while performing mathematical operations on Series, index matching is implemented and all missing values are filled with ______ by default.",
+        "options": [
+            "NULL",
+            "Blank",
+            "NaN",
+            "Zero"
+        ],
+        "answer": 2,
+        "explanation": "Pandas fills missing values with NaN during index alignment."
+    },
+    {
+        "question": "A Series is a one-dimensional data structure.",
+        "options": [
+            "True",
+            "False",
+            "Depends on index",
+            "None of these"
+        ],
+        "answer": 0,
+        "explanation": "A Pandas Series is a one-dimensional labeled data structure."
+    },
+    {
+        "question": "Which Pandas attribute gives the number of dimensions of a Series?",
+        "options": [
+            "size",
+            "shape",
+            "ndim",
+            "index"
+        ],
+        "answer": 2,
+        "explanation": "ndim returns the number of dimensions of a Series or DataFrame."
+    },
+    {
+        "question": "Which Pandas function checks whether a Series contains any NaN values?",
+        "options": [
+            "hasnans",
+            "isnull()",
+            "empty",
+            "checkna()"
+        ],
+        "answer": 0,
+        "explanation": "hasnans attribute returns True if NaN values exist."
+    },
+    {
+        "question": "By default the Series indices start with:",
+        "options": [
+            "1",
+            "0",
+            "A",
+            "a"
+        ],
+        "answer": 1,
+        "explanation": "By default, a Pandas Series uses zero-based indexing."
+    },
+    {
+        "question": "In pandas, a Series can only hold data of one data type.",
+        "options": [
+            "True",
+            "False",
+            "Depends on index",
+            "None of these"
+        ],
+        "answer": 1,
+        "explanation": "A Pandas Series can hold heterogeneous data types."
+    },
+    {
+        "question": "Which of the following statements is true about creating a Series from a dictionary?",
+        "options": [
+            "The keys of the dictionary become the index of the Series",
+            "The values of the dictionary become the index of the Series",
+            "You cannot create a Series from a dictionary",
+            "The Series will always be ordered by the keys"
+        ],
+        "answer": 0,
+        "explanation": "Dictionary keys map to the Series index."
+    },
+    {
+        "question": "Assertion: A Series stores data row-wise. Reason: A Series is a one-dimensional labelled data structure.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is True but R is False",
+            "A is False but R is True"
+        ],
+        "answer": 3,
+        "explanation": "A Series is one-dimensional, but the term row-wise is not applicable."
+    },
+    {
+        "question": "Which of the following statement is wrong about Pandas - Series?",
+        "options": [
+            "Can’t change the index of the Series",
+            "We can easily convert list, tuple and dictionary into a Series",
+            "A Series represents a single column in memory",
+            "We can create empty Series"
+        ],
+        "answer": 0,
+        "explanation": "Index of a Series can be changed using reassignment or using rename() function."
+    },
+    {
+        "question": "What will be the output of the following code?\na=pd.Series([2,3,4,5])\nb=pd.Series([5,6,7,8,9])\nc=a+b",
+        "options": [
+            "Series with values 7,9,11,13,0",
+            "Series with values 7.0,9.0,11.0,13.0,0",
+            "Series with values 7.0,9.0,11.0,13.0,NaN",
+            "Error"
+        ],
+        "answer": 2,
+        "explanation": "Series addition aligns indexes; missing value results in NaN."
+    },
+    {
+        "question": "To create an empty Series object, you can use:",
+        "options": [
+            "pd.Series(empty)",
+            "pd.Series()",
+            "pd.Series(np.NaN)",
+            "All of these"
+        ],
+        "answer": 1,
+        "explanation": "pd.Series() creates an empty Series."
+    },
+    {
+        "question": "Which of the following is a one-dimensional array in Python?",
+        "options": [
+            "Relation",
+            "DataFrame",
+            "Series",
+            "Square"
+        ],
+        "answer": 2,
+        "explanation": "A Pandas Series is a one-dimensional labeled array."
+    },
+    {
+        "question": "Which command displays the last 2 rows of a Pandas Series Marks?",
+        "options": [
+            "print(Marks.tail(2))",
+            "print(Marks.Tail(2))",
+            "print(Marks.tails(3))",
+            "print(Marks.tail())"
+        ],
+        "answer": 0,
+        "explanation": "tail(2) displays the last two rows of a Series."
+    },
+    {
+    "question": "Which attribute of a Pandas Series returns the index labels?",
+    "options": [
+        "values",
+        "index",
+        "axes",
+        "labels"
+    ],
+    "answer": 1,
+    "explanation": "The index attribute returns the index labels of the Series."
+},
+{
+    "question": "Which function is used to display the first few rows of a Pandas Series?",
+    "options": [
+        "head()",
+        "first()",
+        "start()",
+        "show()"
+    ],
+    "answer": 0,
+    "explanation": "head() returns the first few rows of a Series or DataFrame."
+},
+{
+    "question": "Which of the following can be used to create a Pandas Series?",
+    "options": [
+        "List",
+        "Dictionary",
+        "NumPy array",
+        "All of these"
+    ],
+    "answer": 3,
+    "explanation": "A Pandas Series can be created using a list, dictionary, or NumPy array."
+},
+{
+    "question": "What will be the default data type of a Series created from integers?",
+    "options": [
+        "float",
+        "int64",
+        "object",
+        "string"
+    ],
+    "answer": 1,
+    "explanation": "When a Series is created from integers, the default dtype is int64."
+}
+]

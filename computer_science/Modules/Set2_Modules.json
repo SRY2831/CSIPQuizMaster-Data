@@ -1,0 +1,222 @@
+[
+  {
+    "question": "State if the following statement is True or False:\nmath.pi gives the value of π from the math module.",
+    "options": [
+      "True",
+      "False",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "explanation": "math.pi stores the value of π."
+  },
+  {
+    "question": "Possible outputs of the code using\nimport random\nnum=random.randint(1,3)\nL=['A','B','C','D']\nfor i in range(num):\n print(L[i],end='*')",
+    "options": [
+      "A*B*",
+      "A*B*C*D*",
+      "B*C*",
+      "C*D*"
+    ],
+    "answer": 0,
+    "explanation": "num can be 1,2,3 so valid outputs start from index 0."
+  },
+  {
+    "question": "Possible outputs of the code using\nimport random\nN=random.randrange(1,4)\nCOL=['RED','BLUE','GREEN','BLACK']\nfor i in range(N,4):\n print(COL[i],end='#')",
+    "options": [
+      "BLUE#GREEN#BLACK#",
+      "RED#BLUE#",
+      "GREEN#RED#",
+      "BLACK#RED#"
+    ],
+    "answer": 0,
+    "explanation": "N can be 1,2,3 so loop prints from that index onward."
+  },
+  {
+    "question": "Which of the following output will never be obtained?\nimport random\nA=random.randrange(3)\nprint(A)",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "randrange(3) generates values 0,1,2 only."
+  },
+  {
+    "question": "Possible outputs of the code using\nimport random\nL=[10,20,30]\nfor i in range(random.randint(1,2)):\n print(L[i],end='@')",
+    "options": [
+      "10@",
+      "10@20@",
+      "20@30@",
+      "30@"
+    ],
+    "answer": 0,
+    "explanation": "Loop runs 1 or 2 times starting from index 0."
+  },
+  {
+    "question": "Which output will never occur?\nimport random\nX=random.randint(5,8)\nprint(X)",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "randint(5,8) returns numbers between 5 and 8 inclusive."
+  },
+  {
+    "question": "Possible outputs of the code using\nimport random\nL=['P','Q','R']\nfor i in range(random.randrange(1,3)):\n print(L[i],end='*')",
+    "options": [
+      "P*",
+      "P*Q*",
+      "Q*R*",
+      "R*"
+    ],
+    "answer": 0,
+    "explanation": "range may run once or twice starting from index 0."
+  },
+  {
+    "question": "What will be the output?\nimport math\nprint(math.ceil(3.1))",
+    "options": [
+      "3",
+      "4",
+      "3.1",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "ceil() returns smallest integer ≥ number."
+  },
+  {
+    "question": "What will be the output?\nimport math\nprint(math.floor(7.8))",
+    "options": [
+      "7",
+      "8",
+      "7.8",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "floor() returns largest integer ≤ number."
+  },
+  {
+    "question": "What will be the output?\nfrom statistics import median\nprint(median([2,4,6,8]))",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "Median of even list is average of middle numbers."
+  },
+  {
+    "question": "What will be the output?\nimport math\nprint(math.pow(2,3))",
+    "options": [
+      "8",
+      "8.0",
+      "6",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "math.pow returns result as float."
+  },
+  {
+    "question": "What will be the output?\nimport statistics\nprint(statistics.mean([5,10,15]))",
+    "options": [
+      "10",
+      "15",
+      "5",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Mean is average of values."
+  },
+  {
+    "question": "Which function returns a random floating number between 0 and 1?",
+    "options": [
+      "randint()",
+      "random()",
+      "randrange()",
+      "choice()"
+    ],
+    "answer": 1,
+    "explanation": "random.random() returns a float between 0 and 1."
+  },
+  {
+    "question": "Which math function calculates square root?",
+    "options": [
+      "sqrt()",
+      "pow()",
+      "root()",
+      "square()"
+    ],
+    "answer": 0,
+    "explanation": "math.sqrt() returns square root."
+  },
+  {
+    "question": "Which statement imports all functions from math module?",
+    "options": [
+      "import math",
+      "from math import *",
+      "include math",
+      "math import all"
+    ],
+    "answer": 1,
+    "explanation": "from math import * imports all functions."
+  },
+  {
+    "question": "Which module is used to calculate mean, median and mode?",
+    "options": [
+      "math",
+      "random",
+      "statistics",
+      "numbers"
+    ],
+    "answer": 2,
+    "explanation": "statistics module provides mean(), median(), mode()."
+  },
+  {
+    "question": "Which constant represents Euler's number?",
+    "options": [
+      "math.pi",
+      "math.e",
+      "math.sqrt",
+      "math.pow"
+    ],
+    "answer": 1,
+    "explanation": "math.e represents Euler's constant."
+  },
+  {
+    "question": "Which function generates numbers from a given range excluding upper bound?",
+    "options": [
+      "randint()",
+      "randrange()",
+      "random()",
+      "choice()"
+    ],
+    "answer": 1,
+    "explanation": "randrange() excludes upper limit."
+  },
+  {
+    "question": "Assertion (A): Python modules allow reuse of functions in multiple programs.\nReason (R): Modules contain functions that can be imported and used in other scripts.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Modules enable reuse of functions."
+  },
+  {
+    "question": "Assertion (A): randint(a,b) generates numbers including both a and b.\nReason (R): randint internally calls randrange(a,b+1).",
+    "options": [
+      "Both A and R true and R explains A",
+      "Both A and R true but R not explanation",
+      "A true but R false",
+      "A false but R true"
+    ],
+    "answer": 0,
+    "explanation": "randint includes both endpoints."
+  }
+]

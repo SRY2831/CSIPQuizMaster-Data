@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Assertion: DDL commands are used to define and modify database structures. Reason: DML commands are used to query and manipulate data within those structures.",
+        "options": [
+            "Both A and R are true and R is the correct explanation for A",
+            "Both A and R are true and R is not the correct explanation for A",
+            "A is True but R is False",
+            "A is False but R is True"
+        ],
+        "answer": 1,
+        "explanation": "Both statements are true, but the reason does not explain the assertion."
+    },
+    {
+        "question": "Which SQL command can change the degree of a relation (table)?",
+        "options": [
+            "SELECT",
+            "UPDATE",
+            "ALTER",
+            "DROP"
+        ],
+        "answer": 2,
+        "explanation": "ALTER TABLE is used to add or remove columns, thereby changing table degree."
+    },
+    {
+        "question": "Which clause is used to filter grouped records in SQL?",
+        "options": [
+            "WHERE",
+            "HAVING",
+            "ORDER BY",
+            "GROUP BY"
+        ],
+        "answer": 1,
+        "explanation": "HAVING is used with aggregate functions to filter grouped results."
+    },
+    {
+        "question": "Which aggregate function is used to find the total of a column in SQL?",
+        "options": [
+            "COUNT()",
+            "TOTAL()",
+            "MAX()",
+            "SUM()"
+        ],
+        "answer": 3,
+        "explanation": "SUM() returns the total of non-NULL values in a column."
+    },
+    {
+        "question": "Which function is used to count the total number of rows in a MySQL table?",
+        "options": [
+            "COUNT()",
+            "COUNT(*)",
+            "ROWS()",
+            "TOTAL()"
+        ],
+        "answer": 1,
+        "explanation": "COUNT(*) returns the total number of rows including NULLs."
+    },
+    {
+        "question": "Which of the following is true about WHERE and HAVING?",
+        "options": [
+            "Both are used for rows",
+            "WHERE filters rows; HAVING filters groups",
+            "HAVING filters rows; WHERE filters groups",
+            "Both can use aggregate functions"
+        ],
+        "answer": 1,
+        "explanation": "WHERE filters rows before grouping, while HAVING filters groups after aggregation."
+    },
+    {
+        "question": "What will be the output of: SELECT MID('INFORMATICS', 3, 4);",
+        "options": [
+            "FORM",
+            "O",
+            "F",
+            "ORMA"
+        ],
+        "answer": 0,
+        "explanation": "MID starts from position 3 and extracts 4 characters → FORM."
+    },
+    {
+        "question": "Which SQL command correctly modifies the data type of a column?",
+        "options": [
+            "ALTER TABLE CUSTOMER MODIFY Phone VARCHAR(15);",
+            "UPDATE TABLE CUSTOMER MODIFY Phone VARCHAR(15);",
+            "CHANGE TABLE CUSTOMER Phone VARCHAR(15);",
+            "ALTER CUSTOMER Phone TO VARCHAR(15);"
+        ],
+        "answer": 0,
+        "explanation": "ALTER TABLE ... MODIFY is used to change column data type."
+    },
+    {
+        "question": "Which SQL query correctly selects employees earning between 40000 and 60000?",
+        "options": [
+            "SELECT * FROM EMPLOYEE WHERE SALARY BETWEEN 40000 TO 60000;",
+            "SELECT * FROM EMPLOYEE WHERE SALARY BETWEEN 40000 AND 60000;",
+            "SELECT * FROM EMPLOYEE HAVING SALARY BETWEEN 40000 AND 60000;",
+            "SELECT * FROM EMPLOYEE HAVING SALARY BETWEEN 40000 TO 60000;"
+        ],
+        "answer": 1,
+        "explanation": "BETWEEN uses AND and WHERE is used for row filtering."
+    },
+    {
+        "question": "The HAVING clause acts like a WHERE clause but is used for:",
+        "options": [
+            "Columns rather than groups",
+            "Groups rather than rows",
+            "Rows rather than columns",
+            "Exactly like WHERE"
+        ],
+        "answer": 1,
+        "explanation": "HAVING filters grouped data after aggregation."
+    },
+    {
+        "question": "Which SQL command will display the name of the youngest student?",
+        "options": [
+            "SELECT Name, MIN(DOB) FROM Student;",
+            "SELECT Name, MAX(DOB) FROM Student;",
+            "SELECT Name, MIN(DOB) FROM Student GROUP BY Name;",
+            "SELECT Name, MAXIMUM(DOB) FROM Student;"
+        ],
+        "answer": 1,
+        "explanation": "Youngest student has the latest (maximum) date of birth."
+    },
+    {
+        "question": "Predict the output of: SELECT LCASE(MONTHNAME('2024-05-03'));",
+        "options": [
+            "May",
+            "March",
+            "may",
+            "march"
+        ],
+        "answer": 2,
+        "explanation": "MONTHNAME returns May, and LCASE converts it to lowercase."
+    },
+    {
+        "question": "SELECT INSTR('INTERNATIONAL','NA'); returns:",
+        "options": [
+            "5",
+            "6",
+            "11",
+            "2"
+        ],
+        "answer": 1,
+        "explanation": "INSTR returns the position of the first occurrence of substring."
+    },
+    {
+        "question": "Assertion: CREATE TABLE is a DDL command. Reason: DDL commands create or modify structures.",
+        "options": [
+            "Both true and R explains A",
+            "Both true but R does not explain A",
+            "A true, R false",
+            "A false, R true"
+        ],
+        "answer": 0,
+        "explanation": "CREATE TABLE is a DDL command used to define database structures."
+    },
+    {
+        "question": "Which SQL command is used to delete records from a table?",
+        "options": [
+            "DROP",
+            "DELETE",
+            "REMOVE",
+            "TRUNCATE"
+        ],
+        "answer": 1,
+        "explanation": "DELETE is a DML command used to remove records from a table."
+    },
+    {
+        "question": "Which command is used to modify the structure of an existing table?",
+        "options": [
+            "UPDATE",
+            "ALTER",
+            "DROP",
+            "MODIFY"
+        ],
+        "answer": 1,
+        "explanation": "ALTER TABLE is used to add, remove, or modify columns in a table."
+    },
+    {
+        "question": "Which SQL command belongs to DML category?",
+        "options": [
+            "CREATE",
+            "ALTER",
+            "DELETE",
+            "DROP"
+        ],
+        "answer": 2,
+        "explanation": "DELETE is a Data Manipulation Language (DML) command."
+    },
+    {
+        "question": "Which SQL function is used to calculate the average of a column?",
+        "options": [
+            "AVG()",
+            "SUM()",
+            "COUNT()",
+            "MIN()"
+        ],
+        "answer": 0,
+        "explanation": "AVG() calculates the mean value of a column."
+    },
+    {
+        "question": "Which SQL clause is used to sort the result of a query?",
+        "options": [
+            "SORT BY",
+            "GROUP BY",
+            "ORDER BY",
+            "HAVING"
+        ],
+        "answer": 2,
+        "explanation": "ORDER BY is used to sort query results."
+    },
+    {
+        "question": "Which SQL keyword is used to arrange results in descending order?",
+        "options": [
+            "ASC",
+            "DES",
+            "DESC",
+            "DOWN"
+        ],
+        "answer": 2,
+        "explanation": "DESC arranges results in descending order."
+    }
+]

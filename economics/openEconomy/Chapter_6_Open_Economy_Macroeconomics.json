@@ -1,0 +1,602 @@
+[
+{
+"question":"An open economy is one which:",
+"options":["Does not trade with other countries","Has no government intervention","Trades with other countries","Has no taxation"],
+"answer":2,
+"explanation":"An open economy engages in international trade such as imports and exports."
+},
+{
+"question":"Balance of Payments records:",
+"options":["Only visible items","Only capital transactions","All economic transactions with rest of the world","Only export transactions"],
+"answer":2,
+"explanation":"BoP records all current and capital transactions between residents and non-residents."
+},
+{
+"question":"Export of software services is recorded in:",
+"options":["Capital Account","Current Account","Official Reserve Account","Financial Account only"],
+"answer":1,
+"explanation":"Services are invisible items and are recorded under Current Account."
+},
+{
+"question":"Which of the following is an invisible item?",
+"options":["Export of wheat","Import of machinery","Shipping services","Import of oil"],
+"answer":2,
+"explanation":"Services like shipping are invisible items in BoP."
+},
+{
+"question":"A deficit in Balance of Trade implies:",
+"options":["Exports > Imports","Imports > Exports","Exports = Imports","No trade"],
+"answer":1,
+"explanation":"Balance of Trade = Exports − Imports."
+},
+{
+"question":"Foreign Direct Investment (FDI) is recorded in:",
+"options":["Current Account","Capital Account","Official Reserve","Balance of Trade"],
+"answer":1,
+"explanation":"FDI involves change in assets/liabilities and is a capital transaction."
+},
+{
+"question":"Which of the following causes appreciation of domestic currency?",
+"options":["Increase in imports","Increase in supply of foreign exchange","Increase in demand for foreign exchange","Trade deficit"],
+"answer":1,
+"explanation":"Higher supply of forex lowers its price and appreciates domestic currency."
+},
+{
+"question":"Exchange rate is the price of:",
+"options":["Gold","One currency in terms of another","Exports","Imports"],
+"answer":1,
+"explanation":"Exchange rate shows how much of one currency is exchanged for another."
+},
+{
+"question":"Remittances from Indians working abroad are recorded in:",
+"options":["Capital Account","Current Account","Official Reserve","Trade Account"],
+"answer":1,
+"explanation":"Remittances are unilateral transfers recorded in Current Account."
+},
+{
+"question":"Assertion (A): Depreciation increases exports. Reason (R): Domestic goods become cheaper for foreigners.",
+"options":["Both A and R true and R explains A","Both true but R not explanation","A true R false","A false R true"],
+"answer":0,
+"explanation":"Depreciation lowers price of domestic goods abroad."
+},
+{
+"question":"Under flexible exchange rate system, exchange rate is determined by:",
+"options":["Government","RBI","Market forces of demand and supply","IMF"],
+"answer":2,
+"explanation":"In flexible exchange rate system the market determines exchange rate."
+},
+{
+"question":"Balance of Payments is always:",
+"options":["Surplus","Deficit","Balanced","Unstable"],
+"answer":2,
+"explanation":"BoP always balances due to accounting identity."
+},
+{
+"question":"Which of the following increases demand for foreign exchange?",
+"options":["Increase in exports","Increase in imports","Increase in FDI inflow","Foreign tourists visiting India"],
+"answer":1,
+"explanation":"Imports require foreign currency."
+},
+{
+"question":"Managed floating exchange rate means:",
+"options":["No government intervention","Fixed rate","Market determined with central bank intervention","Gold standard"],
+"answer":2,
+"explanation":"Central bank intervenes occasionally to stabilize exchange rate."
+},
+{
+"question":"If exports = ₹5000 crore and imports = ₹6500 crore, Balance of Trade is:",
+"options":["₹1500 surplus","₹1500 deficit","₹500 deficit","Balanced"],
+"answer":1,
+"explanation":"BOT = 5000 − 6500 = −1500."
+},
+{
+"question":"Which item is included in Official Reserve Account?",
+"options":["Gold reserves","Export of goods","FDI","Software export"],
+"answer":0,
+"explanation":"Official reserves include foreign currency, gold and SDRs."
+},
+{
+"question":"RBI selling dollars in the market will:",
+"options":["Decrease supply of dollars","Increase supply of dollars","Increase demand for dollars","Increase imports"],
+"answer":1,
+"explanation":"Selling dollars increases supply of foreign exchange."
+},
+{
+"question":"Assertion (A): Current account deficit can exist with trade surplus. Reason (R): Invisibles may be negative.",
+"options":["Both true and R explains A","Both true but R not explanation","A true R false","A false R true"],
+"answer":0,
+"explanation":"Services or transfers deficit may offset goods surplus."
+},
+{
+"question":"Devaluation is:",
+"options":["Fall in currency value under flexible system","Official reduction in value under fixed system","Increase in currency value","Increase in imports"],
+"answer":1,
+"explanation":"Devaluation is deliberate reduction in currency value under fixed system."
+},
+{
+"question":"Which of the following reduces supply of foreign exchange?",
+"options":["Increase in exports","Increase in remittances received","Increase in imports","FDI inflow"],
+"answer":2,
+"explanation":"Imports increase demand for foreign exchange."
+},
+{
+"question":"In floating exchange rate system depreciation occurs when:",
+"options":["Demand for foreign exchange decreases","Supply of foreign exchange increases","Demand for foreign exchange increases","RBI fixes rate"],
+"answer":2,
+"explanation":"Higher demand raises foreign currency price."
+},
+{
+"question":"Oil imports are recorded under:",
+"options":["Capital Account","Official Reserve","Current Account – Visible items","Current Account – Invisible items"],
+"answer":2,
+"explanation":"Oil is a physical good so it is visible trade."
+},
+{
+"question":"Which account records unilateral transfers?",
+"options":["Capital Account","Current Account","Official Reserve","Financial Account"],
+"answer":1,
+"explanation":"Transfers such as remittances are recorded in Current Account."
+},
+{
+"question":"Foreign Portfolio Investment (FPI) is:",
+"options":["Long-term physical investment","Investment in securities","Export of services","Loan repayment"],
+"answer":1,
+"explanation":"FPI involves purchase of shares or bonds."
+},
+{
+"question":"A trade surplus means:",
+"options":["Imports > Exports","Exports > Imports","Services deficit","Capital deficit"],
+"answer":1,
+"explanation":"Trade surplus occurs when exports exceed imports."
+},
+{
+"question":"Appreciation of currency leads to:",
+"options":["Increase in exports","Decrease in imports","Decrease in exports","Increase in CAD"],
+"answer":2,
+"explanation":"Appreciation makes domestic goods expensive abroad, reducing exports."
+},
+{
+"question":"Devaluation occurs under:",
+"options":["Flexible system","Fixed system","Managed float","Gold standard only"],
+"answer":1,
+"explanation":"Devaluation is official reduction of currency value under a fixed exchange rate system."
+},
+{
+"question":"Increase in exports increases:",
+"options":["Demand for foreign exchange","Supply of foreign exchange","Depreciation","Trade deficit"],
+"answer":1,
+"explanation":"Exports bring foreign currency into the country increasing supply of foreign exchange."
+},
+{
+"question":"Import of machinery is recorded in:",
+"options":["Current Account","Capital Account","Official Reserve","Financial inflow"],
+"answer":0,
+"explanation":"Imports of goods are recorded in the current account under visible trade."
+},
+{
+"question":"Exchange rate determined by government is called:",
+"options":["Floating rate","Fixed rate","Managed rate","Market rate"],
+"answer":1,
+"explanation":"In fixed exchange rate system the government determines the exchange rate."
+},
+{
+"question":"BoP deficit is corrected by:",
+"options":["Reducing exports","Increasing imports","Capital inflows","Appreciation"],
+"answer":2,
+"explanation":"Capital inflows help finance the deficit."
+},
+{
+"question":"Demand for foreign exchange arises due to:",
+"options":["Exports","Remittances received","Imports","FDI inflow"],
+"answer":2,
+"explanation":"Imports require payment in foreign currency."
+},
+{
+"question":"Supply of foreign exchange increases when:",
+"options":["Imports increase","Exports increase","Outflow of capital","Foreign travel by Indians"],
+"answer":1,
+"explanation":"Exports bring foreign currency into the country."
+},
+{
+"question":"Official reserve includes:",
+"options":["Gold","Wheat stock","GDP","Tax revenue"],
+"answer":0,
+"explanation":"Official reserves include gold and foreign currency reserves."
+},
+{
+"question":"Balance of Trade is part of:",
+"options":["Capital Account","Current Account","Official Reserve","Financial Account"],
+"answer":1,
+"explanation":"Balance of trade records exports and imports of goods."
+},
+{
+"question":"Depreciation makes imports:",
+"options":["Cheaper","Costlier","Unchanged","Subsidized"],
+"answer":1,
+"explanation":"Depreciation raises price of foreign goods."
+},
+{
+"question":"Managed floating exchange rate means:",
+"options":["No RBI role","RBI intervenes when required","Fixed permanently","IMF decides"],
+"answer":1,
+"explanation":"Central bank intervenes occasionally to stabilize exchange rate."
+},
+{
+"question":"If capital inflow > CAD, then:",
+"options":["BoP deficit","BoP surplus","Balanced trade","No reserves"],
+"answer":1,
+"explanation":"Excess capital inflow leads to BoP surplus."
+},
+{
+"question":"Current Account Deficit means:",
+"options":["Exports > Imports","Imports > Exports including invisibles","Capital inflow","Trade surplus"],
+"answer":1,
+"explanation":"CAD occurs when imports exceed exports including invisibles."
+},
+{
+"question":"Devaluation aims to:",
+"options":["Reduce exports","Increase imports","Increase exports","Reduce reserves"],
+"answer":2,
+"explanation":"Devaluation makes exports cheaper and more competitive."
+},
+{
+"question":"FDI increases:",
+"options":["Demand for foreign exchange","Supply of foreign exchange","Imports","Depreciation"],
+"answer":1,
+"explanation":"FDI brings foreign currency inflow increasing supply of forex."
+},
+{
+"question":"BoP accounting identity ensures:",
+"options":["Always surplus","Always deficit","Always balanced","Always unstable"],
+"answer":2,
+"explanation":"Current and capital accounts together ensure BoP always balances."
+},
+{
+"question":"Exports ₹10,000 cr and Imports ₹12,000 cr. Balance of Trade =",
+"options":["₹2000 surplus","₹2000 deficit","Balanced","₹1000 deficit"],
+"answer":1,
+"explanation":"BOT = 10000 − 12000 = −2000."
+},
+{
+"question":"If demand for dollar rises, rupee:",
+"options":["Appreciates","Depreciates","Stable","Devalues"],
+"answer":1,
+"explanation":"Higher demand for dollars raises its price."
+},
+{
+"question":"Increase in remittances causes:",
+"options":["Appreciation","Depreciation","Trade deficit","CAD"],
+"answer":0,
+"explanation":"Remittances increase supply of foreign exchange."
+},
+{
+"question":"Capital outflow causes:",
+"options":["Increase supply","Decrease supply","Appreciation","Surplus"],
+"answer":1,
+"explanation":"Capital leaving country reduces forex supply."
+},
+{
+"question":"If exports rise exchange rate:",
+"options":["Falls","Rises","Doubles","No change"],
+"answer":0,
+"explanation":"Higher forex supply lowers foreign currency price."
+},
+{
+"question":"Persistent CAD leads to:",
+"options":["Appreciation","Depreciation","Surplus","Gold standard"],
+"answer":1,
+"explanation":"Higher demand for foreign exchange causes depreciation."
+},
+{
+"question":"Increase in foreign tourism to India increases:",
+"options":["Demand","Supply","Depreciation","CAD"],
+"answer":1,
+"explanation":"Foreign tourists spend foreign currency in India."
+},
+{
+"question":"Devaluation increases:",
+"options":["Imports","Exports","CAD","Appreciation"],
+"answer":1,
+"explanation":"Devaluation makes exports cheaper."
+},
+{
+"question":"If the exchange rate changes from ₹70/$ to ₹75/$, it indicates:",
+"options":["Appreciation of rupee","Depreciation of rupee","Devaluation of dollar","No change"],
+"answer":1,
+"explanation":"More rupees are needed to buy one dollar, indicating depreciation of rupee."
+},
+{
+"question":"If exchange rate falls from ₹80/$ to ₹76/$, it indicates:",
+"options":["Depreciation of rupee","Appreciation of rupee","Devaluation","Trade deficit"],
+"answer":1,
+"explanation":"Fewer rupees are required per dollar, indicating appreciation of rupee."
+},
+{
+"question":"Which of the following will increase demand for foreign exchange?",
+"options":["Increase in exports","Increase in FDI inflow","Increase in imports","Increase in remittances received"],
+"answer":2,
+"explanation":"Imports require foreign currency, increasing demand for forex."
+},
+{
+"question":"Which of the following will increase supply of foreign exchange?",
+"options":["Indians travelling abroad","Import of machinery","Foreign tourists visiting India","FPI outflow"],
+"answer":2,
+"explanation":"Foreign tourists bring foreign currency into the country."
+},
+{
+"question":"If a country experiences continuous Current Account Deficit it may lead to:",
+"options":["Appreciation","Depreciation","Surplus","Automatic increase in exports"],
+"answer":1,
+"explanation":"Higher demand for foreign exchange causes currency depreciation."
+},
+{
+"question":"Under a fixed exchange rate system the exchange rate is determined by:",
+"options":["Demand and supply","IMF","Government or Central Bank","World Bank"],
+"answer":2,
+"explanation":"Under fixed exchange rate system central bank determines exchange rate."
+},
+{
+"question":"If RBI purchases dollars from the market it will:",
+"options":["Increase supply of dollars","Decrease supply of dollars","Appreciate rupee","Reduce exports"],
+"answer":1,
+"explanation":"Buying dollars removes them from the market reducing supply."
+},
+{
+"question":"Which of the following is recorded in the Capital Account?",
+"options":["Export of goods","Import of services","Foreign loan received","Remittances"],
+"answer":2,
+"explanation":"Foreign loans create liabilities and are recorded in capital account."
+},
+{
+"question":"If exports rise and imports remain constant the exchange rate is likely to:",
+"options":["Rise","Fall","Depreciate","Remain unchanged"],
+"answer":1,
+"explanation":"Higher forex supply reduces price of foreign currency."
+},
+{
+"question":"Which of the following is a visible item in Balance of Payments?",
+"options":["Banking services","Software services","Export of rice","Remittances"],
+"answer":2,
+"explanation":"Visible items refer to trade in goods."
+},
+{
+"question":"If the exchange rate changes from ₹65/$ to ₹60/$ it indicates:",
+"options":["Depreciation of rupee","Appreciation of rupee","Devaluation of dollar","Increase in imports"],
+"answer":1,
+"explanation":"Fewer rupees required per dollar means rupee appreciation."
+},
+{
+"question":"Which of the following will cause depreciation of domestic currency?",
+"options":["Increase in exports","Increase in capital inflow","Increase in imports","Increase in remittances received"],
+"answer":2,
+"explanation":"Imports increase demand for foreign currency."
+},
+{
+"question":"Assertion (A): Depreciation improves Balance of Trade. Reason (R): Exports become cheaper and imports become costlier.",
+"options":["Both true and R explains A","Both true but R not explanation","A true R false","A false R true"],
+"answer":0,
+"explanation":"Depreciation encourages exports and discourages imports."
+},
+{
+"question":"Assertion (A): Appreciation reduces Current Account Deficit. Reason (R): Imports become cheaper.",
+"options":["Both true and R correct","Both true but R not correct","A true R false","A false R true"],
+"answer":3,
+"explanation":"Imports become cheaper so CAD may increase."
+},
+{
+"question":"If Capital Account surplus is ₹4000 crore and Current Account deficit is ₹4000 crore then:",
+"options":["BoP deficit","BoP surplus","BoP balanced","Trade deficit"],
+"answer":2,
+"explanation":"BoP = Capital Account + Current Account = 0."
+},
+{
+"question":"Which of the following will increase supply of foreign exchange?",
+"options":["Indians studying abroad","Payment of foreign debt","Export of goods","Import of oil"],
+"answer":2,
+"explanation":"Exports bring foreign currency."
+},
+{
+"question":"Assertion (A): Foreign Direct Investment is more stable than Foreign Portfolio Investment. Reason (R): FDI involves long term investment.",
+"options":["Both true and R correct","Both true but R not correct","A true R false","A false R true"],
+"answer":0,
+"explanation":"FDI creates productive assets and is long term."
+},
+{
+"question":"Under a managed floating exchange rate system:",
+"options":["No central bank intervention","Exchange rate permanently fixed","Market determined with RBI intervention","Exchange rate decided by IMF"],
+"answer":2,
+"explanation":"RBI intervenes to reduce volatility."
+},
+{
+"question":"If RBI sells dollars in forex market it will:",
+"options":["Increase supply of dollars","Decrease supply of dollars","Increase demand for dollars","Cause depreciation"],
+"answer":0,
+"explanation":"Selling dollars increases supply of foreign exchange."
+},
+{
+"question":"Which transaction is recorded under Official Reserve Account?",
+"options":["Import of services","FDI inflow","Purchase of foreign currency by RBI","Remittances"],
+"answer":2,
+"explanation":"Official reserve account records changes in reserves."
+},
+{
+"question":"If RBI had not intervened the rupee would likely:",
+"options":["Appreciate","Remain stable","Depreciate further","Be devalued"],
+"answer":2,
+"explanation":"Without intervention demand pressure would increase depreciation."
+},
+{
+"question":"Large FDI inflows initially cause:",
+"options":["Depreciation","Appreciation","Trade deficit","Increase in imports"],
+"answer":1,
+"explanation":"FDI inflow increases supply of foreign exchange."
+},
+{
+"question":"FDI is recorded in:",
+"options":["Current Account","Official Reserve","Capital Account","Balance of Trade"],
+"answer":2,
+"explanation":"FDI is capital account transaction."
+},
+{
+"question":"Appreciation due to FDI may lead to:",
+"options":["Increase in exports","Decrease in imports","Increase in imports","Trade surplus"],
+"answer":2,
+"explanation":"Appreciation makes imports cheaper."
+},
+{
+"question":"If appreciation continues exporters may:",
+"options":["Gain competitiveness","Lose competitiveness","Increase profits","Increase demand"],
+"answer":1,
+"explanation":"Exports become expensive abroad."
+},
+{
+"question":"India faces a Current Account Deficit of ₹5,000 crore but receives capital inflows of ₹6,000 crore. The overall Balance of Payments will show:",
+"options":["Deficit ₹1,000 crore","Surplus ₹1,000 crore","Balanced","Trade surplus"],
+"answer":1,
+"explanation":"BoP = Capital inflow − CAD = 6000 − 5000 = 1000 surplus."
+},
+{
+"question":"If capital inflow exceeds current account deficit, it leads to:",
+"options":["Fall in official reserves","Increase in official reserves","Trade deficit","Depreciation"],
+"answer":1,
+"explanation":"Excess foreign exchange adds to official reserves."
+},
+{
+"question":"Fall in exports will:",
+"options":["Increase supply of foreign exchange","Decrease supply of foreign exchange","Increase capital inflow","Increase reserves"],
+"answer":1,
+"explanation":"Exports bring foreign currency; lower exports reduce supply."
+},
+{
+"question":"Continuous luxury imports will:",
+"options":["Increase supply of forex","Reduce demand for forex","Increase demand for forex","Cause appreciation"],
+"answer":2,
+"explanation":"Imports require foreign currency increasing demand."
+},
+{
+"question":"Widening Current Account Deficit will likely cause:",
+"options":["Appreciation","Depreciation","Trade surplus","Increase in exports automatically"],
+"answer":1,
+"explanation":"Higher demand for forex leads to depreciation."
+},
+{
+"question":"To correct Current Account Deficit government may:",
+"options":["Promote exports","Encourage imports","Reduce interest rates","Increase luxury imports"],
+"answer":0,
+"explanation":"Higher exports increase supply of foreign exchange."
+},
+{
+"question":"Excess capital inflow causes:",
+"options":["Depreciation","Appreciation","Trade deficit","Capital deficit"],
+"answer":1,
+"explanation":"Capital inflow increases supply of foreign exchange."
+},
+{
+"question":"To prevent appreciation RBI will:",
+"options":["Sell dollars","Buy dollars","Increase imports","Reduce exports"],
+"answer":1,
+"explanation":"Buying dollars reduces supply of foreign exchange in market."
+},
+{
+"question":"Buying dollars by RBI will:",
+"options":["Increase official reserves","Decrease official reserves","Reduce money supply","Increase exports directly"],
+"answer":0,
+"explanation":"Buying dollars increases foreign exchange reserves."
+},
+{
+"question":"Protection of exporters is necessary because appreciation:",
+"options":["Makes exports cheaper","Makes exports costlier","Reduces imports","Reduces forex supply"],
+"answer":1,
+"explanation":"Appreciation increases price of exports abroad."
+},
+{
+"question":"Exchange rate moves from ₹74/$ to ₹79/$ due to rising imports. This indicates:",
+"options":["Appreciation","Depreciation","Devaluation","Surplus"],
+"answer":1,
+"explanation":"More rupees needed per dollar means depreciation."
+},
+{
+"question":"Capital outflow will:",
+"options":["Increase supply of forex","Decrease supply of forex","Increase reserves","Cause appreciation"],
+"answer":1,
+"explanation":"Capital leaving country reduces forex supply."
+},
+{
+"question":"Depreciation will make imports:",
+"options":["Cheaper","Costlier","Unchanged","Subsidized"],
+"answer":1,
+"explanation":"Depreciation increases price of imported goods."
+},
+{
+"question":"Depreciation may improve Balance of Trade if:",
+"options":["Exports increase and imports decrease","Imports increase","Capital inflow increases","Appreciation occurs"],
+"answer":0,
+"explanation":"Cheaper exports and costly imports improve BOT."
+},
+{
+"question":"If Current Account Deficit = ₹3,000 crore and Capital Account Surplus = ₹2,500 crore, BoP will show:",
+"options":["Surplus ₹500 crore","Deficit ₹500 crore","Balanced","Trade surplus"],
+"answer":1,
+"explanation":"BoP = 2500 − 3000 = −500 deficit."
+},
+{
+"question":"BoP deficit of ₹500 crore will be financed by:",
+"options":["Increase in exports","Capital inflow automatically","Reduction in official reserves","Appreciation"],
+"answer":2,
+"explanation":"Central bank uses reserves to finance deficit."
+},
+{
+"question":"Under flexible exchange rate depreciation occurs when:",
+"options":["Supply > Demand","Demand > Supply","RBI fixes rate","Gold standard applies"],
+"answer":1,
+"explanation":"Higher demand for foreign exchange causes depreciation."
+},
+{
+"question":"Which of the following is an invisible export?",
+"options":["Rice","Oil","Banking services","Gold"],
+"answer":2,
+"explanation":"Services like banking are invisible exports."
+},
+{
+"question":"Foreign aid received is recorded in:",
+"options":["Current Account","Capital Account","Official Reserve","Trade Account"],
+"answer":1,
+"explanation":"Foreign aid creates financial inflow and is recorded in capital account."
+},
+{
+"question":"Remittances sent abroad are recorded as:",
+"options":["Current Account debit","Current Account credit","Capital inflow","Official reserve"],
+"answer":0,
+"explanation":"Payments to abroad reduce foreign exchange."
+},
+{
+"question":"Exchange rate falls from ₹82/$ to ₹78/$. This means:",
+"options":["Depreciation","Appreciation","Devaluation","Trade deficit"],
+"answer":1,
+"explanation":"Fewer rupees per dollar means appreciation."
+},
+{
+"question":"Balance of Payments always balances because:",
+"options":["Exports equal imports","Capital equals current always","Accounting identity ensures equality","RBI fixes rate"],
+"answer":2,
+"explanation":"Any deficit is financed by capital account or reserves."
+},
+{
+"question":"Which of the following is included in the Current Account of BoP?",
+"options":["Foreign Direct Investment","Export and Import of goods and services","Borrowing from foreign banks","Purchase of foreign assets"],
+"answer":1,
+"explanation":"Current account records trade in goods and services."
+},
+{
+"question":"If a country's imports are greater than its exports it results in:",
+"options":["Trade surplus","Balanced trade","Trade deficit","Capital surplus"],
+"answer":2,
+"explanation":"Trade deficit occurs when imports exceed exports."
+},
+{
+"question":"Exports bring foreign currency into the country which increases:",
+"options":["Demand for foreign exchange","Supply of foreign exchange","Trade deficit","Capital outflow"],
+"answer":1,
+"explanation":"Exports increase supply of foreign exchange."
+}
+]

@@ -1,0 +1,57 @@
+[
+    {
+        "question": "A row in a relation (table) is also known as:",
+        "options": [
+            "Attribute",
+            "Tuple",
+            "Field",
+            "Domain"
+        ],
+        "answer": 1,
+        "explanation": "Each row in a table is called a tuple."
+    },
+    {
+        "question": "What will be the output of SELECT INSTR(\"KNOWLEDGE\",\"E\");",
+        "options": [
+            "7",
+            "5",
+            "6",
+            "-6"
+        ],
+        "answer": 2,
+        "explanation": "INSTR returns the position of the first occurrence of 'E', which is 6."
+    },
+    {
+        "question": "Which MySQL function returns the weekday name corresponding to a date?",
+        "options": [
+            "weekday()",
+            "dayname()",
+            "dayofweek()",
+            "weekofday()"
+        ],
+        "answer": 1,
+        "explanation": "DAYNAME() returns the name of the weekday."
+    },
+    {
+        "question": "Which command is used to modify records in a MySQL table?",
+        "options": [
+            "ALTER",
+            "UPDATE",
+            "MODIFY",
+            "SELECT"
+        ],
+        "answer": 1,
+        "explanation": "UPDATE is used to modify existing records in a table."
+    },
+    {
+        "question": "Which clause is used with aggregate functions?",
+        "options": [
+            "GROUP BY",
+            "ORDER BY",
+            "BETWEEN",
+            "IN"
+        ],
+        "answer": 0,
+        "explanation": "GROUP BY is used with aggregate functions to group records."
+    }
+]

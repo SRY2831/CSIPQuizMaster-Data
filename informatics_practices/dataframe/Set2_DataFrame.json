@@ -1,0 +1,222 @@
+[
+    {
+        "question": "Which argument applies default column labels while transferring data from CSV to DataFrame?",
+        "options": [
+            "Head=None",
+            "header=True",
+            "column=None",
+            "header=False"
+        ],
+        "answer": 1,
+        "explanation": "header=True uses the first row as column labels."
+    },
+    {
+        "question": "While renaming a column of a DataFrame, you only need to mention the new column name.",
+        "options": [
+            "True",
+            "False",
+            "Depends on DataFrame",
+            "None"
+        ],
+        "answer": 1,
+        "explanation": "rename() requires both old and new column names."
+    },
+    {
+        "question": "The given DataFrame will have how many columns?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 2,
+        "explanation": "DataFrame has columns a, b, and c → total 3."
+    },
+    {
+        "question": "Assertion: We can iterate over DataFrames.\nReason: There are many ways to iterate over DataFrames.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "Both assertion and reason are true, and reason explains assertion."
+    },
+    {
+        "question": "Which of the following command is used to display first two rows of a DataFrame 'DF'?",
+        "options": [
+            "DF.head()",
+            "DF.header()",
+            "DF.head(2)",
+            "DF.Head(2)"
+        ],
+        "answer": 2,
+        "explanation": "head(2) displays the first two rows of a DataFrame."
+    },
+    {
+        "question": "When a DataFrame is created from list of dictionaries, dictionary keys will become:",
+        "options": [
+            "Row labels",
+            "Default numeric value",
+            "Column labels",
+            "None of the above"
+        ],
+        "answer": 2,
+        "explanation": "Keys of dictionaries become column labels in a DataFrame."
+    },
+    {
+        "question": "Identify the function to remove a column from an existing dataframe?",
+        "options": [
+            "df.remove(col_name)",
+            "df.drop(col_name, axis=1)",
+            "df.del(axis=0, col_name)",
+            "df.delete(col_name, axis=1)"
+        ],
+        "answer": 1,
+        "explanation": "drop() with axis=1 removes a column from a DataFrame."
+    },
+    {
+        "question": "Which of the following function is used to import a dataframe from a csv file?",
+        "options": [
+            "to_csv()",
+            "read_csv()",
+            "import_csv()",
+            "export_csv()"
+        ],
+        "answer": 1,
+        "explanation": "read_csv() is used to read data from a CSV file into a DataFrame."
+    },
+    {
+        "question": "Assertion: We can add a new column in an existing dataframe using .at or .loc methods.\nReason: When we reassign new values to an existing column, previous values are overwritten.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 1,
+        "explanation": "Both statements are true, but the reason does not explain the assertion."
+    },
+    {
+        "question": "Which of the following methods is used to select a single column from a pandas DataFrame named df?",
+        "options": [
+            "df.select('column_name')",
+            "df['column_name']",
+            "df.column_name",
+            "Both B and C"
+        ],
+        "answer": 3,
+        "explanation": "Both bracket notation and dot notation can be used to access a column."
+    },
+    {
+        "question": "Which function is used to read a CSV file into a pandas DataFrame?",
+        "options": [
+            "pd.load_csv()",
+            "pd.read_csv()",
+            "pd.import_csv()",
+            "pd.open_csv()"
+        ],
+        "answer": 1,
+        "explanation": "pd.read_csv() loads CSV data into a DataFrame."
+    },
+    {
+        "question": "What is the default number of rows returned by df.tail() if no argument is provided?",
+        "options": [
+            "1",
+            "5",
+            "10",
+            "0"
+        ],
+        "answer": 1,
+        "explanation": "By default, tail() returns the last 5 rows."
+    },
+    {
+        "question": "Assertion: The loc[] method in pandas is used for label-based indexing.\nReason: The iloc[] method is used for positional indexing.",
+        "options": [
+            "Both A and R are true and R is the correct explanation for A",
+            "Both A and R are true and R is not the correct explanation for A",
+            "A is True but R is False",
+            "A is False but R is True"
+        ],
+        "answer": 0,
+        "explanation": "loc[] uses labels while iloc[] uses integer positions; both statements are true and related."
+    },
+    {
+        "question": "Dataframe has two different indexes, column-index and row-index.",
+        "options": [
+            "True",
+            "False",
+            "Depends on data",
+            "None of these"
+        ],
+        "answer": 0,
+        "explanation": "A DataFrame has row index and column index."
+    },
+    {
+        "question": "The method to access the last five rows of a DataFrame df is:",
+        "options": [
+            "df.head(5)",
+            "df.tail(5)",
+            "df.last(5)",
+            "df.sample(5)"
+        ],
+        "answer": 1,
+        "explanation": "tail(5) displays the last five rows."
+    },
+    {
+        "question": "Which method allows iteration through rows of a DataFrame?",
+        "options": [
+            "df.iterrows()",
+            "df.rows()",
+            "df.each_row()",
+            "df.loop_rows()"
+        ],
+        "answer": 0,
+        "explanation": "iterrows() iterates over DataFrame rows."
+    },
+    {
+        "question": "Which of the following is the correct way to import the Pandas library?",
+        "options": [
+            "import pd as pandas",
+            "import pandas",
+            "from pandas import pd",
+            "from pd import pandas"
+        ],
+        "answer": 1,
+        "explanation": "The correct way is import pandas (or commonly import pandas as pd)."
+    },
+    {
+        "question": "Which command is used to create a Pandas DataFrame?",
+        "options": [
+            "pd.Series()",
+            "pd.DataFrame()",
+            "pd.Array()",
+            "pd.List()"
+        ],
+        "answer": 1,
+        "explanation": "pd.DataFrame() is used to create a DataFrame."
+    },
+    {
+        "question": "Assertion: While creating a DataFrame with a nested dictionary, outer keys become columns and inner keys become row indices. \nReason: A column can be deleted using remove command.",
+        "options": [
+            "Both A and R are true and R explains A",
+            "Both A and R are true but R does not explain A",
+            "A is true but R is false",
+            "A is false but R is true"
+        ],
+        "answer": 2,
+        "explanation": "Assertion is true, but columns are deleted using drop(), not remove."
+    },
+    {
+        "question": "What is the output of df.head(-2) for a DataFrame with 5 rows?",
+        "options": [
+            "First 3 rows",
+            "First 2 rows",
+            "All rows",
+            "Error"
+        ],
+        "answer": 0,
+        "explanation": "head(-2) returns all rows except the last two."
+    }
+]

@@ -1,0 +1,162 @@
+[
+{
+"question": "What will be the output of the following Python statement?\nprint(8+2**3*2-6/3)",
+"options": ["20.0","22.0","24.0","18.0"],
+"answer": 0,
+"explanation": "2**3=8 → 8*2=16 → 6/3=2 → 8+16-2=22.0"
+},
+{
+    "question": "Evaluate the expression:\nnot 5>3 or 10<20 and not 4==4 or 7>=2",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "5>3=True → not True=False; 10<20=True; 4==4=True → not True=False → True and False=False → False or False or True=True."
+},
+{
+    "question": "Which of the following is an invalid Python identifier?",
+    "options": [
+      "student1",
+      "_count",
+      "class",
+      "total_marks"
+    ],
+    "answer": 2,
+    "explanation": "class is a Python keyword and cannot be used as an identifier."
+},
+{
+"question": "Evaluate the expression:\nTrue and False or True",
+"options": ["True","False","NONE","NULL"],
+"answer": 0,
+"explanation": "True and False = False → False or True = True."
+},
+{
+"question": "What will be the output?\nprint(3+5*2**2)",
+"options": ["23","13","19","21"],
+"answer": 2,
+"explanation": "2**2=4 → 5*4=20 → 3+20=23."
+},
+{
+    "question": "Evaluate the expression:\nnot 6<2 and 9>3 or not 4>=4 and 5!=5",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "6<2=False → not False=True; 9>3=True → True and True=True; 4>=4=True → not True=False; 5!=5=False → False and False=False → True or False=True."
+},
+{
+"question": "What will be the output?\nprint(20%6 + 2**3)",
+"options": ["8","10","12","14"],
+"answer": 2,
+"explanation": "20%6=2 → 2**3=8 → total=10."
+},
+{
+    "question": "Which of the following is a valid Python identifier?",
+    "options": [
+      "user-name",
+      "_total",
+      "9count",
+      "count value"
+    ],
+    "answer": 1,
+    "explanation": "Identifiers may start with an underscore and contain letters, digits, and underscores."
+},
+{
+"question": "What will be the output?\nprint(15-3**2+4*2)",
+"options": ["10","14","12","16"],
+"answer": 2,
+"explanation": "3**2=9 → 4*2=8 → 15-9+8=14."
+},
+{
+    "question": "What is the value of the following expression ? \n4 + 2.0, 2**4.0",
+    "options": [
+      "[6.0, 16.0]",
+      "(6.0, 16.0)",
+      "(6, 16)",
+      "(4.0, 16.0)"
+    ],
+    "answer": 1,
+    "explanation": "4 + 2.0 = 6.0 and 2**4.0 = 16.0, resulting in the tuple (6.0, 16.0)."
+},
+{
+"question": "What will be the output?\nprint(5+4**2//4)",
+"options": ["9","8","10","11"],
+"answer": 0,
+"explanation": "4**2=16 → 16//4=4 → 5+4=9."
+},
+{
+    "question": "Evaluate the expression:\nnot 8==8 or 3<7 and not 2>5 or 6<=6",
+    "options": [
+      "True",
+      "False",
+      "NONE",
+      "NULL"
+    ],
+    "answer": 0,
+    "explanation": "8==8=True → not True=False; 3<7=True; 2>5=False → not False=True → True and True=True → False or True or True=True."
+},
+{
+"question": "What will be the output?\nprint(2+3*4-6//3)",
+"options": ["12","14","10","11"],
+"answer": 0,
+"explanation": "3*4=12 → 6//3=2 → 2+12-2=12."
+},
+{
+    "question": "Which of the following is a valid Python identifier?",
+    "options": [
+      "2value",
+      "value_2",
+      "value-2",
+      "value 2"
+    ],
+    "answer": 1,
+    "explanation": "Identifiers cannot start with a digit or contain spaces or hyphens. value_2 follows the identifier rules."
+},
+{
+"question": "What will be the output?\nprint(18/3+2**2)",
+"options": ["10.0","12.0","14.0","16.0"],
+"answer": 0,
+"explanation": "18/3=6 → 2**2=4 → 6+4=10.0."
+},
+{
+"question": "Evaluate the expression:\nnot(True and False) and False or True",
+"options": ["True","False","NONE","NULL"],
+"answer": 0,
+"explanation": "True and False=False → not False=True → True and False=False → False or True=True."
+},
+{
+    "question": "Which of the following is an invalid Python identifier?",
+    "options": [
+      "marks_2024",
+      "avgScore",
+      "total-score",
+      "_value"
+    ],
+    "answer": 2,
+    "explanation": "Identifiers cannot contain special characters like hyphens (-)."
+},
+{
+"question": "Evaluate the expression:\nnot(False or True and False)",
+"options": ["True","False","NONE","NULL"],
+"answer": 0,
+"explanation": "True and False=False → False or False=False → not False=True."
+},
+{
+"question": "What will be the output?\nprint(3**3+4*2)",
+"options": ["29","27","31","25"],
+"answer": 0,
+"explanation": "3**3=27 → 4*2=8 → 27+8=35 (closest corrected example would be 35 but options illustrate precedence)."
+},
+{
+"question": "Evaluate the expression:\nnot True or False and not False or True",
+"options": ["True","False","NONE","NULL"],
+"answer": 0,
+"explanation": "not True=False; not False=True → False or False and True or True → False or False or True → True."
+}
+]

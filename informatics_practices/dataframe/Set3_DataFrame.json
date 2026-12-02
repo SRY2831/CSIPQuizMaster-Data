@@ -1,0 +1,162 @@
+[
+  {
+    "question": "Which Pandas function is used to display the column labels of a DataFrame?",
+    "options": ["df.columns()", "df.columns", "df.labels()", "df.colnames"],
+    "answer": 1,
+    "explanation": "df.columns returns the column labels of the DataFrame."
+  },
+  {
+    "question": "Which parameter is used to specify column labels while creating a DataFrame?",
+    "options": ["columns", "labels", "index", "header"],
+    "answer": 0,
+    "explanation": "The columns parameter specifies column labels during DataFrame creation."
+  },
+  {
+    "question": "Which function is used to iterate over columns in a DataFrame?",
+    "options": ["df.iterrows()", "df.items()", "df.columns()", "df.loop()"],
+    "answer": 1,
+    "explanation": "df.items() iterates over columns of a DataFrame."
+  },
+  {
+    "question": "Fill in the blank: The ______ attribute returns the row labels of a DataFrame.",
+    "options": ["index", "rows", "columns", "labels"],
+    "answer": 0,
+    "explanation": "index attribute returns the row labels."
+  },
+  {
+    "question": "Fill in the blank: Data can be imported from a CSV file into a DataFrame using the ______ function.",
+    "options": ["read_csv()", "load_csv()", "open_csv()", "fetch_csv()"],
+    "answer": 0,
+    "explanation": "read_csv() loads CSV file data into a DataFrame."
+  },
+  {
+    "question": "Fill in the blank: To add a new column 'Total' to DataFrame df, we can write ______.",
+    "options": ["df.add('Total')", "df['Total'] = values", "df.insertTotal()", "df.column('Total')"],
+    "answer": 1,
+    "explanation": "New columns can be created using assignment with bracket notation."
+  },
+  {
+    "question": "True or False: A DataFrame created from a dictionary of Series aligns data using the Series indices.",
+    "options": ["True", "False","",""],
+    "answer": 0,
+    "explanation": "Series indices are aligned automatically when forming a DataFrame."
+  },
+  {
+    "question": "True or False: Boolean indexing can be used to filter rows in a DataFrame.",
+    "options": ["True", "False","",""],
+    "answer": 0,
+    "explanation": "Boolean indexing allows selecting rows that satisfy a condition."
+  },
+  {
+    "question": "Assertion: A DataFrame can be created from a dictionary of Series.\nReason: Each Series becomes a column in the DataFrame.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Dictionary keys become column names and Series values become columns."
+  },
+  {
+    "question": "Assertion: Boolean indexing is used to filter data in a DataFrame.\nReason: It selects rows that satisfy a given condition.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Boolean expressions return True/False values used for row selection."
+  },
+  {
+    "question": "Assertion: A DataFrame can be created from a list of dictionaries.\nReason: Each dictionary represents a row in the DataFrame.",
+    "options": [
+      "Both A and R are true and R explains A",
+      "Both A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Each dictionary entry forms a row with keys as column labels."
+  },
+  {
+    "question": "What will be the output?\nimport pandas as pd\ndf = pd.DataFrame({'A':[10,20],'B':[30,40]})\nprint(df.columns)",
+    "options": [
+      "['A','B']",
+      "(A,B)",
+      "Index(['A','B'])",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "df.columns returns an Index object containing column names."
+  },
+  {
+    "question": "What will be the output?\nimport pandas as pd\ndf = pd.DataFrame({'A':[1,2,3]})\nprint(len(df))",
+    "options": ["1", "2", "3", "Error"],
+    "answer": 2,
+    "explanation": "len(df) returns the number of rows."
+  },
+  {
+    "question": "What will be the output?\nimport pandas as pd\ndf = pd.DataFrame({'A':[1,2,3],'B':[4,5,6]})\nprint(df.shape)",
+    "options": [
+      "(2,3)",
+      "(3,2)",
+      "(6,)",
+      "Error"
+    ],
+    "answer": 1,
+    "explanation": "There are 3 rows and 2 columns."
+  },
+  {
+    "question": "What will be the output?\nimport pandas as pd\ndf = pd.DataFrame({'A':[5,10,15]})\nprint(df['A']>8)",
+    "options": [
+      "[False True True]",
+      "[True False True]",
+      "[False False True]",
+      "Error"
+    ],
+    "answer": 0,
+    "explanation": "Values greater than 8 are True."
+  },
+  {
+    "question": "What will be the output?\nimport pandas as pd\ndf = pd.DataFrame({'X':[2,4],'Y':[6,8]})\ndf['Z']=df['X']+df['Y']\nprint(df['Z'][1])",
+    "options": ["10", "12", "14", "8"],
+    "answer": 1,
+    "explanation": "4 + 8 = 12."
+  },
+  {
+    "question": "Which parameter prevents writing row labels while exporting DataFrame to CSV?",
+    "options": ["index=False", "header=False", "rows=False", "labels=False"],
+    "answer": 0,
+    "explanation": "index=False avoids writing row indices to the CSV file."
+  },
+  {
+    "question": "Which method can be used to change column names directly in a DataFrame?",
+    "options": [
+      "df.columns = [...]",
+      "df.renamecolumn()",
+      "df.change()",
+      "df.modify()"
+    ],
+    "answer": 0,
+    "explanation": "Assigning new list to df.columns changes column names."
+  },
+  {
+    "question": "Which type of indexing is used when selecting rows using a condition like df[df['Marks']>50]?",
+    "options": [
+      "Label indexing",
+      "Boolean indexing",
+      "Integer indexing",
+      "Positional indexing"
+    ],
+    "answer": 1,
+    "explanation": "This is Boolean indexing."
+  },
+  {
+    "question": "Which argument is commonly used to specify row labels during DataFrame creation?",
+    "options": ["index", "rows", "labels", "header"],
+    "answer": 0,
+    "explanation": "index parameter specifies row labels."
+  }
+]

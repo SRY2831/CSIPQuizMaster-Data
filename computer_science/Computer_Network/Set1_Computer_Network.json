@@ -1,0 +1,222 @@
+[
+  {
+    "question": "Which protocol is used to retrieve emails from a mail server?",
+    "options": [
+      "SMTP",
+      "FTP",
+      "POP3",
+      "PPP"
+    ],
+    "answer": 2,
+    "explanation": "POP3 retrieves emails from mail server."
+  },
+  {
+    "question": "Which statement about Hub and Switch is correct?",
+    "options": [
+      "Hub sends data to all devices while switch sends to specific device",
+      "Hub sends only to connected devices and switch sends to all",
+      "Hub and switch are same",
+      "Both are wireless devices"
+    ],
+    "answer": 0,
+    "explanation": "Hub broadcasts to all ports; switch sends frames to correct device."
+  },
+  {
+    "question": "Which technology is used to create the structure of a web page?",
+    "options": [
+      "CSS",
+      "HTML",
+      "JavaScript",
+      "FTP"
+    ],
+    "answer": 1,
+    "explanation": "HTML defines the structure of web pages."
+  },
+  {
+    "question": "________ is a communication methodology designed to deliver voice and multimedia over Internet protocol.",
+    "options": [
+      "VoIP",
+      "SMTP",
+      "PPP",
+      "HTTP"
+    ],
+    "answer": 0,
+    "explanation": "VoIP (Voice over Internet Protocol) enables voice communication over IP networks."
+  },
+  {
+    "question": "If pictures are transferred between a phone and laptop using Bluetooth, what type of network is formed?",
+    "options": [
+      "PAN",
+      "LAN",
+      "MAN",
+      "WAN"
+    ],
+    "answer": 0,
+    "explanation": "Bluetooth communication forms a Personal Area Network."
+  },
+  {
+    "question": "Fill in the blank:\nThe modem at the sender\u2019s computer end acts as a ______.",
+    "options": [
+      "Model",
+      "Modulator",
+      "Demodulator",
+      "Converter"
+    ],
+    "answer": 1,
+    "explanation": "Sender side converts digital signals to analog signals (modulation)."
+  },
+  {
+    "question": "Fill in the blank:\nIn ______ switching, a dedicated path is established before communication begins.",
+    "options": [
+      "Packet Switching",
+      "Circuit Switching",
+      "Message Switching",
+      "Frame Switching"
+    ],
+    "answer": 1,
+    "explanation": "Circuit switching establishes a dedicated communication path."
+  },
+  {
+    "question": "Which protocol transfers files over the Internet?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "PPP",
+      "HTTPS"
+    ],
+    "answer": 1,
+    "explanation": "FTP stands for File Transfer Protocol."
+  },
+  {
+    "question": "Which device connects networks using different protocols?",
+    "options": [
+      "Modem",
+      "Gateway",
+      "Switch",
+      "Repeater"
+    ],
+    "answer": 1,
+    "explanation": "Gateway connects networks with different protocols."
+  },
+  {
+    "question": "Which switching technique breaks data into packets allowing shared network resources?",
+    "options": [
+      "Circuit Switching",
+      "Packet Switching",
+      "Message Switching",
+      "Frame Relay"
+    ],
+    "answer": 1,
+    "explanation": "Packet switching divides data into packets."
+  },
+  {
+    "question": "Which of the following devices is essential to set up a wired LAN ?",
+    "options": [
+      "Modem",
+      "NIC",
+      "Repeater",
+      "Firewall"
+    ],
+    "answer": 1,
+    "explanation": "NIC (Network Interface Card) is required to connect a computer to a wired LAN."
+  },
+  {
+    "question": "Which network device serves as the entry and exit point of a network, as all the data coming in or going out of a network must first pass through it?",
+    "options": [
+      "Modem",
+      "Gateway",
+      "Switch",
+      "Repeater"
+    ],
+    "answer": 1,
+    "explanation": "A gateway acts as the entry and exit point of a network."
+  },
+  {
+    "question": "Which of the following IP addresses is valid?",
+    "options": [
+      "122.94.96.212",
+      "212.254.258.210",
+      "210.10.12.156.209",
+      "122.294.56.68"
+    ],
+    "answer": 0,
+    "explanation": "Each octet must be between 0 and 255."
+  },
+  {
+    "question": "________ is used for point-to-point communication such as radar and satellite.",
+    "options": [
+      "Infrared waves",
+      "Bluetooth",
+      "Microwaves",
+      "Radiowaves"
+    ],
+    "answer": 2,
+    "explanation": "Microwaves are commonly used in satellite and radar communication."
+  },
+  {
+    "question": "Fill in the blank:\nIn ______ switching, before communication starts, a dedicated path is identified between sender and receiver.",
+    "options": [
+      "Packet",
+      "Graph",
+      "Circuit",
+      "Plot"
+    ],
+    "answer": 2,
+    "explanation": "Circuit switching establishes a dedicated path before communication."
+  },
+  {
+    "question": "Which protocol out of the following is used to send and receive emails over a computer network?",
+    "options": [
+      "PPP",
+      "HTTP",
+      "FTP",
+      "SMTP"
+    ],
+    "answer": 3,
+    "explanation": "SMTP (Simple Mail Transfer Protocol) is used for sending emails."
+  },
+  {
+    "question": "Which of the following options is the correct unit of measurement for network bandwidth?",
+    "options": [
+      "KB",
+      "Bit",
+      "Hz",
+      "Km"
+    ],
+    "answer": 2,
+    "explanation": "Bandwidth refers to frequency range measured in Hertz."
+  },
+  {
+    "question": "Fill in the blank:\n___________ is a set of rules that needs to be followed by communicating parties in order to have reliable data communication over a network.",
+    "options": [
+      "Protocol",
+      "Topology",
+      "Bandwidth",
+      "Gateway"
+    ],
+    "answer": 0,
+    "explanation": "Protocol defines rules for communication between network devices."
+  },
+  {
+    "question": "Assertion (A): HTTP is considered a secure protocol for transmitting sensitive information over the Internet.\nReason (R): HTTP encrypts data using Secure Socket Layer (SSL).",
+    "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ],
+    "answer": 3,
+    "explanation": "HTTP itself is not secure; HTTPS uses encryption such as SSL/TLS for secure communication."
+  },
+  {
+    "question": "Ethernet card is also known as:",
+    "options": [
+      "LIC",
+      "MIC",
+      "NIC",
+      "OIC"
+    ],
+    "answer": 2,
+    "explanation": "Ethernet card is also called Network Interface Card (NIC)."
+  }
+]
