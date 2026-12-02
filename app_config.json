@@ -4,6 +4,17 @@
     "IP",
     "Economics"
   ],
+  "keyPrefixSubjects": {
+    "ART": [
+      "Economics"
+    ],
+    "CS": [
+      "Computer"
+    ],
+    "IP": [
+      "IP"
+    ]
+  },
   "activeTopics": {
     "Computer": [
       "Python Basics",
