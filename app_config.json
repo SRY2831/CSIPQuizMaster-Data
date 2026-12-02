@@ -1,0 +1,41 @@
+{
+  "activeSubjects": [
+    "Computer",
+    "IP",
+    "Economics"
+  ],
+  "activeTopics": {
+    "Computer": [
+      "Python Basics",
+      "String",
+      "List and Tuple",
+      "Dictionary",
+      "Modules",
+      "Function and Stack",
+      "File Handling",
+      "SQL",
+      "Connectivity and Exception Handling",
+      "Computer Network",
+      "CBSE Board QP",
+      "CBSE Sample Paper"
+    ],
+    "IP": [
+      "Series",
+      "DataFrame",
+      "SQL",
+      "Computer Networks",
+      "Societal Impact",
+      "Matplotlib",
+      "CBSE_Board_Paper"
+    ],
+    "Economics": [
+      "Macro Economics",
+      "Nation Income Accounting",
+      "Money and Banking",
+      "Determination of Income & Employment",
+      "Government Budget and the Economy",
+      "Open Economy Macroeconomics"
+    ]
+  },
+  "inactiveSets": []
+}
