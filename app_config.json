@@ -1,18 +1,22 @@
 {
   "activeSubjects": [
     "Computer",
-    "IP",
-    "Economics"
+    "IP"
   ],
-  "keyPrefixSubjects": {
-    "ART": [
-      "Economics"
-    ],
-    "CS": [
+  "adminEmailDomain": "@dbtech.com",
+  "emailPrefixSubjects": {
+    "cs": [
       "Computer"
     ],
-    "IP": [
+    "ip": [
       "IP"
+    ],
+    "art": [
+      "Economics"
+    ],
+    "com": [
+      "IP",
+      "Economics"
     ]
   },
   "activeTopics": {

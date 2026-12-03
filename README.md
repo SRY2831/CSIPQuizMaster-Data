@@ -4,20 +4,22 @@ Dynamic subjects, chapters (topics), question sets, and app activation configura
 
 ## Structure
 
-- `app_config.json` — Controls which **subjects**, **key-prefix subject groups**, **chapters (topics)**, and **sets** are activated/visible in the app.
+- `app_config.json` — Controls which **subjects**, **admin email-prefix subject groups**, **chapters (topics)**, and **sets** are activated/visible in the app.
 - `catalog.json` — Master index of all question sets and their `version` / `downloadUrl`.
 - `computer_science/` — Computer Science question sets.
 - `informatics_practices/` — Informatics Practices (IP) question sets.
 - `economics/` — Economics question sets.
 
-## Controlling Active Subjects, Key Prefix Groups, Topics & Sets (`app_config.json`)
+## Controlling Active Subjects, Admin Email Prefix Groups, Topics & Sets (`app_config.json`)
 
-- **Default Subjects (`"activeSubjects"`):** Shown when the user is in Guest Mode or signed in without an activation key.
-- **Activation-Key Prefix Subjects (`"keyPrefixSubjects"`):** Shown when the user signs in/activates with a key starting with that prefix (case-insensitive):
-  - Keys starting with **`ART`** → shows subjects listed under `"ART"`
-  - Keys starting with **`CS`** → shows subjects listed under `"CS"`
-  - Keys starting with **`IP`** → shows subjects listed under `"IP"`
-  - You can add or change any prefix and its subject list right here without rebuilding the app.
+- **Default Subjects (`"activeSubjects"`):** Shown to Guests and regular users (e.g., `["Computer", "IP"]`).
+- **Admin Email Domain (`"adminEmailDomain"`):** Domain suffix required for admin-created accounts (default `"@dbtech.com"`). Self-registration with this domain is blocked inside the app.
+- **Email-Prefix Subject Groups (`"emailPrefixSubjects"`):** When an admin-created user signs in with an email ending in `@dbtech.com` AND starting with one of these prefixes (case-insensitive), email verification is skipped and only that group's subjects are displayed & unlocked:
+  - `cs...@dbtech.com` → subjects listed under `"cs"` (e.g. `["Computer"]`)
+  - `ip...@dbtech.com` → subjects listed under `"ip"` (e.g. `["IP"]`)
+  - `art...@dbtech.com` → subjects listed under `"art"` (e.g. `["Economics"]`)
+  - `com...@dbtech.com` → subjects listed under `"com"` (e.g. `["IP", "Economics"]`)
+  - **Add or edit groups anytime:** Simply add new prefix keys (e.g. `"all": ["Computer", "IP", "Economics"]`) or add/remove subject names in any group list right here in `app_config.json` — no app update needed.
 - **Activate / Deactivate a Chapter (Topic):** Add or remove the topic name under `"activeTopics"` for that subject (or use `["*"]` to show every topic from `catalog.json`).
 - **Hide a Specific Set:** Add its `fileId` (or `"Topic/SetName"`) to `"inactiveSets"`, or set `"active": false` on that item in `catalog.json`.
 
