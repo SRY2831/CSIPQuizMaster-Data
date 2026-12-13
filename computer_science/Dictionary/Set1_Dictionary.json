@@ -1,6 +1,11 @@
 [
   {
-    "question": "State True or False:\nThe clear() method removes all elements from a dictionary.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State True or False:\nThe clear() method removes all elements from a dictionary."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -11,7 +16,20 @@
     "explanation": "clear() deletes all key-value pairs from the dictionary."
   },
   {
-    "question": "What will be the output?\nmy_dict={\"name\":\"Alicia\",\"age\":27,\"city\":\"DELHI\"}\nprint(my_dict.get(\"profession\",\"Not Specified\"))",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "my_dict={\"name\":\"Alicia\",\"age\":27,\"city\":\"DELHI\"}",
+          "print(my_dict.get(\"profession\",\"Not Specified\"))"
+        ]
+      }
+    ],
     "options": [
       "Alicia",
       "DELHI",
@@ -22,40 +40,113 @@
     "explanation": "profession key doesn't exist, so default value is returned."
   },
   {
-    "question": "Which statement merges the contents of two dictionaries dict_exam and dict_result?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which statement merges the contents of two dictionaries dict_exam and dict_result?"
+      }
+    ],
     "options": [
-      "dict_exam.update(dict_result)",
-      "dict_exam + dict_result",
-      "dict_exam.add(dict_result)",
-      "dict_exam.merge(dict_result)"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "dict_exam.update(dict_result)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "dict_exam + dict_result"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "dict_exam.add(dict_result)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "dict_exam.merge(dict_result)"
+      }
     ],
     "answer": 0,
     "explanation": "update() merges the key-value pairs of another dictionary into the current dictionary."
   },
   {
-    "question": "Which statement deletes key 'Red' from dictionary D1?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which statement deletes key 'Red' from dictionary D1?"
+      }
+    ],
     "options": [
-      "delete D1('Red')",
-      "del D1['Red']",
-      "del.D1['Red']",
-      "D1.del['Red']"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "delete D1('Red')"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "del D1['Red']"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "del.D1['Red']"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "D1.del['Red']"
+      }
     ],
     "answer": 1,
     "explanation": "The del keyword removes a key-value pair from a dictionary."
   },
   {
-    "question": "If my_dict is a dictionary as defined below, then which statement will raise an exception?\nmy_dict={'apple':10,'banana':20,'orange':30}",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "If my_dict is a dictionary as defined below, then which statement will raise an exception?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "my_dict={'apple':10,'banana':20,'orange':30}"
+      }
+    ],
     "options": [
-      "my_dict.get('orange')",
-      "print(my_dict['apple','banana'])",
-      "my_dict['apple']=20",
-      "print(str(my_dict))"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "my_dict.get('orange')"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(my_dict['apple','banana'])"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "my_dict['apple']=20"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(str(my_dict))"
+      }
     ],
     "answer": 1,
     "explanation": "Dictionary keys must be single keys; ('apple','banana') causes KeyError."
   },
   {
-    "question": "Which of the following is a mapped data type ?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following is a mapped data type ?"
+      }
+    ],
     "options": [
       "List",
       "Sets",
@@ -66,40 +157,112 @@
     "explanation": "Dictionary is a mapped data type that stores key-value pairs."
   },
   {
-    "question": "If the dictionary D1 is defined as : D1={1:'a',2:'b'} then which of the following statements is incorrect and hence will result in an error ?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "If the dictionary D1 is defined as : D1={1:'a',2:'b'} then which of the following statements is incorrect and hence will result in an error ?"
+      }
+    ],
     "options": [
-      "D1.get(1)",
-      "D1.get(3)",
-      "D1.del(1)",
-      "D1.clear()"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "D1.get(1)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "D1.get(3)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "D1.del(1)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "D1.clear()"
+      }
     ],
     "answer": 2,
     "explanation": "There is no method called del() for dictionary objects."
   },
   {
-    "question": "Which statement(s) would give an error after executing the following code?\nStud={\"Murugan\":100,\"Mithu\":95}\nprint(Stud[95])\nStud[\"Murugan\"]=99\nprint(Stud.pop())\nprint(Stud)",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which statement(s) would give an error after executing the following code?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "Stud={\"Murugan\":100,\"Mithu\":95}",
+          "print(Stud[95])",
+          "Stud[\"Murugan\"]=99",
+          "print(Stud.pop())",
+          "print(Stud)"
+        ]
+      }
+    ],
     "options": [
       "Statement 2",
       "Statement 3",
       "Statement 4",
       "Statements 2 and 4"
     ],
-    "answer": 0,
-    "explanation": "Stud[95] causes a KeyError because 95 is not a key in the dictionary."
+    "answer": 3,
+    "explanation": "Stud[95] raises KeyError because 95 is not a key. Stud.pop() raises TypeError because pop() on a dictionary needs a key."
   },
   {
-    "question": "Given the dictionary:\nDay={1:\"Monday\",2:\"Tuesday\",3:\"Wednesday\"}\nWhich statement will return \"Tuesday\"?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Given the dictionary:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "Day={1:\"Monday\",2:\"Tuesday\",3:\"Wednesday\"}"
+      },
+      {
+        "type": "text",
+        "content": "Which statement will return \"Tuesday\"?"
+      }
+    ],
     "options": [
-      "Day.pop()",
-      "Day.pop(2)",
-      "Day.pop(1)",
-      "Day.pop(\"Tuesday\")"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "Day.pop()"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "Day.pop(2)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "Day.pop(1)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "Day.pop(\"Tuesday\")"
+      }
     ],
     "answer": 1,
     "explanation": "pop(2) removes and returns the value associated with key 2, which is Tuesday."
   },
   {
-    "question": "Which of the following functions is valid for both list and dictionary datatype?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following functions is valid for both list and dictionary datatype?"
+      }
+    ],
     "options": [
       "items()",
       "len()",
@@ -110,7 +273,21 @@
     "explanation": "len() returns the number of elements in both lists and dictionaries."
   },
   {
-    "question": "Consider the statements below and choose the correct output:\nD={'S01':95,'S02':96}\nfor I in D:\n  print(I,end='#')",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Consider the statements below and choose the correct output:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "D={'S01':95,'S02':96}",
+          "for I in D:",
+          "    print(I,end='#')"
+        ]
+      }
+    ],
     "options": [
       "S01#S02#",
       "95#96#",
@@ -121,7 +298,12 @@
     "explanation": "Iterating over a dictionary returns its keys."
   },
   {
-    "question": "Which built-in function returns a dictionary?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which built-in function returns a dictionary?"
+      }
+    ],
     "options": [
       "dict()",
       "keys()",
@@ -132,7 +314,20 @@
     "explanation": "dict() creates and returns a dictionary object."
   },
   {
-    "question": "What will be the output of the following code?\nD={'A':10,'B':20,'C':30}\nprint(len(D))",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the following code?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "D={'A':10,'B':20,'C':30}",
+          "print(len(D))"
+        ]
+      }
+    ],
     "options": [
       "2",
       "3",
@@ -143,7 +338,12 @@
     "explanation": "len() returns the number of key-value pairs in the dictionary."
   },
   {
-    "question": "Which method returns all the keys present in a dictionary?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which method returns all the keys present in a dictionary?"
+      }
+    ],
     "options": [
       "keys()",
       "values()",
@@ -154,7 +354,12 @@
     "explanation": "keys() returns a view object containing all keys of the dictionary."
   },
   {
-    "question": "Which method returns all the values stored in a dictionary?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which method returns all the values stored in a dictionary?"
+      }
+    ],
     "options": [
       "keys()",
       "items()",
@@ -165,7 +370,12 @@
     "explanation": "values() returns all values stored in the dictionary."
   },
   {
-    "question": "Which method returns key-value pairs as tuples in a dictionary?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which method returns key-value pairs as tuples in a dictionary?"
+      }
+    ],
     "options": [
       "keys()",
       "items()",
@@ -176,7 +386,12 @@
     "explanation": "items() returns a view object containing tuples of (key, value)."
   },
   {
-    "question": "Which method removes the last inserted key-value pair from a dictionary?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which method removes the last inserted key-value pair from a dictionary?"
+      }
+    ],
     "options": [
       "pop()",
       "popitem()",
@@ -187,7 +402,12 @@
     "explanation": "popitem() removes and returns the last inserted key-value pair."
   },
   {
-    "question": "Which method creates a new dictionary with specified keys and a common value?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which method creates a new dictionary with specified keys and a common value?"
+      }
+    ],
     "options": [
       "copy()",
       "fromkeys()",
@@ -198,7 +418,20 @@
     "explanation": "fromkeys() creates a new dictionary using given keys and assigns a common value."
   },
   {
-    "question": "What will be the output?\nD={'x':5,'y':10,'z':15}\nprint(max(D.values()))",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "D={'x':5,'y':10,'z':15}",
+          "print(max(D.values()))"
+        ]
+      }
+    ],
     "options": [
       "x",
       "15",
@@ -209,7 +442,12 @@
     "explanation": "max(D.values()) returns the maximum value among the dictionary values."
   },
   {
-    "question": "Which function returns the sorted list of dictionary keys?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which function returns the sorted list of dictionary keys?"
+      }
+    ],
     "options": [
       "sort()",
       "sorted()",
@@ -220,7 +458,12 @@
     "explanation": "sorted() returns a sorted list of elements such as dictionary keys."
   },
   {
-    "question": "Assertion (A): Dictionaries in Python are mutable objects.\nReason (R): Items in a dictionary can be added, removed, or modified after creation.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): Dictionaries in Python are mutable objects.\nReason (R): Items in a dictionary can be added, removed, or modified after creation."
+      }
+    ],
     "options": [
       "Both A and R are true and R is the correct explanation of A",
       "Both A and R are true but R is not the correct explanation of A",
@@ -231,7 +474,12 @@
     "explanation": "Dictionaries are mutable and allow modification of key-value pairs."
   },
   {
-    "question": "Which method returns the value of a key if it exists, otherwise inserts the key with a specified value?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which method returns the value of a key if it exists, otherwise inserts the key with a specified value?"
+      }
+    ],
     "options": [
       "setdefault()",
       "update()",

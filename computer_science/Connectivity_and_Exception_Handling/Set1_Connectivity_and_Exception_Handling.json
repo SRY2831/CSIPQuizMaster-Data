@@ -1,6 +1,23 @@
 [
   {
-    "question": "What will be the output of the following Python code?\ntry:\n x=10/0\nexcept Exception:\n print(\"Some other error!\")\nexcept ZeroDivisionError:\n print(\"Division by zero error!\")",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the following Python code?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "try:",
+          "    x=10/0",
+          "except Exception:",
+          "    print(\"Some other error!\")",
+          "except ZeroDivisionError:",
+          "    print(\"Division by zero error!\")"
+        ]
+      }
+    ],
     "options": [
       "Division by zero error!",
       "Some other error!",
@@ -11,7 +28,12 @@
     "explanation": "Exception is caught before ZeroDivisionError because ZeroDivisionError is a subclass of Exception."
   },
   {
-    "question": "Which argument may not necessarily be given in mysql.connect()?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which argument may not necessarily be given in mysql.connect()?"
+      }
+    ],
     "options": [
       "host",
       "database",
@@ -22,7 +44,12 @@
     "explanation": "Connection can be established without specifying database initially."
   },
   {
-    "question": "State True or False:\nAn exception may occur even if the program is syntactically correct.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State True or False:\nAn exception may occur even if the program is syntactically correct."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -33,7 +60,12 @@
     "explanation": "Runtime errors may occur even if syntax is correct."
   },
   {
-    "question": "State True or False:\nThe Python interpreter handles logical errors during code execution.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State True or False:\nThe Python interpreter handles logical errors during code execution."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -44,7 +76,12 @@
     "explanation": "Logical errors are not detected by the interpreter; they must be identified by the programmer."
   },
   {
-    "question": "State True or False:\nThe finally block executes only if no exception occurs.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State True or False:\nThe finally block executes only if no exception occurs."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -55,7 +92,12 @@
     "explanation": "finally block always executes regardless of exception."
   },
   {
-    "question": "fetchall() method fetches all rows in a result set and returns a:",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "fetchall() method fetches all rows in a result set and returns a:"
+      }
+    ],
     "options": [
       "Tuple of lists",
       "List of tuples",
@@ -66,7 +108,12 @@
     "explanation": "fetchall() returns all rows as a list of tuples."
   },
   {
-    "question": "fetchone() method fetches only one row in a ResultSet and returns a ________.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "fetchone() method fetches only one row in a ResultSet and returns a ________."
+      }
+    ],
     "options": [
       "Tuple",
       "List",
@@ -77,7 +124,12 @@
     "explanation": "fetchone() returns a single row as a tuple."
   },
   {
-    "question": "State whether the following statement is True or False:\nWhile handling exceptions in Python, name of the exception has to be compulsorily added with except clause.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State whether the following statement is True or False:\nWhile handling exceptions in Python, name of the exception has to be compulsorily added with except clause."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -88,7 +140,25 @@
     "explanation": "except can be written without specifying the exception name."
   },
   {
-    "question": "Consider the code below and choose the correct output:\nN='5'\ntry:\n print('WORD'+N,end='#')\nexcept:\n print('ERROR',end='#')\nfinally:\n print('OVER')",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Consider the code below and choose the correct output:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "N='5'",
+          "try:",
+          "    print('WORD'+N,end='#')",
+          "except:",
+          "    print('ERROR',end='#')",
+          "finally:",
+          "    print('OVER')"
+        ]
+      }
+    ],
     "options": [
       "ERROR#",
       "WORD5#OVER",
@@ -99,7 +169,12 @@
     "explanation": "String concatenation succeeds so 'WORD5#' prints, and finally block prints OVER."
   },
   {
-    "question": "Which Python method is used to save the changes made to the database permanently?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which Python method is used to save the changes made to the database permanently?"
+      }
+    ],
     "options": [
       "execute()",
       "commit()",
@@ -110,7 +185,12 @@
     "explanation": "commit() saves all changes made during the current transaction permanently to the database."
   },
   {
-    "question": "Which function is used to create a cursor object in Python MySQL connectivity?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which function is used to create a cursor object in Python MySQL connectivity?"
+      }
+    ],
     "options": [
       "cursor()",
       "connect()",
@@ -121,7 +201,12 @@
     "explanation": "cursor() method creates a cursor object which is used to execute SQL queries."
   },
   {
-    "question": "Which cursor attribute returns the number of rows affected by the last executed SQL statement?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which cursor attribute returns the number of rows affected by the last executed SQL statement?"
+      }
+    ],
     "options": [
       "rowcount",
       "fetchall",
@@ -132,7 +217,12 @@
     "explanation": "rowcount attribute returns the number of rows affected by an SQL query."
   },
   {
-    "question": "Which placeholder is used in Python MySQL queries to safely pass values to SQL statements?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which placeholder is used in Python MySQL queries to safely pass values to SQL statements?"
+      }
+    ],
     "options": [
       "%d",
       "%f",
@@ -143,7 +233,12 @@
     "explanation": "%s placeholder is used in parameterized queries to safely insert values."
   },
   {
-    "question": "State True or False:\nThe else block in exception handling executes only when no exception occurs in the try block.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State True or False:\nThe else block in exception handling executes only when no exception occurs in the try block."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -154,7 +249,12 @@
     "explanation": "The else block executes only if the try block completes without any exception."
   },
   {
-    "question": "State True or False:\nThe execute() method is used to run SQL commands from Python.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State True or False:\nThe execute() method is used to run SQL commands from Python."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -165,7 +265,12 @@
     "explanation": "execute() method runs SQL queries such as SELECT, INSERT, UPDATE, and DELETE."
   },
   {
-    "question": "Assertion (A): Using parameterized queries in Python improves database security.\nReason (R): Parameterized queries help prevent SQL injection attacks.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): Using parameterized queries in Python improves database security.\nReason (R): Parameterized queries help prevent SQL injection attacks."
+      }
+    ],
     "options": [
       "Both A and R are true and R is the correct explanation of A",
       "Both A and R are true but R is not the correct explanation of A",
@@ -176,7 +281,12 @@
     "explanation": "Parameterized queries prevent SQL injection by separating query structure from data values."
   },
   {
-    "question": "Assertion (A): The finally block in Python exception handling is always executed.\nReason (R): The finally block is used for cleanup actions like closing database connections.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): The finally block in Python exception handling is always executed.\nReason (R): The finally block is used for cleanup actions like closing database connections."
+      }
+    ],
     "options": [
       "Both A and R are true and R is the correct explanation of A",
       "Both A and R are true but R is not the correct explanation of A",
@@ -187,7 +297,12 @@
     "explanation": "finally block always executes and is commonly used for cleanup tasks such as closing database connections."
   },
   {
-    "question": "Which method is commonly used to establish a connection between Python and a MySQL database?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which method is commonly used to establish a connection between Python and a MySQL database?"
+      }
+    ],
     "options": [
       "open()",
       "mysql.connect()",
@@ -198,7 +313,12 @@
     "explanation": "mysql.connect() is used to establish connection between Python and MySQL database."
   },
   {
-    "question": "Which clause in Python exception handling is used to catch and handle an error that occurs in the try block?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which clause in Python exception handling is used to catch and handle an error that occurs in the try block?"
+      }
+    ],
     "options": [
       "finally",
       "except",
@@ -209,7 +329,12 @@
     "explanation": "The except clause catches and handles exceptions that occur in the try block."
   },
   {
-    "question": "Which method is used to execute an SQL query from a cursor object in Python?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which method is used to execute an SQL query from a cursor object in Python?"
+      }
+    ],
     "options": [
       "cursor()",
       "execute()",

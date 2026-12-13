@@ -1,6 +1,19 @@
 [
   {
-    "question": "State if the following statement is True or False:\nUsing the statistics module, the output of the below statements will be 20:\nimport statistics\nstatistics.median([10,20,10,30,10,20,30])",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State if the following statement is True or False:\nUsing the statistics module, the output of the below statements will be 20:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "import statistics",
+          "statistics.median([10,20,10,30,10,20,30])"
+        ]
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -11,7 +24,20 @@
     "explanation": "Sorted list becomes [10,10,10,20,20,30,30]. Median of 7 values is the middle element, which is 20."
   },
   {
-    "question": "What will be the output of the following code?\nL=[\"India\",\"Incredible\",\"Bharat\"]\nprint(L[1][0] + L[2][-1])",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the following code?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "L=[\"India\",\"Incredible\",\"Bharat\"]",
+          "print(L[1][0] + L[2][-1])"
+        ]
+      }
+    ],
     "options": [
       "IT",
       "it",
@@ -22,7 +48,21 @@
     "explanation": "L[1][0] is 'I' from Incredible and L[2][-1] is 't' from Bharat."
   },
   {
-    "question": "Consider the expression:\nprint(19<11 and 29>19 or not 75>30)\nWhat will be the output?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Consider the expression:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(19<11 and 29>19 or not 75>30)"
+      },
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -30,10 +70,15 @@
       "No output"
     ],
     "answer": 1,
-    "explanation": "19<11 is False, 29>19 is True, 75>30 is True \u2192 not True = False. Expression becomes False and True or False \u2192 False."
+    "explanation": "19<11 is False, 29>19 is True, 75>30 is True → not True = False. Expression becomes False and True or False → False."
   },
   {
-    "question": "In SQL, which type of Join(s) may contain duplicate column(s)?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "In SQL, which type of Join(s) may contain duplicate column(s)?"
+      }
+    ],
     "options": [
       "Inner Join",
       "Natural Join",
@@ -44,7 +89,20 @@
     "explanation": "Equi join displays both columns used for joining, which can cause duplicate columns."
   },
   {
-    "question": "What will be the output of the following Python code?\nstr=\"Soft Skills\"\nprint(str[-3::-3])",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the following Python code?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "str=\"Soft Skills\"",
+          "print(str[-3::-3])"
+        ]
+      }
+    ],
     "options": [
       "lSf",
       "Stkl",
@@ -55,7 +113,20 @@
     "explanation": "Starting from index -3 ('l') and moving backwards with step -3 forms 'lSf'."
   },
   {
-    "question": "Write the output of the following Python code:\nfor k in range(7,40,6):\n print(k + '-',end ='')",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Write the output of the following Python code:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "for k in range(7,40,6):",
+          "    print(k + '-',end ='')"
+        ]
+      }
+    ],
     "options": [
       "7-13-19-25-31-37-",
       "7-13-19-25-31-37",
@@ -66,7 +137,17 @@
     "explanation": "print(k + '-',end ='') will generate error as a integer values(k) and string value('-') cannot be concatenated."
   },
   {
-    "question": "What will be the output of the following Python statement?\nprint(10-3**2**2+144/12)",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the following Python statement?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(10-3**2**2+144/12)"
+      }
+    ],
     "options": [
       "-59.0",
       "-59",
@@ -74,10 +155,24 @@
       "Error"
     ],
     "answer": 0,
-    "explanation": "3**2**2 = 3**4 = 81. Expression: 10 - 81 + 12 = -59.0."
+    "explanation": "`3**2**2 = 3**4 = 81`. Expression: 10 - 81 + 12 = -59.0."
   },
   {
-    "question": "Consider the SQL query:\nSELECT department, COUNT(*) FROM employees HAVING COUNT(*)>5 GROUP BY department;\nIdentify the error.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Consider the SQL query:"
+      },
+      {
+        "type": "code",
+        "lang": "sql",
+        "content": "SELECT department, COUNT(*) FROM employees HAVING COUNT(*)>5 GROUP BY department;"
+      },
+      {
+        "type": "text",
+        "content": "Identify the error."
+      }
+    ],
     "options": [
       "HAVING should come after GROUP BY",
       "COUNT(*) cannot be used",
@@ -88,7 +183,24 @@
     "explanation": "Correct syntax: SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*)>5."
   },
   {
-    "question": "What will be the output of the following Python code?\ntry:\n x=10/0\nexcept Exception:\n print(\"Some other error!\")\nexcept ZeroDivisionError:\n print(\"Division by zero error!\")",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the following Python code?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "try:",
+          "    x=10/0",
+          "except Exception:",
+          "    print(\"Some other error!\")",
+          "except ZeroDivisionError:",
+          "    print(\"Division by zero error!\")"
+        ]
+      }
+    ],
     "options": [
       "Division by zero error!",
       "Some other error!",
@@ -99,7 +211,20 @@
     "explanation": "Exception is caught before ZeroDivisionError because ZeroDivisionError is a subclass of Exception."
   },
   {
-    "question": "What will be the output?\nmy_dict={\"name\":\"Alicia\",\"age\":27,\"city\":\"DELHI\"}\nprint(my_dict.get(\"profession\",\"Not Specified\"))",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "my_dict={\"name\":\"Alicia\",\"age\":27,\"city\":\"DELHI\"}",
+          "print(my_dict.get(\"profession\",\"Not Specified\"))"
+        ]
+      }
+    ],
     "options": [
       "Alicia",
       "DELHI",
@@ -110,7 +235,24 @@
     "explanation": "profession key doesn't exist, so default value is returned."
   },
   {
-    "question": "What possible output is expected?\nimport random\nL=[10,30,50,70]\nLower=random.randint(2,2)\nUpper=random.randint(2,3)\nfor K in range(Lower,Upper+1):\n print(L[K],end='@')",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What possible output is expected?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "import random",
+          "L=[10,30,50,70]",
+          "Lower=random.randint(2,2)",
+          "Upper=random.randint(2,3)",
+          "for K in range(Lower,Upper+1):",
+          "    print(L[K],end='@')"
+        ]
+      }
+    ],
     "options": [
       "50@70@",
       "90@",
@@ -121,7 +263,26 @@
     "explanation": "Lower is always 2; Upper can be 2 or 3. Possible output includes 50@70@."
   },
   {
-    "question": "What will be the output?\ni=5\nprint(i,end='@@')\ndef add():\n global i\n i=i+7\n print(i,end='##')\nadd()\nprint(i)",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "i=5",
+          "print(i,end='@@')",
+          "def add():",
+          "    global i",
+          "    i=i+7",
+          "    print(i,end='##')",
+          "add()",
+          "print(i)"
+        ]
+      }
+    ],
     "options": [
       "5@@12##15",
       "5@@5##12",
@@ -132,7 +293,12 @@
     "explanation": "Global variable i becomes 12 after function execution."
   },
   {
-    "question": "Which SQL command can change the cardinality of an existing relation?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which SQL command can change the cardinality of an existing relation?"
+      }
+    ],
     "options": [
       "Insert",
       "Delete",
@@ -143,18 +309,36 @@
     "explanation": "Cardinality refers to number of rows; INSERT adds rows and DELETE removes rows."
   },
   {
-    "question": "What is the output?\nst='Waterskiing is thrilling!'\nprint(st.split(\"i\"))",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What is the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "st='Waterskiing is thrilling!'",
+          "print(st.split(\"i\"))"
+        ]
+      }
+    ],
     "options": [
       "['Watersk','ng ','s thr','ll','ng!']",
       "['Watersk','','ng ','s thr','ll','ng!']",
       "['Watersk','i','ng ','s thr','ll','ng!']",
       "Error"
     ],
-    "answer": 0,
-    "explanation": "split('i') divides the string wherever 'i' occurs."
+    "answer": 1,
+    "explanation": "split('i') divides the string at every 'i'. The two consecutive i's in 'Waterskiing' produce an empty string '' between them."
   },
   {
-    "question": "In SQL, a relation has 5 columns and 6 rows. If 2 columns and 3 rows are added, what is the updated degree?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "In SQL, a relation has 5 columns and 6 rows. If 2 columns and 3 rows are added, what is the updated degree?"
+      }
+    ],
     "options": [
       "7",
       "8",
@@ -165,7 +349,12 @@
     "explanation": "Degree refers to number of columns: 5 + 2 = 7."
   },
   {
-    "question": "Which SQL command removes a column from a table?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which SQL command removes a column from a table?"
+      }
+    ],
     "options": [
       "UPDATE",
       "ALTER",
@@ -176,7 +365,12 @@
     "explanation": "ALTER TABLE is used to drop a column."
   },
   {
-    "question": "Which protocol is used to retrieve emails from a mail server?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which protocol is used to retrieve emails from a mail server?"
+      }
+    ],
     "options": [
       "SMTP",
       "FTP",
@@ -187,7 +381,12 @@
     "explanation": "POP3 retrieves emails from mail server."
   },
   {
-    "question": "Which statement about Hub and Switch is correct?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which statement about Hub and Switch is correct?"
+      }
+    ],
     "options": [
       "Hub sends data to all devices while switch sends to specific device",
       "Hub sends only to connected devices and switch sends to all",
@@ -198,7 +397,12 @@
     "explanation": "Hub broadcasts to all ports; switch sends frames to correct device."
   },
   {
-    "question": "Which technology is used to create the structure of a web page?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which technology is used to create the structure of a web page?"
+      }
+    ],
     "options": [
       "CSS",
       "HTML",
@@ -209,7 +413,12 @@
     "explanation": "HTML defines the structure of web pages."
   },
   {
-    "question": "Assertion: (1,2,3,4).append(5) modifies the original sequence.\nReason: append() adds an element to the end of a list.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion: (1,2,3,4).append(5) modifies the original sequence.\nReason: append() adds an element to the end of a list."
+      }
+    ],
     "options": [
       "Both A and R true and R explains A",
       "Both true but R not explanation",
@@ -220,7 +429,12 @@
     "explanation": "append() works on lists, not tuples."
   },
   {
-    "question": "Assertion: A primary key must be unique and cannot have NULL values.\nReason: Primary key uniquely identifies each row.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion: A primary key must be unique and cannot have NULL values.\nReason: Primary key uniquely identifies each row."
+      }
+    ],
     "options": [
       "Both A and R true and R explains A",
       "Both true but R not explanation",

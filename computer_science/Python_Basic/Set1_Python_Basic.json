@@ -1,9 +1,19 @@
 [
   {
     "blocks": [
-      { "type": "text", "content": "Consider the expression:" },
-      { "type": "code", "lang": "python", "content": "print(19<11 and 29>19 or not 75>30)" },
-      { "type": "text", "content": "What will be the output?" }
+      {
+        "type": "text",
+        "content": "Consider the expression:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(19<11 and 29>19 or not 75>30)"
+      },
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      }
     ],
     "options": [
       "True",
@@ -16,7 +26,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "Write the output of the following Python code:" },
+      {
+        "type": "text",
+        "content": "Write the output of the following Python code:"
+      },
       {
         "type": "code",
         "lang": "python",
@@ -37,8 +50,15 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "What will be the output of the following Python statement?" },
-      { "type": "code", "lang": "python", "content": "print(10-3**2**2+144/12)" }
+      {
+        "type": "text",
+        "content": "What will be the output of the following Python statement?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(10-3**2**2+144/12)"
+      }
     ],
     "options": [
       "-59.0",
@@ -47,11 +67,14 @@
       "Error"
     ],
     "answer": 0,
-    "explanation": "3**2**2 = 3**4 = 81. Expression: 10 - 81 + 12 = -59.0."
+    "explanation": "`3**2**2 = 3**4 = 81`. Expression: 10 - 81 + 12 = -59.0."
   },
   {
     "blocks": [
-      { "type": "text", "content": "State True or False:\nVariable declaration is implicit in Python." }
+      {
+        "type": "text",
+        "content": "State True or False:\nVariable declaration is implicit in Python."
+      }
     ],
     "options": [
       "True",
@@ -64,7 +87,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "Which of the following is an invalid datatype in Python?" }
+      {
+        "type": "text",
+        "content": "Which of the following is an invalid datatype in Python?"
+      }
     ],
     "options": [
       "Set",
@@ -77,8 +103,15 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "Evaluate the expression:" },
-      { "type": "code", "lang": "python", "content": "not True and False or True" }
+      {
+        "type": "text",
+        "content": "Evaluate the expression:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "not True and False or True"
+      }
     ],
     "options": [
       "True",
@@ -91,8 +124,15 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "What is the output?" },
-      { "type": "code", "lang": "python", "content": "print(15.0/4 + (8 + 3.0))" }
+      {
+        "type": "text",
+        "content": "What is the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(15.0/4 + (8 + 3.0))"
+      }
     ],
     "options": [
       "14.75",
@@ -105,7 +145,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "State True or False:\nIn a Python program, if a break statement is given in a nested loop, it terminates the execution of all loops in one go." }
+      {
+        "type": "text",
+        "content": "State True or False:\nIn a Python program, if a break statement is given in a nested loop, it terminates the execution of all loops in one go."
+      }
     ],
     "options": [
       "True",
@@ -118,8 +161,15 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "What will be the output?" },
-      { "type": "code", "lang": "python", "content": "print(3-2**2**3+99/11)" }
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(3-2**2**3+99/11)"
+      }
     ],
     "options": [
       "244",
@@ -128,25 +178,51 @@
       "Error"
     ],
     "answer": 2,
-    "explanation": "2**2**3 = 2**8 = 256 → 3-256+9 = -244.0."
+    "explanation": "`2**2**3 = 2**8 = 256` → 3-256+9 = -244.0."
   },
   {
     "blocks": [
-      { "type": "text", "content": "Which of the following expressions evaluates to False?" }
+      {
+        "type": "text",
+        "content": "Which of the following expressions evaluates to False?"
+      }
     ],
     "options": [
-      { "type": "code", "lang": "python", "content": "not(True) and False" },
-      { "type": "code", "lang": "python", "content": "True or False" },
-      { "type": "code", "lang": "python", "content": "not(False and True)" },
-      { "type": "code", "lang": "python", "content": "True and not(False)" }
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "not(True) and False"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "True or False"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "not(False and True)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "True and not(False)"
+      }
     ],
     "answer": 0,
     "explanation": "not(True) = False, False and False = False."
   },
   {
     "blocks": [
-      { "type": "text", "content": "What is the value of the following expression ?" },
-      { "type": "code", "lang": "python", "content": "3 + 3.00, 3**3.0" }
+      {
+        "type": "text",
+        "content": "What is the value of the following expression ?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "3 + 3.00, 3**3.0"
+      }
     ],
     "options": [
       "[6.0, 27.0]",
@@ -159,7 +235,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "State whether the following statement is True or False.\nIn Python, the print() evaluates the expression before displaying it on the screen." }
+      {
+        "type": "text",
+        "content": "State whether the following statement is True or False.\nIn Python, the print() evaluates the expression before displaying it on the screen."
+      }
     ],
     "options": [
       "True",
@@ -172,7 +251,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "Assertion (A): Every object in Python is assigned a unique identity (ID).\nReason (R): ID remains the same for the lifetime of that object." }
+      {
+        "type": "text",
+        "content": "Assertion (A): Every object in Python is assigned a unique identity (ID).\nReason (R): ID remains the same for the lifetime of that object."
+      }
     ],
     "options": [
       "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
@@ -185,7 +267,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "State True or False:\nIdentifiers are names used to identify a variable or function in a program." }
+      {
+        "type": "text",
+        "content": "State True or False:\nIdentifiers are names used to identify a variable or function in a program."
+      }
     ],
     "options": [
       "True",
@@ -198,7 +283,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "Which of the following is a valid keyword in Python?" }
+      {
+        "type": "text",
+        "content": "Which of the following is a valid keyword in Python?"
+      }
     ],
     "options": [
       "false",
@@ -211,9 +299,19 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "Consider the expression:" },
-      { "type": "code", "lang": "python", "content": "5<10 and 12>7 or not 7>4" },
-      { "type": "text", "content": "What will be the output?" }
+      {
+        "type": "text",
+        "content": "Consider the expression:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "5<10 and 12>7 or not 7>4"
+      },
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      }
     ],
     "options": [
       "True",
@@ -226,7 +324,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "Which of the following operators will return either True or False?" }
+      {
+        "type": "text",
+        "content": "Which of the following operators will return either True or False?"
+      }
     ],
     "options": [
       "+=",
@@ -239,8 +340,15 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "What will be the output of the expression?" },
-      { "type": "code", "lang": "python", "content": "print(4+3*5/3-5%2)" }
+      {
+        "type": "text",
+        "content": "What will be the output of the expression?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "print(4+3*5/3-5%2)"
+      }
     ],
     "options": [
       "8.5",
@@ -253,7 +361,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "State if the following statement is True or False:\nComments are not executed by interpreter." }
+      {
+        "type": "text",
+        "content": "State if the following statement is True or False:\nComments are not executed by interpreter."
+      }
     ],
     "options": [
       "True",
@@ -266,7 +377,10 @@
   },
   {
     "blocks": [
-      { "type": "text", "content": "Which of the following is not a sequential datatype in Python?" }
+      {
+        "type": "text",
+        "content": "Which of the following is not a sequential datatype in Python?"
+      }
     ],
     "options": [
       "Dictionary",

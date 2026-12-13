@@ -1,6 +1,11 @@
 [
   {
-    "question": "State True or False:\nThe 'with' statement automatically closes the file after the block of code is executed.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State True or False:\nThe 'with' statement automatically closes the file after the block of code is executed."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -11,7 +16,12 @@
     "explanation": "The with statement ensures the file is automatically closed after execution."
   },
   {
-    "question": "State True or False:\nThe csv.writer() function is used to read data from a CSV file.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State True or False:\nThe csv.writer() function is used to read data from a CSV file."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -22,7 +32,12 @@
     "explanation": "csv.writer() is used to write data into a CSV file, while csv.reader() is used for reading."
   },
   {
-    "question": "Which file opening mode generates an error if the file does not exist?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which file opening mode generates an error if the file does not exist?"
+      }
+    ],
     "options": [
       "a+",
       "r+",
@@ -33,18 +48,44 @@
     "explanation": "r+ opens a file for reading and writing but raises an error if the file does not exist."
   },
   {
-    "question": "What is the correct syntax of seek()?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What is the correct syntax of seek()?"
+      }
+    ],
     "options": [
-      "file_object.seek(offset [, reference_point])",
-      "seek(offset [, reference_point])",
-      "seek(offset, file_object)",
-      "seek.file_object(offset)"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "file_object.seek(offset [, reference_point])"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "seek(offset [, reference_point])"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "seek(offset, file_object)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "seek.file_object(offset)"
+      }
     ],
     "answer": 0,
     "explanation": "seek() moves the file pointer to a specified position."
   },
   {
-    "question": "Which file mode opens a binary file for both reading and writing without deleting existing content?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which file mode opens a binary file for both reading and writing without deleting existing content?"
+      }
+    ],
     "options": [
       "wb",
       "rb+",
@@ -55,7 +96,12 @@
     "explanation": "rb+ allows both reading and writing while keeping existing content."
   },
   {
-    "question": "Which function moves the file pointer and returns its new position?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which function moves the file pointer and returns its new position?"
+      }
+    ],
     "options": [
       "flush()",
       "tell()",
@@ -66,18 +112,74 @@
     "explanation": "seek() changes pointer position in a file."
   },
   {
-    "question": "Complete the statement to move the file pointer to the beginning:\nfile=open('example.txt','r')\ndata=file.read(100)\n__________ #move the file pointer to begining\nfile.close()",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Complete the statement to move the file pointer to the beginning:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "file=open('example.txt','r')",
+          "data=file.read(100)",
+          "__________ #move the file pointer to begining",
+          "file.close()"
+        ]
+      }
+    ],
     "options": [
-      "file.seek(0)",
-      "file.reset()",
-      "file.pointer(0)",
-      "file.move(0)"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "file.seek(0)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "file.reset()"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "file.pointer(0)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "file.move(0)"
+      }
     ],
     "answer": 0,
     "explanation": "seek(0) moves the pointer to the beginning of the file."
   },
   {
-    "question": "A text file song.txt contains the following contents in it : \nLife goes on as it never ends. \nWhat will be the output of the following code snippet ? \n\nf1=open(\"song.txt\",\"r\") \ns1=f1.read(5) \ns2=f1.readline(4) \ns3=f1.read(3) \nprint(s1,s3,sep=\"#\")",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "A text file `song.txt` contains the following contents:"
+      },
+      {
+        "type": "code",
+        "lang": "output",
+        "content": "Life goes on as it never ends."
+      },
+      {
+        "type": "text",
+        "content": "What will be the output of the following code snippet?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "f1=open(\"song.txt\",\"r\")",
+          "s1=f1.read(5)",
+          "s2=f1.readline(4)",
+          "s3=f1.read(3)",
+          "print(s1,s3,sep=\"#\")"
+        ]
+      }
+    ],
     "options": [
       "goes# on",
       "Life #goes# on",
@@ -88,7 +190,12 @@
     "explanation": "The first 5 characters read are 'Life ', and subsequent reads result in ' on'."
   },
   {
-    "question": "Which of the following mode keeps the file offset position at the end of the file?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following mode keeps the file offset position at the end of the file?"
+      }
+    ],
     "options": [
       "r+",
       "r",
@@ -99,7 +206,12 @@
     "explanation": "Append mode (a) opens the file with the pointer positioned at the end."
   },
   {
-    "question": "Which of the following modes in Python creates a new file if it does not exist and overwrites the content if the file exists?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following modes in Python creates a new file if it does not exist and overwrites the content if the file exists?"
+      }
+    ],
     "options": [
       "r+",
       "r",
@@ -110,18 +222,44 @@
     "explanation": "Write mode (w) creates a new file or overwrites existing file content."
   },
   {
-    "question": "The correct syntax of tell() is:",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "The correct syntax of tell() is:"
+      }
+    ],
     "options": [
-      "tell.file_object()",
-      "file_object.tell()",
-      "tell.file_object(1)",
-      "file_object.tell(1)"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "tell.file_object()"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "file_object.tell()"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "tell.file_object(1)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "file_object.tell(1)"
+      }
     ],
     "answer": 1,
     "explanation": "tell() is a method used as file_object.tell() to get file pointer position."
   },
   {
-    "question": "Which Python list method is commonly used to implement the push operation in a stack?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which Python list method is commonly used to implement the push operation in a stack?"
+      }
+    ],
     "options": [
       "append()",
       "insert()",
@@ -132,7 +270,12 @@
     "explanation": "append() adds an element at the end of the list which acts as stack push."
   },
   {
-    "question": "Which list method is used to implement pop operation in a stack?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which list method is used to implement pop operation in a stack?"
+      }
+    ],
     "options": [
       "remove()",
       "pop()",
@@ -143,18 +286,53 @@
     "explanation": "pop() removes the last element from the list."
   },
   {
-    "question": "Consider the following Python statement:\nF=open('CONTENT.TXT')\nWhich of the following is an invalid statement?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Consider the following Python statement:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "F=open('CONTENT.TXT')"
+      },
+      {
+        "type": "text",
+        "content": "Which of the following is an invalid statement?"
+      }
+    ],
     "options": [
-      "F.seek(1,0)",
-      "F.seek(0,1)",
-      "F.seek(0,-1)",
-      "F.seek(0,2)"
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "F.seek(1,0)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "F.seek(0,1)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "F.seek(0,-1)"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "content": "F.seek(0,2)"
+      }
     ],
     "answer": 2,
     "explanation": "The second argument of seek() (whence) can only be 0, 1, or 2."
   },
   {
-    "question": "__________ files are stored in a computer in a sequence of bytes.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "__________ files are stored in a computer in a sequence of bytes."
+      }
+    ],
     "options": [
       "Text",
       "Binary",
@@ -165,7 +343,12 @@
     "explanation": "Binary files store data as sequences of bytes."
   },
   {
-    "question": "Assertion (A): If numeric data are to be written to a text file, the data must be converted into a string.\nReason (R): write() method takes a string as an argument and writes it to the text file.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): If numeric data are to be written to a text file, the data must be converted into a string.\nReason (R): write() method takes a string as an argument and writes it to the text file."
+      }
+    ],
     "options": [
       "Both A and R are true and R explains A",
       "Both A and R are true but R does not explain A",
@@ -176,7 +359,12 @@
     "explanation": "write() accepts strings, so numeric data must be converted to string."
   },
   {
-    "question": "Assertion (A): For a binary file opened using 'rb' mode, pickle.dump() will display an error.\nReason (R): pickle.dump() is used to read from a binary file.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): For a binary file opened using 'rb' mode, pickle.dump() will display an error.\nReason (R): pickle.dump() is used to read from a binary file."
+      }
+    ],
     "options": [
       "Both A and R are true and R explains A",
       "Both A and R are true but R does not explain A",
@@ -187,7 +375,24 @@
     "explanation": "pickle.dump() writes objects to a file, not reads."
   },
   {
-    "question": "What will be the output of the following code?\nf=open('data.txt','w')\nf.write('Python')\nf.close()\nf=open('data.txt','r')\nprint(f.read())\nf.close()",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the following code?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "f=open('data.txt','w')",
+          "f.write('Python')",
+          "f.close()",
+          "f=open('data.txt','r')",
+          "print(f.read())",
+          "f.close()"
+        ]
+      }
+    ],
     "options": [
       "Python",
       "Error",
@@ -198,7 +403,24 @@
     "explanation": "write() stores the string in the file and read() retrieves the entire content."
   },
   {
-    "question": "What will be the output?\nf=open('file.txt','w')\nf.writelines(['AI','ML'])\nf.close()\nf=open('file.txt','r')\nprint(f.read())\nf.close()",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "f=open('file.txt','w')",
+          "f.writelines(['AI','ML'])",
+          "f.close()",
+          "f=open('file.txt','r')",
+          "print(f.read())",
+          "f.close()"
+        ]
+      }
+    ],
     "options": [
       "AI ML",
       "AIML",
@@ -209,7 +431,24 @@
     "explanation": "writelines() writes the strings exactly as given without automatically adding spaces or newlines."
   },
   {
-    "question": "What will be the output?\nf=open('demo.txt','w')\nf.write('DATA')\nf.close()\nf=open('demo.txt','r')\nprint(f.readline(2))\nf.close()",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "f=open('demo.txt','w')",
+          "f.write('DATA')",
+          "f.close()",
+          "f=open('demo.txt','r')",
+          "print(f.readline(2))",
+          "f.close()"
+        ]
+      }
+    ],
     "options": [
       "DA",
       "DATA",

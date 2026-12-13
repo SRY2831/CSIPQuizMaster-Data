@@ -1,6 +1,11 @@
 [
   {
-    "question": "In SQL, which type of Join(s) may contain duplicate column(s)?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "In SQL, which type of Join(s) may contain duplicate column(s)?"
+      }
+    ],
     "options": [
       "Inner Join",
       "Natural Join",
@@ -11,7 +16,21 @@
     "explanation": "Equi join displays both columns used for joining, which can cause duplicate columns."
   },
   {
-    "question": "Consider the SQL query:\nSELECT department, COUNT(*) FROM employees HAVING COUNT(*)>5 GROUP BY department;\nIdentify the error.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Consider the SQL query:"
+      },
+      {
+        "type": "code",
+        "lang": "sql",
+        "content": "SELECT department, COUNT(*) FROM employees HAVING COUNT(*)>5 GROUP BY department;"
+      },
+      {
+        "type": "text",
+        "content": "Identify the error."
+      }
+    ],
     "options": [
       "HAVING should come after GROUP BY",
       "COUNT(*) cannot be used",
@@ -22,7 +41,12 @@
     "explanation": "Correct syntax: SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*)>5."
   },
   {
-    "question": "Which SQL command can change the cardinality of an existing relation?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which SQL command can change the cardinality of an existing relation?"
+      }
+    ],
     "options": [
       "Insert",
       "Delete",
@@ -33,7 +57,12 @@
     "explanation": "Cardinality refers to number of rows; INSERT adds rows and DELETE removes rows."
   },
   {
-    "question": "In SQL, a relation has 5 columns and 6 rows. If 2 columns and 3 rows are added, what is the updated degree?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "In SQL, a relation has 5 columns and 6 rows. If 2 columns and 3 rows are added, what is the updated degree?"
+      }
+    ],
     "options": [
       "7",
       "8",
@@ -44,7 +73,12 @@
     "explanation": "Degree refers to number of columns: 5 + 2 = 7."
   },
   {
-    "question": "Which SQL command removes a column from a table?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which SQL command removes a column from a table?"
+      }
+    ],
     "options": [
       "UPDATE",
       "ALTER",
@@ -55,7 +89,12 @@
     "explanation": "ALTER TABLE is used to drop a column."
   },
   {
-    "question": "Assertion: A primary key must be unique and cannot have NULL values.\nReason: Primary key uniquely identifies each row.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion: A primary key must be unique and cannot have NULL values.\nReason: Primary key uniquely identifies each row."
+      }
+    ],
     "options": [
       "Both A and R true and R explains A",
       "Both true but R not explanation",
@@ -66,7 +105,12 @@
     "explanation": "Primary key uniquely identifies rows and therefore must be unique and NOT NULL."
   },
   {
-    "question": "Which command removes the primary key from a table in SQL?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which command removes the primary key from a table in SQL?"
+      }
+    ],
     "options": [
       "UPDATE",
       "REMOVE",
@@ -77,7 +121,12 @@
     "explanation": "ALTER TABLE is used to modify table structure, including dropping primary keys."
   },
   {
-    "question": "Which command deletes a table from MySQL database?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which command deletes a table from MySQL database?"
+      }
+    ],
     "options": [
       "DELETE TABLE",
       "DROP TABLE",
@@ -88,7 +137,12 @@
     "explanation": "DROP TABLE permanently removes the table from the database."
   },
   {
-    "question": "________ is a non-key attribute whose values are derived from the primary key of another table.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "________ is a non-key attribute whose values are derived from the primary key of another table."
+      }
+    ],
     "options": [
       "Primary Key",
       "Foreign Key",
@@ -99,7 +153,12 @@
     "explanation": "Foreign key references the primary key of another table."
   },
   {
-    "question": "SELECT statement combined with which clause returns records without repetition?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "SELECT statement combined with which clause returns records without repetition?"
+      }
+    ],
     "options": [
       "DESCRIBE",
       "UNIQUE",
@@ -110,7 +169,12 @@
     "explanation": "DISTINCT eliminates duplicate records."
   },
   {
-    "question": "Which function displays the total number of records in a table?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which function displays the total number of records in a table?"
+      }
+    ],
     "options": [
       "sum(*)",
       "total(*)",
@@ -121,7 +185,12 @@
     "explanation": "count(*) returns the number of rows in a table."
   },
   {
-    "question": "In a MySQL table, attribute A is varchar(20) with value 'Keshav' and attribute B is char(20) with value 'Meenakshi'. How many characters are occupied by A and B?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "In a MySQL table, attribute A is varchar(20) with value 'Keshav' and attribute B is char(20) with value 'Meenakshi'. How many characters are occupied by A and B?"
+      }
+    ],
     "options": [
       "20,6",
       "6,20",
@@ -132,7 +201,12 @@
     "explanation": "VARCHAR stores only actual characters (6), while CHAR stores fixed length (20)."
   },
   {
-    "question": "If table Alpha has degree 5 and cardinality 3, and table Beta has degree 3 and cardinality 5, what will be the degree and cardinality of their Cartesian product?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "If table Alpha has degree 5 and cardinality 3, and table Beta has degree 3 and cardinality 5, what will be the degree and cardinality of their Cartesian product?"
+      }
+    ],
     "options": [
       "5,3",
       "8,15",
@@ -140,10 +214,15 @@
       "15,8"
     ],
     "answer": 1,
-    "explanation": "Degree = 5+3 = 8, Cardinality = 3\u00d75 = 15."
+    "explanation": "Degree = 5+3 = 8, Cardinality = 3×5 = 15."
   },
   {
-    "question": "Which statement is FALSE about keys in a relational database?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which statement is FALSE about keys in a relational database?"
+      }
+    ],
     "options": [
       "Any candidate key can become a primary key",
       "Primary key uniquely identifies tuples",
@@ -154,7 +233,12 @@
     "explanation": "Candidate keys not chosen as primary keys are called alternate keys, not foreign keys."
   },
   {
-    "question": "If a table has one primary key and two alternate keys, how many candidate keys exist?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "If a table has one primary key and two alternate keys, how many candidate keys exist?"
+      }
+    ],
     "options": [
       "1",
       "2",
@@ -165,7 +249,12 @@
     "explanation": "Candidate keys include the primary key and alternate keys."
   },
   {
-    "question": "Which SQL command changes the degree of a relation?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which SQL command changes the degree of a relation?"
+      }
+    ],
     "options": [
       "INSERT",
       "DELETE",
@@ -176,18 +265,33 @@
     "explanation": "ALTER TABLE modifies the number of columns."
   },
   {
-    "question": "What will be the result of:\nSELECT * FROM products WHERE product_name LIKE 'App%';",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the result of:"
+      },
+      {
+        "type": "code",
+        "lang": "sql",
+        "content": "SELECT * FROM products WHERE product_name LIKE 'App%';"
+      }
+    ],
     "options": [
       "Products starting with 'App'",
       "Products ending with 'App'",
-      "Only product names starting with 'App'",
+      "Only products named exactly 'App'",
       "Product names ending with 'App'"
     ],
     "answer": 0,
     "explanation": "LIKE 'App%' matches strings beginning with 'App'."
   },
   {
-    "question": "Which datatype pads spaces to fill fixed length?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which datatype pads spaces to fill fixed length?"
+      }
+    ],
     "options": [
       "DATE",
       "VARCHAR",
@@ -198,7 +302,12 @@
     "explanation": "CHAR stores fixed length strings padded with spaces."
   },
   {
-    "question": "Which aggregate function finds cardinality of a table?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which aggregate function finds cardinality of a table?"
+      }
+    ],
     "options": [
       "sum()",
       "count(*)",
@@ -209,7 +318,12 @@
     "explanation": "count(*) returns number of rows."
   },
   {
-    "question": "Assertion: SELECT can have both WHERE and HAVING.\nReason: WHERE and HAVING can be used interchangeably.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion: SELECT can have both WHERE and HAVING.\nReason: WHERE and HAVING can be used interchangeably."
+      }
+    ],
     "options": [
       "Both true and R explains A",
       "Both true but R not explanation",

@@ -1,6 +1,11 @@
 [
   {
-    "question": "State if the following statement is True or False:\nWhile defining a function in Python, the positional parameters in the function header must always be written after the default parameters.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "State if the following statement is True or False:\nWhile defining a function in Python, the positional parameters in the function header must always be written after the default parameters."
+      }
+    ],
     "options": [
       "True",
       "False",
@@ -11,7 +16,12 @@
     "explanation": "In Python, positional parameters must appear before default parameters in a function definition."
   },
   {
-    "question": "Which of the following operations adds an element to the top of a stack?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following operations adds an element to the top of a stack?"
+      }
+    ],
     "options": [
       "insert",
       "push",
@@ -22,7 +32,12 @@
     "explanation": "Push operation inserts an element at the top of the stack."
   },
   {
-    "question": "Which of the following operations removes the top element from a stack?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following operations removes the top element from a stack?"
+      }
+    ],
     "options": [
       "delete",
       "remove",
@@ -33,7 +48,12 @@
     "explanation": "Pop operation removes the element from the top of the stack."
   },
   {
-    "question": "Which type of function is provided by Python itself and can be used directly?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which type of function is provided by Python itself and can be used directly?"
+      }
+    ],
     "options": [
       "User-defined function",
       "Built-in function",
@@ -44,7 +64,12 @@
     "explanation": "Built-in functions such as len(), print(), and input() are provided by Python."
   },
   {
-    "question": "Which term refers to the values supplied to a function when it is called?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which term refers to the values supplied to a function when it is called?"
+      }
+    ],
     "options": [
       "Parameters",
       "Arguments",
@@ -55,7 +80,12 @@
     "explanation": "Arguments are the values passed to a function when it is called."
   },
   {
-    "question": "Which keyword is used in Python to send a value back from a function to the calling statement?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which keyword is used in Python to send a value back from a function to the calling statement?"
+      }
+    ],
     "options": [
       "send",
       "output",
@@ -66,7 +96,26 @@
     "explanation": "The return statement sends a value from a function back to the caller."
   },
   {
-    "question": "What will be the output?\ni=5\nprint(i,end='@@')\ndef add():\n global i\n i=i+7\n print(i,end='##')\nadd()\nprint(i)",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "i=5",
+          "print(i,end='@@')",
+          "def add():",
+          "    global i",
+          "    i=i+7",
+          "    print(i,end='##')",
+          "add()",
+          "print(i)"
+        ]
+      }
+    ],
     "options": [
       "5@@12##15",
       "5@@5##12",
@@ -77,7 +126,12 @@
     "explanation": "Global variable i becomes 12 after function execution."
   },
   {
-    "question": "Assertion: If arguments match number and order in function definition they are positional arguments.\nReason: Default arguments appear before positional arguments in a function call.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion: If arguments match number and order in function definition they are positional arguments.\nReason: Default arguments appear before positional arguments in a function call."
+      }
+    ],
     "options": [
       "Both A and R true and R explains A",
       "Both A and R true but R not explanation",
@@ -88,7 +142,24 @@
     "explanation": "Assertion is correct but the reasoning is incorrect."
   },
   {
-    "question": "Which statement should be written in the blank to produce output 110?\nb=100\ndef test(a):\n ______\n b=b+a\n print(a,b)\ntest(10)\nprint(a)",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which statement should be written in the blank to produce output 110?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "b=100",
+          "def test(a):",
+          "    ______",
+          "    b=b+a",
+          "    print(a,b)",
+          "test(10)"
+        ]
+      }
+    ],
     "options": [
       "global a",
       "global b=100",
@@ -96,10 +167,15 @@
       "global a=100"
     ],
     "answer": 2,
-    "explanation": "global b allows modification of global variable b inside the function. If not used then b = b+a will give error"
+    "explanation": "global b lets the function modify the global variable b, so it prints 10 110. Without it, b=b+a raises an error."
   },
   {
-    "question": "Assertion: Python Standard Library consists of various modules.\nReason: Functions in modules simplify code and avoid repetition.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion: Python Standard Library consists of various modules.\nReason: Functions in modules simplify code and avoid repetition."
+      }
+    ],
     "options": [
       "Both A and R true and R explains A",
       "Both A and R true but R not explanation",
@@ -110,7 +186,26 @@
     "explanation": "Both statements are correct but the reason does not directly explain the assertion."
   },
   {
-    "question": "What will be the output?\nc=10\ndef add():\n global c\n c=c+2\n print(c,end='#')\nadd()\nc=15\nprint(c,end='%')",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "c=10",
+          "def add():",
+          "    global c",
+          "    c=c+2",
+          "    print(c,end='#')",
+          "add()",
+          "c=15",
+          "print(c,end='%')"
+        ]
+      }
+    ],
     "options": [
       "12%15#",
       "15#12%",
@@ -121,7 +216,12 @@
     "explanation": "First prints 12#, then c becomes 15 and prints 15%."
   },
   {
-    "question": "Assertion: Positional arguments must follow the order defined in function signature.\nReason: Python automatically assigns default values to positional arguments.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion: Positional arguments must follow the order defined in function signature.\nReason: Python automatically assigns default values to positional arguments."
+      }
+    ],
     "options": [
       "Both true and R explains A",
       "Both true but R not explanation",
@@ -132,7 +232,25 @@
     "explanation": "Positional arguments must follow order, but the reason is incorrect."
   },
   {
-    "question": "What will be the output of the following code segment ? \n\na=5 \ndef func_1(b=10):\n  global a\n  a=b-10\n  b+=a\n  print(a,b)\nfunc_1(a)",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the following code segment ?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "a=5",
+          "def func_1(b=10):",
+          "    global a",
+          "    a=b-10",
+          "    b+=a",
+          "    print(a,b)",
+          "func_1(a)"
+        ]
+      }
+    ],
     "options": [
       "0 5",
       "5 0",
@@ -143,7 +261,12 @@
     "explanation": "a becomes -5 and b becomes 0."
   },
   {
-    "question": "The syntax of seek() is file_object.seek(offset[,reference_point]). What is the default value of reference_point?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "The syntax of seek() is file_object.seek(offset[,reference_point]). What is the default value of reference_point?"
+      }
+    ],
     "options": [
       "0",
       "1",
@@ -154,18 +277,28 @@
     "explanation": "Default reference point is 0 (beginning of the file)."
   },
   {
-    "question": "Assertion (A): A stack is a LIFO structure.\nReason (R): Any new element pushed into the stack always gets positioned after the last existing element.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): A stack is a LIFO structure.\nReason (R): Any new element pushed into the stack always gets positioned after the last existing element."
+      }
+    ],
     "options": [
       "Both A and R are true and R explains A",
       "Both A and R are true but R does not explain A",
       "A is true but R is false",
       "A is false but R is true"
     ],
-    "answer": 2,
-    "explanation": "Stack follows LIFO, but the reason does not correctly explain the concept."
+    "answer": 0,
+    "explanation": "A stack is LIFO because each new element is pushed after the last one (at the top), so it is the first to be popped."
   },
   {
-    "question": "Assertion (A): In Python, a stack can be implemented using a list.\nReason (R): A stack works on the principle of First In First Out (FIFO).",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): In Python, a stack can be implemented using a list.\nReason (R): A stack works on the principle of First In First Out (FIFO)."
+      }
+    ],
     "options": [
       "Both A and R are true and R explains A",
       "Both A and R are true but R does not explain A",
@@ -176,7 +309,28 @@
     "explanation": "Stacks follow LIFO, not FIFO."
   },
   {
-    "question": "Observe the following Python code:\na=20\ndef convert(a):\n b=20\n a=a+b\nconvert(10)\nprint(a)\nWhat will be the output?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Observe the following Python code:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "a=20",
+          "def convert(a):",
+          "    b=20",
+          "    a=a+b",
+          "convert(10)",
+          "print(a)"
+        ]
+      },
+      {
+        "type": "text",
+        "content": "What will be the output?"
+      }
+    ],
     "options": [
       "10",
       "20",
@@ -187,7 +341,25 @@
     "explanation": "The global variable a remains unchanged because the function parameter is local."
   },
   {
-    "question": "What will be the output of the given code?\na=10\ndef convert(b=20):\n a=30\n c=a+b\n print(a,c)\nconvert(30)\nprint(a)",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "What will be the output of the given code?"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "a=10",
+          "def convert(b=20):",
+          "    a=30",
+          "    c=a+b",
+          "    print(a,c)",
+          "convert(30)",
+          "print(a)"
+        ]
+      }
+    ],
     "options": [
       "30 60 followed by 10",
       "30 40 followed by 10",
@@ -198,7 +370,12 @@
     "explanation": "Local variable a=30 inside the function; global a remains 10."
   },
   {
-    "question": "Assertion (A): Global variables are accessible in the whole program.\nReason (R): Local variables are accessible only within a function or block in which it is declared.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): Global variables are accessible in the whole program.\nReason (R): Local variables are accessible only within a function or block in which it is declared."
+      }
+    ],
     "options": [
       "Both A and R are true and R explains A",
       "Both A and R are true but R does not explain A",
@@ -209,12 +386,45 @@
     "explanation": "Both statements are correct but the reason does not explain the assertion."
   },
   {
-    "question": "Consider the code below and choose the correct output:\ndef Change(N):\n N=N+10\n print(N,end='$$')\nN=15\nChange(N)\nprint(N)",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Consider the code below and choose the correct output:"
+      },
+      {
+        "type": "code",
+        "lang": "python",
+        "lines": [
+          "def Change(N):",
+          "    N=N+10",
+          "    print(N,end='$$')",
+          "N=15",
+          "Change(N)",
+          "print(N)"
+        ]
+      }
+    ],
     "options": [
-      "25$$15",
-      "15$$25",
-      "25$$25",
-      "2525$$"
+      {
+        "type": "code",
+        "lang": "output",
+        "content": "25$$15"
+      },
+      {
+        "type": "code",
+        "lang": "output",
+        "content": "15$$25"
+      },
+      {
+        "type": "code",
+        "lang": "output",
+        "content": "25$$25"
+      },
+      {
+        "type": "code",
+        "lang": "output",
+        "content": "2525$$"
+      }
     ],
     "answer": 0,
     "explanation": "The function prints 25. The original N outside the function remains 15."

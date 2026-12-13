@@ -1,6 +1,11 @@
 [
   {
-    "question": "Which protocol is used to retrieve emails from a mail server?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which protocol is used to retrieve emails from a mail server?"
+      }
+    ],
     "options": [
       "SMTP",
       "FTP",
@@ -11,7 +16,12 @@
     "explanation": "POP3 retrieves emails from mail server."
   },
   {
-    "question": "Which statement about Hub and Switch is correct?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which statement about Hub and Switch is correct?"
+      }
+    ],
     "options": [
       "Hub sends data to all devices while switch sends to specific device",
       "Hub sends only to connected devices and switch sends to all",
@@ -22,7 +32,12 @@
     "explanation": "Hub broadcasts to all ports; switch sends frames to correct device."
   },
   {
-    "question": "Which technology is used to create the structure of a web page?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which technology is used to create the structure of a web page?"
+      }
+    ],
     "options": [
       "CSS",
       "HTML",
@@ -33,7 +48,12 @@
     "explanation": "HTML defines the structure of web pages."
   },
   {
-    "question": "________ is a communication methodology designed to deliver voice and multimedia over Internet protocol.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "________ is a communication methodology designed to deliver voice and multimedia over Internet protocol."
+      }
+    ],
     "options": [
       "VoIP",
       "SMTP",
@@ -44,7 +64,12 @@
     "explanation": "VoIP (Voice over Internet Protocol) enables voice communication over IP networks."
   },
   {
-    "question": "If pictures are transferred between a phone and laptop using Bluetooth, what type of network is formed?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "If pictures are transferred between a phone and laptop using Bluetooth, what type of network is formed?"
+      }
+    ],
     "options": [
       "PAN",
       "LAN",
@@ -55,7 +80,12 @@
     "explanation": "Bluetooth communication forms a Personal Area Network."
   },
   {
-    "question": "Fill in the blank:\nThe modem at the sender\u2019s computer end acts as a ______.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Fill in the blank:\nThe modem at the sender’s computer end acts as a ______."
+      }
+    ],
     "options": [
       "Model",
       "Modulator",
@@ -66,7 +96,12 @@
     "explanation": "Sender side converts digital signals to analog signals (modulation)."
   },
   {
-    "question": "Fill in the blank:\nIn ______ switching, a dedicated path is established before communication begins.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Fill in the blank:\nIn ______ switching, a dedicated path is established before communication begins."
+      }
+    ],
     "options": [
       "Packet Switching",
       "Circuit Switching",
@@ -77,7 +112,12 @@
     "explanation": "Circuit switching establishes a dedicated communication path."
   },
   {
-    "question": "Which protocol transfers files over the Internet?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which protocol transfers files over the Internet?"
+      }
+    ],
     "options": [
       "HTTP",
       "FTP",
@@ -88,7 +128,12 @@
     "explanation": "FTP stands for File Transfer Protocol."
   },
   {
-    "question": "Which device connects networks using different protocols?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which device connects networks using different protocols?"
+      }
+    ],
     "options": [
       "Modem",
       "Gateway",
@@ -99,7 +144,12 @@
     "explanation": "Gateway connects networks with different protocols."
   },
   {
-    "question": "Which switching technique breaks data into packets allowing shared network resources?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which switching technique breaks data into packets allowing shared network resources?"
+      }
+    ],
     "options": [
       "Circuit Switching",
       "Packet Switching",
@@ -110,7 +160,12 @@
     "explanation": "Packet switching divides data into packets."
   },
   {
-    "question": "Which of the following devices is essential to set up a wired LAN ?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following devices is essential to set up a wired LAN ?"
+      }
+    ],
     "options": [
       "Modem",
       "NIC",
@@ -121,7 +176,12 @@
     "explanation": "NIC (Network Interface Card) is required to connect a computer to a wired LAN."
   },
   {
-    "question": "Which network device serves as the entry and exit point of a network, as all the data coming in or going out of a network must first pass through it?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which network device serves as the entry and exit point of a network, as all the data coming in or going out of a network must first pass through it?"
+      }
+    ],
     "options": [
       "Modem",
       "Gateway",
@@ -132,7 +192,12 @@
     "explanation": "A gateway acts as the entry and exit point of a network."
   },
   {
-    "question": "Which of the following IP addresses is valid?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following IP addresses is valid?"
+      }
+    ],
     "options": [
       "122.94.96.212",
       "212.254.258.210",
@@ -143,7 +208,12 @@
     "explanation": "Each octet must be between 0 and 255."
   },
   {
-    "question": "________ is used for point-to-point communication such as radar and satellite.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "________ is used for point-to-point communication such as radar and satellite."
+      }
+    ],
     "options": [
       "Infrared waves",
       "Bluetooth",
@@ -154,7 +224,12 @@
     "explanation": "Microwaves are commonly used in satellite and radar communication."
   },
   {
-    "question": "Fill in the blank:\nIn ______ switching, before communication starts, a dedicated path is identified between sender and receiver.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Fill in the blank:\nIn ______ switching, before communication starts, a dedicated path is identified between sender and receiver."
+      }
+    ],
     "options": [
       "Packet",
       "Graph",
@@ -165,7 +240,12 @@
     "explanation": "Circuit switching establishes a dedicated path before communication."
   },
   {
-    "question": "Which protocol out of the following is used to send and receive emails over a computer network?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which protocol out of the following is used to send and receive emails over a computer network?"
+      }
+    ],
     "options": [
       "PPP",
       "HTTP",
@@ -176,7 +256,12 @@
     "explanation": "SMTP (Simple Mail Transfer Protocol) is used for sending emails."
   },
   {
-    "question": "Which of the following options is the correct unit of measurement for network bandwidth?",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Which of the following options is the correct unit of measurement for network bandwidth?"
+      }
+    ],
     "options": [
       "KB",
       "Bit",
@@ -187,7 +272,12 @@
     "explanation": "Bandwidth refers to frequency range measured in Hertz."
   },
   {
-    "question": "Fill in the blank:\n___________ is a set of rules that needs to be followed by communicating parties in order to have reliable data communication over a network.",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Fill in the blank:\n___________ is a set of rules that needs to be followed by communicating parties in order to have reliable data communication over a network."
+      }
+    ],
     "options": [
       "Protocol",
       "Topology",
@@ -198,7 +288,12 @@
     "explanation": "Protocol defines rules for communication between network devices."
   },
   {
-    "question": "Assertion (A): HTTP is considered a secure protocol for transmitting sensitive information over the Internet.\nReason (R): HTTP encrypts data using Secure Socket Layer (SSL).",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Assertion (A): HTTP is considered a secure protocol for transmitting sensitive information over the Internet.\nReason (R): HTTPS encrypts data using SSL/TLS."
+      }
+    ],
     "options": [
       "Both A and R are true and R is the correct explanation of A",
       "Both A and R are true but R is not the correct explanation of A",
@@ -206,10 +301,15 @@
       "A is false but R is true"
     ],
     "answer": 3,
-    "explanation": "HTTP itself is not secure; HTTPS uses encryption such as SSL/TLS for secure communication."
+    "explanation": "A is false because plain HTTP does not encrypt data. R is true because HTTPS encrypts data using SSL/TLS."
   },
   {
-    "question": "Ethernet card is also known as:",
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Ethernet card is also known as:"
+      }
+    ],
     "options": [
       "LIC",
       "MIC",
