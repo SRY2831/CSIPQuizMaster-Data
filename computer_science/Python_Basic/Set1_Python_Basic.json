@@ -3,7 +3,7 @@
     "blocks": [
       {
         "type": "text",
-        "content": "Consider the expression:"
+        "content": "Consider the expression given below:"
       },
       {
         "type": "code",
