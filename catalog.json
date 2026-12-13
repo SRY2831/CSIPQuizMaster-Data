@@ -33,14 +33,6 @@
   },
   {
     "subject": "Computer",
-    "topic": "Python Basics",
-    "setName": "Set5",
-    "fileId": "computer_science/Python_Basic/Set5_Python_Basic.json",
-    "version": 1,
-    "downloadUrl": "https://raw.githubusercontent.com/SRY2831/CSIPQuizMaster-Data/main/computer_science/Python_Basic/Set5_Python_Basic.json"
-  },
-  {
-    "subject": "Computer",
     "topic": "String",
     "setName": "Set1",
     "fileId": "computer_science/String/Set1_String.json",
