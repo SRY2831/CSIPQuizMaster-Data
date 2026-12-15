@@ -11,6 +11,10 @@
     "ip": [
       "IP"
     ],
+    "csip": [
+      "Computer",
+      "IP"
+    ],
     "art": [
       "Economics"
     ],
