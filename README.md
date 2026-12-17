@@ -13,12 +13,13 @@ Dynamic subjects, chapters (topics), question sets, and app activation configura
 ## Controlling Active Subjects, Admin Email Prefix Groups, Topics & Sets (`app_config.json`)
 
 - **Default Subjects (`"activeSubjects"`):** Shown to Guests and regular users (e.g., `["Computer", "IP"]`).
-- **Admin Email Domain (`"adminEmailDomain"`):** Domain suffix required for admin-created accounts (default `"@dbtech.com"`). Self-registration with this domain is blocked inside the app.
-- **Email-Prefix Subject Groups (`"emailPrefixSubjects"`):** When an admin-created user signs in with an email ending in `@dbtech.com` AND starting with one of these prefixes (case-insensitive), email verification is skipped and only that group's subjects are displayed & unlocked:
-  - `cs...@dbtech.com` → subjects listed under `"cs"` (e.g. `["Computer"]`)
-  - `ip...@dbtech.com` → subjects listed under `"ip"` (e.g. `["IP"]`)
-  - `art...@dbtech.com` → subjects listed under `"art"` (e.g. `["Economics"]`)
-  - `com...@dbtech.com` → subjects listed under `"com"` (e.g. `["IP", "Economics"]`)
+- **Admin Email Domain (`"adminEmailDomain"`):** Domain suffix required for admin-created accounts (default `"@dbttech.in"`). Self-registration with this domain is blocked inside the app.
+- **Email-Prefix Subject Groups (`"emailPrefixSubjects"`):** When an admin-created user signs in with an email ending in `@dbttech.in` AND starting with one of these prefixes (case-insensitive), email verification is skipped and only that group's subjects are displayed & unlocked:
+  - `cs...@dbttech.in` → subjects listed under `"cs"` (e.g. `["Computer"]`)
+  - `ip...@dbttech.in` → subjects listed under `"ip"` (e.g. `["IP"]`)
+  - `csip...@dbttech.in` → subjects listed under `"csip"` (e.g. `["Computer", "IP"]`)
+  - `art...@dbttech.in` → subjects listed under `"art"` (e.g. `["Economics"]`)
+  - `com...@dbttech.in` → subjects listed under `"com"` (e.g. `["IP", "Economics"]`)
   - **Add or edit groups anytime:** Simply add new prefix keys (e.g. `"all": ["Computer", "IP", "Economics"]`) or add/remove subject names in any group list right here in `app_config.json` — no app update needed.
 - **Activate / Deactivate a Chapter (Topic):** Add or remove the topic name under `"activeTopics"` for that subject (or use `["*"]` to show every topic from `catalog.json`).
 - **Hide a Specific Set:** Add its `fileId` (or `"Topic/SetName"`) to `"inactiveSets"`, or set `"active": false` on that item in `catalog.json`.
